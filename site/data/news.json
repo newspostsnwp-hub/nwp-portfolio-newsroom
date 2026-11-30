@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T07:49:06.649130+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on five sector updates, with no specific news to report from Petainer, Roof-Maker, The Delivery Group, or Whitespace.",
+  "generated_at": "2026-11-30T15:08:08.731606+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on nine sector-wide updates, with no specific news to report from Petainer, Roof-Maker, The Delivery Group, UOE, or Whitespace.",
   "archive_story_count": 22,
   "last_digest_sent_at": "2026-11-30T07:49:06.649130+00:00",
   "companies": [
@@ -49,7 +49,7 @@
       "website": "https://www.swytchbike.com/",
       "newsroom_url": "https://www.swytchbike.com/blog/",
       "story_count": 0,
-      "sector_count": 3,
+      "sector_count": 2,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Swytch+Bike%22+OR+%22Swytch+e-bike%22+OR+%22Swytch+Technology%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Swytch+Bike%22+OR+%22Swytch+e-bike%22+OR+%22Swytch+Technology%22&tbm=nws",
@@ -441,20 +441,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "52e05cd6b20cf1b6",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "InPost: This partnership delivers long-term capital, global reach and deep technology expertise",
-      "url": "https://postandparcel.info/163391/news/e-commerce/inpost-this-partnership-delivers-long-term-capital-global-reach-and-deep-technology-expertise/",
-      "source": "postandparcel.info",
-      "published_at": "2026-11-20T08:27:37+00:00",
-      "first_seen": "2026-11-20T15:08:01.532085+00:00",
-      "score": 85,
-      "summary": "A consortium including FedEx and Advent has completed the acquisition of InPost, a major European out-of-home e-commerce delivery platform, to accelerate its expansion across Europe and the UK.",
-      "angle": "Consolidation and strategic partnerships between global logistics giants and automated locker networks intensify competition in last-mile delivery.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "73e568bbeddc28ee",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -466,6 +452,20 @@
       "score": 75,
       "summary": "La Poste Groupe expects to handle 500 million parcels across Europe during the 2026 peak period, supported by significant investments in automation and expanded out-of-home delivery networks.",
       "angle": "Highlights industry-wide trends in peak capacity planning, automation investment, and the growing consumer preference for out-of-home delivery.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "1e0e881f3c51363e",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "InPost Targets 1,000 Parcel Locker Locations Across Ireland",
+      "url": "https://postandparcel.info/163418/news/e-commerce/inpost-targets-1000-parcel-locker-locations-across-ireland/",
+      "source": "postandparcel.info",
+      "published_at": "2026-11-26T14:20:55+00:00",
+      "first_seen": "2026-11-30T15:08:08.731606+00:00",
+      "score": 75,
+      "summary": "InPost is expanding its automated parcel locker network in Ireland, targeting 1,000 locations over the next 24 months through partnerships with the GAA and major retailers.",
+      "angle": "Highlights the rapid shift towards automated locker infrastructure as a competitive alternative to traditional parcel delivery models.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -539,20 +539,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "ec9824798846be1c",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "Ford Trucks partners with Circulor for battery passport",
-      "url": "https://www.electrive.com/2026/11/20/ford-trucks-partners-with-circulor-for-battery-passport/",
-      "source": "electrive.com",
-      "published_at": "2026-11-20T11:30:00+00:00",
-      "first_seen": "2026-11-20T15:08:01.532085+00:00",
-      "score": 75,
-      "summary": "Ford Otosan has partnered with Circulor to implement digital battery passports for its electric trucks, ensuring supply chain transparency ahead of mandatory EU regulations starting in February 2027.",
-      "angle": "Highlights impending EU regulatory compliance requirements for battery traceability that will likely impact all light electric vehicle manufacturers.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "cfb3cff2e3b82245",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -595,45 +581,45 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "16154f4f216d4294",
+      "id": "393cd61b1eb3409e",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
-      "title": "PackUK proposes sharper EPR fee increases for red-rated packaging",
-      "url": "https://www.packagingnews.co.uk/news/environment/legislation/packuk-proposes-sharper-epr-fee-increases-for-red-rated-packaging-20-11-2026",
+      "title": "UK PET manufacturers warn tariff loophole could shift manufacturing overseas",
+      "url": "https://www.packagingnews.co.uk/news/retailers/uk-pet-manufacturers-warn-tariff-loophole-could-shift-manufacturing-overseas-30-11-2026",
       "source": "packagingnews.co.uk",
-      "published_at": "2026-11-20T11:23:18+00:00",
-      "first_seen": "2026-11-20T15:08:01.532085+00:00",
+      "published_at": "2026-11-30T12:41:16+00:00",
+      "first_seen": "2026-11-30T15:08:08.731606+00:00",
       "score": 90,
-      "summary": "PackUK has proposed accelerating fee increases for red-rated, difficult-to-recycle packaging, raising the modulation multiplier to 2.4 by 2028/29 to incentivize the use of more recyclable materials.",
-      "angle": "Regulatory changes to EPR fee structures directly impact cost competitiveness and material selection strategies for PET packaging manufacturers.",
+      "summary": "UK PET manufacturers warn that proposed tariff-rate quotas and a 65% duty on imported PET resin could disadvantage domestic packaging production compared to imported finished goods.",
+      "angle": "Potential structural cost disadvantages and supply chain risks for UK-based PET packaging manufacturers due to proposed trade remedies.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "bf19342a18abd1d6",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "PRN market ‘under renewed pressure’ despite regulatory intervention",
-      "url": "https://www.packagingnews.co.uk/news/markets/foodservice/prn-market-under-renewed-pressure-despite-regulatory-intervention-27-11-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-11-27T11:19:21+00:00",
-      "first_seen": "2026-11-28T15:07:20.743469+00:00",
-      "score": 85,
-      "summary": "The Packaging Recovery Note market remains volatile with high prices and regulatory uncertainty, despite government interventions intended to stabilise costs for producers.",
-      "angle": "Highlights ongoing regulatory and financial instability in UK packaging compliance costs impacting manufacturers and their supply chains.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "2141cb9d9241de2c",
+      "id": "ed344419cdecfb95",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
       "title": "Government questioned over transparency of pEPR",
-      "url": "https://www.packagingnews.co.uk/news/environment/legislation/government-questioned-over-transparency-of-pepr-27-11-2026",
+      "url": "https://www.packagingnews.co.uk/news/environment/legislation/government-questioned-over-transparency-of-pepr-30-11-2026",
       "source": "packagingnews.co.uk",
-      "published_at": "2026-11-27T07:21:25+00:00",
-      "first_seen": "2026-11-30T07:49:06.649130+00:00",
+      "published_at": "2026-11-30T10:21:25+00:00",
+      "first_seen": "2026-11-30T15:08:08.731606+00:00",
       "score": 85,
-      "summary": "The UK government has been questioned regarding the transparency of the pEPR scheme following discrepancies between illustrative and confirmed 2026/27 producer fees.",
-      "angle": "Regulatory uncertainty and fee volatility directly impact cost structures and compliance planning for UK packaging manufacturers.",
+      "summary": "Environment Minister Emma Hardy addressed parliamentary questions regarding the transparency of the UK’s packaging extended producer responsibility (pEPR) scheme and the methodology behind producer fees.",
+      "angle": "Regulatory transparency regarding pEPR fees directly impacts cost forecasting and compliance obligations for UK packaging manufacturers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "50f6600cfda5e4ac",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Rugby fans put DRS to the test at Murrayfield stadium",
+      "url": "https://www.packagingnews.co.uk/news/markets/drinks/rugby-fans-put-drs-to-the-test-at-murrayfield-stadium-30-11-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-11-30T10:15:05+00:00",
+      "first_seen": "2026-11-30T15:08:08.731606+00:00",
+      "score": 85,
+      "summary": "Exchange For Change conducted successful Deposit Return Scheme trials at Murrayfield stadium using Reverse Vending Machines ahead of the UK-wide scheme launch on 1 October 2027.",
+      "angle": "Provides critical insight into consumer behaviour and operational logistics for upcoming UK-wide beverage container recycling legislation.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -707,6 +693,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "8dabad169d12b6a8",
+      "company": "UOE",
+      "industry": "UK stationery and Post Office retail",
+      "title": "Black Friday weekend sees convenience retail theft rise 15%",
+      "url": "https://www.talkingretail.com/featured/black-friday-weekend-sees-convenience-retail-theft-rise-15-30-11-2026/",
+      "source": "talkingretail.com",
+      "published_at": "2026-11-30T11:02:29+00:00",
+      "first_seen": "2026-11-30T15:08:08.731606+00:00",
+      "score": 85,
+      "summary": "UK convenience retail experienced a 15% increase in shoplifting incidents during the Black Friday weekend, with further significant spikes in theft forecast throughout the December peak trading period.",
+      "angle": "Highlights heightened security risks and operational pressures for physical retail stores during the critical festive trading season.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "cba7c44b8dbcaeb8",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
@@ -732,20 +732,6 @@
       "score": 85,
       "summary": "Discount retailer Poundland has entered administration following funding difficulties and an inability to secure a new buyer for the business.",
       "angle": "Highlights high street volatility, supply chain risks, and the potential for significant shifts in local retail footfall.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "608c2dc1cfb04a1d",
-      "company": "UOE",
-      "industry": "UK stationery and Post Office retail",
-      "title": "Repeat West Midlands shoplifter gets a year behind bars",
-      "url": "https://www.talkingretail.com/news/industry-news/repeat-west-midlands-shoplifter-gets-a-year-behind-bars-27-11-2026/",
-      "source": "talkingretail.com",
-      "published_at": "2026-11-27T12:47:53+00:00",
-      "first_seen": "2026-11-28T15:07:20.743469+00:00",
-      "score": 65,
-      "summary": "A West Midlands woman has been sentenced to one year in prison and issued a two-year Criminal Behaviour Order following multiple shoplifting offences against local retailers.",
-      "angle": "Highlights ongoing retail crime challenges and the increasing use of Criminal Behaviour Orders to protect physical store assets.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -861,6 +847,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "8ff68264b227988f",
+      "company": "Roof-Maker",
+      "industry": "UK construction products and glazing",
+      "title": "UK construction activity October 2026",
+      "url": "https://www.constructionnews.co.uk/cn-intelligence/uk-construction-activity-october-2026-30-11-2026/",
+      "source": "constructionnews.co.uk",
+      "published_at": "2026-11-30T14:52:47+00:00",
+      "first_seen": "2026-11-30T15:08:08.731606+00:00",
+      "score": 85,
+      "summary": "UK construction activity in October 2026 saw significant year-on-year declines, including a 13 per cent drop in planning approvals, 43 per cent in contract awards, and 30 per cent in starts.",
+      "angle": "Indicates a sharp contraction in the construction pipeline, signaling reduced future demand for building products and glazing components.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "71ed8a4ac210cf3f",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
@@ -900,20 +900,6 @@
       "score": 85,
       "summary": "The UK government will exempt construction materials originating in the EU, EEA, and Switzerland from the forthcoming carbon border adjustment mechanism starting in 2027.",
       "angle": "Reduces potential import costs and administrative burdens for manufacturers sourcing aluminium and steel components from European suppliers.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "ac32e63c8fe4a9c0",
-      "company": "Roof-Maker",
-      "industry": "UK construction products and glazing",
-      "title": "Visa grants for construction trades plunge 70%",
-      "url": "https://www.constructionnews.co.uk/skills/visa-grants-for-construction-trades-plunge-70-27-11-2026/",
-      "source": "constructionnews.co.uk",
-      "published_at": "2026-11-27T12:45:10+00:00",
-      "first_seen": "2026-11-30T07:49:06.649130+00:00",
-      "score": 75,
-      "summary": "Skilled worker visa grants for UK construction and building trades have fallen by 70 per cent over the past year, reaching 203 in the 12 months to September 2026.",
-      "angle": "Reduced access to overseas labour exacerbates sector-wide recruitment challenges and potential wage inflation for construction product manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -979,12 +965,12 @@
     "companies_with_stories": 2,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 90,
-    "queued_candidates": 135,
-    "llm_requests_attempted": 84,
-    "llm_requests_succeeded": 84,
+    "providers_succeeded": 81,
+    "queued_candidates": 120,
+    "llm_requests_attempted": 64,
+    "llm_requests_succeeded": 64,
     "dropped_no_valid_date": 29,
-    "dropped_thin_page": 22,
+    "dropped_thin_page": 27,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
     "carried_forward": 5
