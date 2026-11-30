@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T07:48:19.459793+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on four sector-related updates, as there is no specific news to report regarding Fertility Associates, Molinare, or Whitespace.",
+  "generated_at": "2026-11-30T07:49:06.649130+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on five sector updates, with no specific news to report from Petainer, Roof-Maker, The Delivery Group, or Whitespace.",
   "archive_story_count": 22,
-  "last_digest_sent_at": "2026-11-29T07:48:19.459793+00:00",
+  "last_digest_sent_at": "2026-11-30T07:49:06.649130+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 0,
-      "sector_count": 4,
+      "sector_count": 1,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -413,20 +413,6 @@
   ],
   "sector_stories": [
     {
-      "id": "d886c410fe4ec2cc",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "IDS “delivered strong growth in the first half”",
-      "url": "https://postandparcel.info/163381/news/e-commerce/ids-delivered-strong-growth-in-the-first-half/",
-      "source": "postandparcel.info",
-      "published_at": "2026-11-19T11:55:01+00:00",
-      "first_seen": "2026-11-19T15:07:32.452426+00:00",
-      "score": 90,
-      "summary": "International Distribution Services reported a 6.3% revenue increase to £6.85 billion, driven by an 8% rise in parcel volumes and significant growth in out-of-home delivery options.",
-      "angle": "Highlights market-wide growth in parcel volumes and the increasing strategic importance of out-of-home delivery infrastructure.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "2e8cb6bfed428718",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -466,6 +452,20 @@
       "score": 85,
       "summary": "A consortium including FedEx and Advent has completed the acquisition of InPost, a major European out-of-home e-commerce delivery platform, to accelerate its expansion across Europe and the UK.",
       "angle": "Consolidation and strategic partnerships between global logistics giants and automated locker networks intensify competition in last-mile delivery.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "73e568bbeddc28ee",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "La Poste Groupe to handle more than 195 million parcels during peak",
+      "url": "https://postandparcel.info/163421/news/163421/",
+      "source": "postandparcel.info",
+      "published_at": "2026-11-26T16:24:28+00:00",
+      "first_seen": "2026-11-30T07:49:06.649130+00:00",
+      "score": 75,
+      "summary": "La Poste Groupe expects to handle 500 million parcels across Europe during the 2026 peak period, supported by significant investments in automation and expanded out-of-home delivery networks.",
+      "angle": "Highlights industry-wide trends in peak capacity planning, automation investment, and the growing consumer preference for out-of-home delivery.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -581,48 +581,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "6c1a36d2f15da843",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Amelia Allwarden on Her Editing Workflow for Marvel’s VisionQuest",
-      "url": "https://postperspective.com/amelia-allwarden-on-her-editing-workflow-for-marvels-visionquest/",
-      "source": "postperspective.com",
-      "published_at": "2026-11-19T19:15:53+00:00",
-      "first_seen": "2026-11-28T07:48:20.302198+00:00",
-      "score": 75,
-      "summary": "Editor Amelia Allwarden discusses her workflow for Marvel’s VisionQuest, highlighting the benefits of editing on-site at Pinewood Studios during production to maintain close collaboration with directors and crew.",
-      "angle": "Highlights the operational advantages of proximity between post-production teams and filming locations in the UK studio ecosystem.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "d4ce42b76b8db6e1",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "DP Thorsten Thielow on Shooting Billie Jean King Doc Give Me the Ball",
-      "url": "https://postperspective.com/dp-thorsten-thielow-on-shooting-billie-jean-king-doc-give-me-the-ball/",
-      "source": "postperspective.com",
-      "published_at": "2026-11-19T20:07:14+00:00",
-      "first_seen": "2026-11-29T07:48:19.459793+00:00",
-      "score": 65,
-      "summary": "Cinematographer Thorsten Thielow discusses his workflow for the Billie Jean King documentary, emphasizing the use of compact camera setups and the importance of the color grade in documentary storytelling.",
-      "angle": "Highlights evolving technical workflows and the increasing creative importance of post-production grading in high-end documentary filmmaking.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "aba8853d97842fdb",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "HPA Awards to Honor Nolan’s The Odyssey, Patricia and David Keighley",
-      "url": "https://postperspective.com/hpa-awards-to-honor-christopher-nolans-the-odyssey-patricia-and-david-keighley/",
-      "source": "postperspective.com",
-      "published_at": "2026-11-19T16:01:23+00:00",
-      "first_seen": "2026-11-29T07:48:19.459793+00:00",
-      "score": 65,
-      "summary": "The Hollywood Professional Association will honour the team behind Christopher Nolan’s The Odyssey and industry veterans Patricia and David Keighley for their contributions to large-format cinema.",
-      "angle": "Highlights the continued industry demand for high-end photochemical processes and large-format film workflows in modern post-production.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "4e4f732c204513d0",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -651,20 +609,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "f82406c3054c0620",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "Reconomy warns proposed PET tariff could increase packaging costs",
-      "url": "https://www.packagingnews.co.uk/news/plastics-news/reconomy-warns-proposed-pet-tariff-could-increase-packaging-costs-19-11-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-11-19T12:05:53+00:00",
-      "first_seen": "2026-11-19T15:07:32.452426+00:00",
-      "score": 90,
-      "summary": "The Trade Remedies Authority is proposing a 65% tariff on PET imports, which could increase costs for packaging manufacturers already struggling with limited domestic recycled material access.",
-      "angle": "Highlights supply chain cost risks and the critical need for domestic recycled PET infrastructure in the UK.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "bf19342a18abd1d6",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -676,6 +620,20 @@
       "score": 85,
       "summary": "The Packaging Recovery Note market remains volatile with high prices and regulatory uncertainty, despite government interventions intended to stabilise costs for producers.",
       "angle": "Highlights ongoing regulatory and financial instability in UK packaging compliance costs impacting manufacturers and their supply chains.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "2141cb9d9241de2c",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Government questioned over transparency of pEPR",
+      "url": "https://www.packagingnews.co.uk/news/environment/legislation/government-questioned-over-transparency-of-pepr-27-11-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-11-27T07:21:25+00:00",
+      "first_seen": "2026-11-30T07:49:06.649130+00:00",
+      "score": 85,
+      "summary": "The UK government has been questioned regarding the transparency of the pEPR scheme following discrepancies between illustrative and confirmed 2026/27 producer fees.",
+      "angle": "Regulatory uncertainty and fee volatility directly impact cost structures and compliance planning for UK packaging manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -693,17 +651,17 @@
       "discovered_via": "GDELT"
     },
     {
-      "id": "3a9e7b8e83f79b4f",
+      "id": "e3db1cb9fa40557e",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
-      "title": "What we learned from Nvidia first earnings call without Jensen Huang",
-      "url": "https://siliconangle.com/2026/11/19/what-we-learned-from-nvidias-first-earnings-call-without-jensen-huang/",
-      "source": "siliconangle.com",
-      "published_at": "2026-11-20T00:15:00+00:00",
-      "first_seen": "2026-11-22T07:48:51.059776+00:00",
-      "score": 90,
-      "summary": "Nvidia reported strong quarterly growth and reaffirmed its roadmap despite the departure of CEO Jensen Huang, while tightening criteria for customer hardware allocation and neocloud financing.",
-      "angle": "Highlights critical shifts in AI infrastructure supply chain, export compliance, and the increasing strategic importance of sovereign AI.",
+      "title": "Palantir Went From Defense Contractor to AI Powerhouse . Here What Early Investors Made",
+      "url": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/",
+      "source": "247wallst.com",
+      "published_at": "2026-11-29T20:30:00+00:00",
+      "first_seen": "2026-11-30T07:49:06.649130+00:00",
+      "score": 85,
+      "summary": "Palantir's Q3 2026 results show U.S. commercial revenue reaching $984 million, surpassing government revenue for the first time, driven by its Artificial Intelligence Platform.",
+      "angle": "Demonstrates significant market demand for sovereign AI platforms within the commercial sector, validating the enterprise AI business model.",
       "discovered_via": "GDELT"
     },
     {
@@ -721,18 +679,18 @@
       "discovered_via": "Google News RSS"
     },
     {
-      "id": "facbcda0222477f9",
+      "id": "fd769c0591a534c1",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
-      "title": "Hon Hai's FoxBrain Takes Second Place Globally in Taiwan Sovereign AI Benchmark, Punching Above Its Weight at 31B Parameters - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WeksyenNoUmlkN01SZnBwV0V5eDhWTWF0VzMtTlFfOTVuM3QyTFJBWl9Pei1naS1kV3ROd1hVZWxaeE5FZUZLRjV1aHQyWHRsbWpKSmJGSHVCWG1GVm4zeXpHZlpGX1RSb3g3UW9VRTF2aWhvNkE?oc=5",
-      "source": "BigGo Finance",
-      "published_at": "2026-11-27T08:35:00+00:00",
-      "first_seen": "2026-11-29T07:48:19.459793+00:00",
-      "score": 75,
-      "summary": "Hon Hai's 31B parameter FoxBrain model has secured second place in the Taiwan Sovereign AI benchmark, demonstrating high performance for its size.",
-      "angle": "Highlights the competitive emergence of efficient, smaller-scale sovereign AI models in global benchmarking.",
-      "discovered_via": "Google News RSS"
+      "title": "2027 Predictions from Nutanix , Boomi , Infoblox , F5 , ManageEngine , Avocado , Workiva , Aveva , Nintex , Rubrik",
+      "url": "https://itwire.com/it-people-news/enterprise-staff/2027-predictions-from-nutanix-boomi-infoblox-f5-manageengine-avocado-workiva-aveva-nintex-rubrik",
+      "source": "itwire.com",
+      "published_at": "2026-11-27T05:30:00+00:00",
+      "first_seen": "2026-11-30T07:49:06.649130+00:00",
+      "score": 85,
+      "summary": "Industry leaders predict a 2027 shift toward in-house AI inference, rigorous AI economics, and mandatory governance frameworks for autonomous agents to ensure security and predictable costs.",
+      "angle": "Validates demand for sovereign AI infrastructure that prioritises data control, security, and measurable economic outcomes for enterprises.",
+      "discovered_via": "GDELT"
     },
     {
       "id": "1cd256d7f40fad97",
@@ -903,20 +861,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "dfc68e2daef0487c",
-      "company": "Roof-Maker",
-      "industry": "UK construction products and glazing",
-      "title": "Construction product safety rules delayed until at least 2028",
-      "url": "https://www.constructionnews.co.uk/buildings/building-safety/construction-product-safety-rules-delayed-until-at-least-2028-19-11-2026/",
-      "source": "constructionnews.co.uk",
-      "published_at": "2026-11-19T11:06:46+00:00",
-      "first_seen": "2026-11-19T15:07:32.452426+00:00",
-      "score": 90,
-      "summary": "The UK government has delayed the introduction of new construction product safety regulations until at least 2028, extending the timeline for manufacturers to prepare for compliance.",
-      "angle": "Provides critical regulatory lead time for manufacturers to adapt to new risk assessment and record-keeping requirements.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "71ed8a4ac210cf3f",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
@@ -956,6 +900,20 @@
       "score": 85,
       "summary": "The UK government will exempt construction materials originating in the EU, EEA, and Switzerland from the forthcoming carbon border adjustment mechanism starting in 2027.",
       "angle": "Reduces potential import costs and administrative burdens for manufacturers sourcing aluminium and steel components from European suppliers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "ac32e63c8fe4a9c0",
+      "company": "Roof-Maker",
+      "industry": "UK construction products and glazing",
+      "title": "Visa grants for construction trades plunge 70%",
+      "url": "https://www.constructionnews.co.uk/skills/visa-grants-for-construction-trades-plunge-70-27-11-2026/",
+      "source": "constructionnews.co.uk",
+      "published_at": "2026-11-27T12:45:10+00:00",
+      "first_seen": "2026-11-30T07:49:06.649130+00:00",
+      "score": 75,
+      "summary": "Skilled worker visa grants for UK construction and building trades have fallen by 70 per cent over the past year, reaching 203 in the 12 months to September 2026.",
+      "angle": "Reduced access to overseas labour exacerbates sector-wide recruitment challenges and potential wage inflation for construction product manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1021,12 +979,12 @@
     "companies_with_stories": 2,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 83,
-    "queued_candidates": 113,
-    "llm_requests_attempted": 58,
-    "llm_requests_succeeded": 58,
+    "providers_succeeded": 90,
+    "queued_candidates": 135,
+    "llm_requests_attempted": 84,
+    "llm_requests_succeeded": 84,
     "dropped_no_valid_date": 29,
-    "dropped_thin_page": 26,
+    "dropped_thin_page": 22,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
     "carried_forward": 5
