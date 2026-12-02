@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:49:18.158899+00:00",
+  "generated_at": "2026-12-02T15:08:15.712259+00:00",
   "stories": [
     {
       "id": "5430cad38a053fe9",
@@ -703,6 +703,36 @@
       },
       "status": "ready",
       "discovered_via": "GDELT"
+    },
+    {
+      "id": "39d9a536f7788a4d",
+      "company": "McGraw Hill",
+      "company_domain": "mheducation.com",
+      "industry": "Education publishing and edtech",
+      "title": "McGraw Hill Integrates Trusted Content into AI Platform Developed by University of California, San Francisco School of Medicine - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHJPOFdBVER4bGoxeVUyd0Q4YmtuNXA1RjI3TkxfSDR6a05OZ0xEN1pPU1JYTXM0NUZ5OFNJOFJBeFFlYW9jeWVuM3pBRDhJQUkxazZDUmpsVDdUQ29uZTdlOGZPVjNFTFZSaUJ3UmQ0bTJiUm42eU8xUVljOFNvVFVtTkRxSEp6bEFWazc2azAxbHRweGQySHBsOHZ6Q3Yt?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-11-02T14:00:00+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-11-02T15:08:10.377526+00:00",
+      "score": 85,
+      "tier": "lead",
+      "recency": "fresh",
+      "story_type": "Partnership",
+      "summary": "McGraw Hill has announced a strategic partnership with the University of California, San Francisco (UCSF) School of Medicine to integrate its educational content into a new AI-driven learning platform.",
+      "why_it_matters": "This collaboration highlights McGraw Hill's ongoing transition into the edtech space, leveraging its proprietary, trusted content to enhance AI-powered medical education tools, which represents a significant growth area for the business.",
+      "verified_facts": [
+        "McGraw Hill is integrating content into a UCSF School of Medicine AI platform.",
+        "The announcement was published on 2 November 2026."
+      ],
+      "warnings": [],
+      "drafts": {
+        "concise": "We are pleased to share that McGraw Hill has entered into a strategic collaboration with the University of California, San Francisco (UCSF) School of Medicine. By integrating its trusted educational content into a new AI-powered platform developed by UCSF, McGraw Hill continues to advance its digital learning capabilities. This partnership underscores the company's commitment to supporting medical education through high-quality, verified resources in an evolving technological landscape. #EdTech #McGrawHill #DigitalLearning",
+        "investor": "McGraw Hill’s latest partnership with the University of California, San Francisco (UCSF) School of Medicine marks a strategic step in the company’s digital transformation. By embedding its proprietary content into UCSF’s AI-driven medical education platform, McGraw Hill is effectively scaling its reach within the high-value professional and medical learning sectors. This initiative demonstrates the commercial potential of leveraging established intellectual property to power next-generation AI tools, reinforcing the company's position as a leader in the global edtech market. #EducationTechnology #Innovation #GrowthStrategy",
+        "people": "Congratulations to the team at McGraw Hill on their new partnership with the University of California, San Francisco (UCSF) School of Medicine. This collaboration sees McGraw Hill’s trusted content integrated into a sophisticated AI platform designed to support medical students. It is a testament to the team's ongoing efforts to modernise learning experiences and ensure that high-quality, reliable information remains at the heart of medical training. A significant milestone in the company's digital evolution. #McGrawHill #MedicalEducation #AI"
+      },
+      "status": "ready",
+      "discovered_via": "Google News RSS"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T07:49:18.158899+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on 11 sector updates, with no specific news to report from our portfolio companies McGraw Hill, Petainer, Swytch, The Delivery Group, UOE, or Whitespace.",
-  "archive_story_count": 22,
+  "generated_at": "2026-12-02T15:08:15.712259+00:00",
+  "digest_intro": "",
+  "archive_story_count": 23,
   "last_digest_sent_at": "2026-12-02T07:49:18.158899+00:00",
   "companies": [
     {
@@ -162,7 +162,7 @@
       "description": "Global education publishing and learning technology company.",
       "website": "https://www.mheducation.com/",
       "newsroom_url": "https://www.mheducation.com/news-media.html",
-      "story_count": 4,
+      "story_count": 3,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22McGraw+Hill+Education%22+OR+%22McGraw-Hill%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,7 +251,7 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 5,
+  "story_count": 4,
   "todays_story_count": 0,
   "stories": [
     {
@@ -312,36 +312,6 @@
         "concise": "McGraw Hill has unveiled its strategic roadmap through 2030, setting a target of 5% to 8% annual revenue growth. Central to this growth strategy is the integration of agentic AI, marking a significant evolution in the company's approach to learning technology. This long-term outlook underscores the firm's commitment to scaling its digital offerings and maintaining its position as a leader in the global education publishing sector. We look forward to seeing how these technological advancements shape the future of learning. #EdTech #McGrawHill #Innovation",
         "investor": "At its recent investor day, McGraw Hill outlined a clear financial trajectory, projecting 5% to 8% annual revenue growth through 2030. The company’s strategic pivot toward an agentic AI-driven model is designed to enhance its learning technology portfolio and drive sustainable long-term value. By focusing on scalable AI solutions, McGraw Hill is positioning itself to capture further market share in the evolving education landscape. This roadmap provides a transparent view of the company's growth levers and its commitment to operational excellence in the coming years. #Investment #GrowthStrategy #Education",
         "people": "It is encouraging to see the team at McGraw Hill set such a clear and ambitious vision for the future. By targeting 5% to 8% annual revenue growth through 2030 and embracing agentic AI, the company is demonstrating a proactive approach to the changing needs of educators and students globally. This strategy reflects the hard work and forward-thinking mindset of the entire organisation as they continue to innovate within the edtech space. We are pleased to support their ongoing progress. #Leadership #EdTech #FutureOfLearning"
-      },
-      "status": "ready",
-      "discovered_via": "Google News RSS"
-    },
-    {
-      "id": "39d9a536f7788a4d",
-      "company": "McGraw Hill",
-      "company_domain": "mheducation.com",
-      "industry": "Education publishing and edtech",
-      "title": "McGraw Hill Integrates Trusted Content into AI Platform Developed by University of California, San Francisco School of Medicine - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHJPOFdBVER4bGoxeVUyd0Q4YmtuNXA1RjI3TkxfSDR6a05OZ0xEN1pPU1JYTXM0NUZ5OFNJOFJBeFFlYW9jeWVuM3pBRDhJQUkxazZDUmpsVDdUQ29uZTdlOGZPVjNFTFZSaUJ3UmQ0bTJiUm42eU8xUVljOFNvVFVtTkRxSEp6bEFWazc2azAxbHRweGQySHBsOHZ6Q3Yt?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-11-02T14:00:00+00:00",
-      "date_estimated": false,
-      "first_seen": "2026-11-02T15:08:10.377526+00:00",
-      "score": 85,
-      "tier": "lead",
-      "recency": "fresh",
-      "story_type": "Partnership",
-      "summary": "McGraw Hill has announced a strategic partnership with the University of California, San Francisco (UCSF) School of Medicine to integrate its educational content into a new AI-driven learning platform.",
-      "why_it_matters": "This collaboration highlights McGraw Hill's ongoing transition into the edtech space, leveraging its proprietary, trusted content to enhance AI-powered medical education tools, which represents a significant growth area for the business.",
-      "verified_facts": [
-        "McGraw Hill is integrating content into a UCSF School of Medicine AI platform.",
-        "The announcement was published on 2 November 2026."
-      ],
-      "warnings": [],
-      "drafts": {
-        "concise": "We are pleased to share that McGraw Hill has entered into a strategic collaboration with the University of California, San Francisco (UCSF) School of Medicine. By integrating its trusted educational content into a new AI-powered platform developed by UCSF, McGraw Hill continues to advance its digital learning capabilities. This partnership underscores the company's commitment to supporting medical education through high-quality, verified resources in an evolving technological landscape. #EdTech #McGrawHill #DigitalLearning",
-        "investor": "McGraw Hill’s latest partnership with the University of California, San Francisco (UCSF) School of Medicine marks a strategic step in the company’s digital transformation. By embedding its proprietary content into UCSF’s AI-driven medical education platform, McGraw Hill is effectively scaling its reach within the high-value professional and medical learning sectors. This initiative demonstrates the commercial potential of leveraging established intellectual property to power next-generation AI tools, reinforcing the company's position as a leader in the global edtech market. #EducationTechnology #Innovation #GrowthStrategy",
-        "people": "Congratulations to the team at McGraw Hill on their new partnership with the University of California, San Francisco (UCSF) School of Medicine. This collaboration sees McGraw Hill’s trusted content integrated into a sophisticated AI platform designed to support medical students. It is a testament to the team's ongoing efforts to modernise learning experiences and ensure that high-quality, reliable information remains at the heart of medical training. A significant milestone in the company's digital evolution. #McGrawHill #MedicalEducation #AI"
       },
       "status": "ready",
       "discovered_via": "Google News RSS"
@@ -1007,14 +977,14 @@
     "companies_with_stories": 2,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 92,
-    "queued_candidates": 137,
-    "llm_requests_attempted": 91,
-    "llm_requests_succeeded": 91,
+    "providers_succeeded": 95,
+    "queued_candidates": 140,
+    "llm_requests_attempted": 21,
+    "llm_requests_succeeded": 11,
     "dropped_no_valid_date": 29,
-    "dropped_thin_page": 17,
+    "dropped_thin_page": 12,
     "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 1,
-    "carried_forward": 5
+    "skipped_recently_evaluated": 2,
+    "carried_forward": 4
   }
 }
