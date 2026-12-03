@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T15:08:15.712259+00:00",
-  "digest_intro": "",
+  "generated_at": "2026-12-03T07:49:17.895919+00:00",
+  "digest_intro": "Good morning. Today's briefing includes one update on McGraw Hill alongside three items covering the broader sector.",
   "archive_story_count": 23,
-  "last_digest_sent_at": "2026-12-02T07:49:18.158899+00:00",
+  "last_digest_sent_at": "2026-12-03T07:49:17.895919+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -10,7 +10,7 @@
       "description": "UK mail, parcel and e-commerce delivery group (brands include Secured Mail, CMS Network and OnePost).",
       "website": "https://thedeliverygroup.co.uk/",
       "newsroom_url": "https://thedeliverygroup.co.uk/news/",
-      "story_count": 1,
+      "story_count": 0,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22The+Delivery+Group%22+OR+%22Secured+Mail%22+OR+%22CMS+Network%22+OR+%22OnePost%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 0,
-      "sector_count": 2,
+      "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -162,7 +162,7 @@
       "description": "Global education publishing and learning technology company.",
       "website": "https://www.mheducation.com/",
       "newsroom_url": "https://www.mheducation.com/news-media.html",
-      "story_count": 3,
+      "story_count": 4,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22McGraw+Hill+Education%22+OR+%22McGraw-Hill%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -252,7 +252,7 @@
   "sector_lookback_days": 10,
   "archive_days": 30,
   "story_count": 4,
-  "todays_story_count": 0,
+  "todays_story_count": 1,
   "stories": [
     {
       "id": "19e21fd28edc7254",
@@ -317,6 +317,36 @@
       "discovered_via": "Google News RSS"
     },
     {
+      "id": "6dc18c2c890b16e7",
+      "company": "McGraw Hill",
+      "company_domain": "mheducation.com",
+      "industry": "Education publishing and edtech",
+      "title": "Transcript : McGraw Hill, Inc. Presents at 30th Annual UBS Global Technology and AI Conference, Dec-02-2026 03 - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNczVRV0xPaExZT3A0clNUVHFvV0tITE5Qbi1LWXAtSlh1UHJfTG9QSm0tamZ5UnhxNGlpaFFYY3N5dVYtdDd5Uk5wWVdoWkhJWVJXLXBBY21nWVdpLXdJQXU3MzFRUjdwTnlSZVdRb284LWtnd0pkdzdKNkpEVVVRX3U1Rm05N2hWSmoxOTdwVTBfbG5SVUN1NGtHNFNHX3JqZFBOc1dkUVBZVjhDd01nc000VVJ5NGVsS0RBRHBjYk90WHNaLXF6ZTlvSkREWjJGZWc1QU1uaE44Ylc5RWEtcQ?oc=5",
+      "source": "www.marketscreener.com",
+      "published_at": "2026-12-03T00:00:47+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "score": 65,
+      "tier": "reported",
+      "recency": "fresh",
+      "story_type": "Update",
+      "summary": "McGraw Hill participated in the 30th Annual UBS Global Technology and AI Conference on December 2, 2026.",
+      "why_it_matters": "Participation in major industry conferences provides a platform for the company to communicate its strategic focus on AI and educational technology to the investment community.",
+      "verified_facts": [
+        "McGraw Hill presented at the 30th Annual UBS Global Technology and AI Conference",
+        "The event took place on December 2, 2026"
+      ],
+      "warnings": [],
+      "drafts": {
+        "concise": "McGraw Hill recently participated in the 30th Annual UBS Global Technology and AI Conference, held on December 2, 2026. The event provided a platform for the company to discuss its ongoing integration of technology and AI within the global education publishing sector. As the industry continues to evolve, these engagements remain a key opportunity for McGraw Hill to share its strategic vision and operational progress with the broader technology and investment community. #McGrawHill #EdTech #AI",
+        "investor": "On December 2, 2026, McGraw Hill presented at the 30th Annual UBS Global Technology and AI Conference. This appearance highlights the company’s commitment to leveraging AI-driven solutions to enhance its position in the global education market. By engaging with the investment community at this forum, McGraw Hill continues to articulate its long-term strategy for growth and digital transformation. We look forward to seeing how these technological advancements continue to shape the company’s value proposition in the education sector. #McGrawHill #Investment #AI",
+        "people": "We are pleased to note McGraw Hill’s participation in the 30th Annual UBS Global Technology and AI Conference on December 2, 2026. This event serves as an important venue for the team to showcase their latest developments in learning technology and AI. Engaging with industry peers and investors at such a high-profile conference reflects the team's dedication to driving innovation in education. Congratulations to the McGraw Hill team on their contribution to the ongoing dialogue surrounding the future of technology in learning. #McGrawHill #Innovation #Education"
+      },
+      "status": "needs_review",
+      "discovered_via": "Google News RSS"
+    },
+    {
       "id": "b93c38790f38a608",
       "company": "McGraw Hill",
       "company_domain": "mheducation.com",
@@ -347,38 +377,6 @@
       },
       "status": "needs_review",
       "discovered_via": "Google News RSS"
-    },
-    {
-      "id": "a477deb537f2e796",
-      "company": "The Delivery Group",
-      "company_domain": "thedeliverygroup.co.uk",
-      "industry": "UK parcel and mail delivery",
-      "title": "ETRAK Network Updates",
-      "url": "https://thedeliverygroup.co.uk/news/etrak-network-updates/",
-      "source": "thedeliverygroup.co.uk",
-      "published_at": "2026-11-02T18:30:00+00:00",
-      "date_estimated": false,
-      "first_seen": "2026-11-03T15:08:04.497921+00:00",
-      "score": 65,
-      "tier": "reported",
-      "recency": "fresh",
-      "story_type": "Update",
-      "summary": "The Delivery Group has issued an operational update regarding its ETRAK network, detailing significant service delays across various international regions due to customs issues, geopolitical conflicts, and environmental factors.",
-      "why_it_matters": "Operational transparency is critical for logistics firms. This update provides essential clarity for clients and stakeholders regarding the current status of global delivery routes and the impact of external disruptions on supply chain timelines.",
-      "verified_facts": [
-        "The Delivery Group issued an ETRAK network update on 02 November 2026.",
-        "The company reports service delays in Europe, the Middle East, the Americas, and Oceania due to factors including customs checks, flooding, and geopolitical conflict."
-      ],
-      "warnings": [
-        "The source material lists several countries as currently embargoed, which may have significant implications for the company's international service scope."
-      ],
-      "drafts": {
-        "concise": "The Delivery Group has released an update regarding its ETRAK network, outlining current service status across international routes. As of 02 November 2026, the firm is navigating various operational challenges, including increased customs requirements, severe weather events, and geopolitical instability in specific regions. The team continues to monitor these global conditions closely to manage network performance and maintain communication with clients. Transparency remains a priority as the business works to mitigate the impact of these external factors on parcel and mail delivery services. For the latest information on specific destinations, please refer to the official company channels. #Logistics #SupplyChain #TheDeliveryGroup",
-        "investor": "Operational resilience is a key focus for The Delivery Group as it manages the complexities of its international ETRAK network. The latest update, published on 02 November 2026, highlights the proactive measures the company is taking to address service delays caused by a combination of customs changes, environmental disruptions, and geopolitical volatility. By maintaining clear communication with its client base during these periods of global uncertainty, the firm demonstrates its commitment to operational discipline and service reliability. We continue to support the management team as they navigate these external headwinds and focus on maintaining network integrity across their core markets. #Investment #Operations #GlobalTrade",
-        "people": "Navigating a complex global logistics landscape requires constant vigilance and clear communication. The team at The Delivery Group has provided a comprehensive update on its ETRAK network as of 02 November 2026, addressing the various international challenges currently affecting delivery timelines. From managing customs changes to responding to severe weather and regional conflicts, the team is working hard to keep clients informed and maintain service standards under difficult circumstances. We recognise the dedication of the operations and customer service teams who are managing these updates and supporting clients through these disruptions. #TeamWork #Logistics #OperationalExcellence"
-      },
-      "status": "needs_review",
-      "discovered_via": "Official RSS"
     }
   ],
   "sector_stories": [
@@ -551,6 +549,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "caf656c1fe71093e",
+      "company": "Molinare",
+      "industry": "TV and film post-production",
+      "title": "Evercast Presenter Adds Interactive 3D Through Miris Integration",
+      "url": "https://postperspective.com/evercast-presenter-adds-interactive-3d-through-miris-integration/",
+      "source": "postperspective.com",
+      "published_at": "2026-12-02T14:40:57+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "score": 75,
+      "summary": "Evercast and Miris have announced a beta integration allowing high-fidelity, interactive 3D asset streaming within standard video conferencing tools for remote production workflows.",
+      "angle": "Enhances remote collaboration efficiency for VFX and post-production teams by enabling secure, high-quality 3D asset reviews.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "346fd13b88d01fd8",
       "company": "Molinare",
       "industry": "TV and film post-production",
@@ -576,6 +588,20 @@
       "score": 75,
       "summary": "Maxon has launched Maxon Plus, a suite of AI-assisted tools for 3D modelling and texturing, alongside a new browser-based platform for asynchronous review and approval of creative assets.",
       "angle": "Integration of generative AI and cloud-based review tools into standard post-production workflows enhances efficiency and remote collaboration capabilities.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "3fa9efc5f531bec9",
+      "company": "Molinare",
+      "industry": "TV and film post-production",
+      "title": "Simon Stone Talks Directing and Post Production on Elsinore",
+      "url": "https://postperspective.com/simon-stone-talks-directing-and-post-production-on-elsinore/",
+      "source": "postperspective.com",
+      "published_at": "2026-12-02T21:57:06+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "score": 65,
+      "summary": "Director Simon Stone discusses the post-production workflow for his film Elsinore, highlighting the use of Evercast for remote editing and the importance of high-quality on-set sound recording.",
+      "angle": "Highlights evolving remote collaboration workflows and the industry-wide emphasis on minimizing ADR through superior on-set sound capture.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -621,17 +647,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "ed344419cdecfb95",
+      "id": "50f6600cfda5e4ac",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
-      "title": "Government questioned over transparency of pEPR",
-      "url": "https://www.packagingnews.co.uk/news/environment/legislation/government-questioned-over-transparency-of-pepr-30-11-2026",
+      "title": "Rugby fans put DRS to the test at Murrayfield stadium",
+      "url": "https://www.packagingnews.co.uk/news/markets/drinks/rugby-fans-put-drs-to-the-test-at-murrayfield-stadium-30-11-2026",
       "source": "packagingnews.co.uk",
-      "published_at": "2026-11-30T10:21:25+00:00",
-      "first_seen": "2026-11-30T15:08:08.731606+00:00",
+      "published_at": "2026-11-30T23:15:05+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
       "score": 85,
-      "summary": "Environment Minister Emma Hardy addressed parliamentary questions regarding the transparency of the UK’s packaging extended producer responsibility (pEPR) scheme and the methodology behind producer fees.",
-      "angle": "Regulatory transparency regarding pEPR fees directly impacts cost forecasting and compliance obligations for UK packaging manufacturers.",
+      "summary": "Exchange For Change conducted Deposit Return Scheme trials at Murrayfield stadium using reverse vending machines ahead of the UK-wide scheme launch on 1 October 2027.",
+      "angle": "Provides critical insight into consumer behaviour and operational logistics for upcoming UK-wide beverage container recycling legislation.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -705,6 +731,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "d677f48b99fc12bd",
+      "company": "UOE",
+      "industry": "UK stationery and Post Office retail",
+      "title": "ACS welcomes Visa and Mastercard fee transparency announcement",
+      "url": "https://www.talkingretail.com/featured/acs-welcomes-visa-and-mastercard-fee-transparency-announcement-02-12-2026/",
+      "source": "talkingretail.com",
+      "published_at": "2026-12-02T16:03:38+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "score": 85,
+      "summary": "The Payment Systems Regulator has introduced new rules requiring Visa and Mastercard to provide greater transparency regarding their UK card scheme and processing fees.",
+      "angle": "Regulatory scrutiny of card fees directly impacts operational costs for UK retail businesses accepting electronic payments.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "1d36cb5049e73877",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
@@ -733,73 +773,59 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "8dabad169d12b6a8",
-      "company": "UOE",
-      "industry": "UK stationery and Post Office retail",
-      "title": "Black Friday weekend sees convenience retail theft rise 15%",
-      "url": "https://www.talkingretail.com/featured/black-friday-weekend-sees-convenience-retail-theft-rise-15-30-11-2026/",
-      "source": "talkingretail.com",
-      "published_at": "2026-11-30T11:02:29+00:00",
-      "first_seen": "2026-11-30T15:08:08.731606+00:00",
+      "id": "c0cfd792ca2b2982",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "In AI Era, Employers Want Workers With Human Skills",
+      "url": "https://www.insidehighered.com/news/students/careers/2026/12/02/ai-era-employers-want-workers-human-skills",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
       "score": 85,
-      "summary": "UK convenience retail experienced a 15% increase in shoplifting incidents during the Black Friday weekend, with further significant spikes in theft forecast throughout the December peak trading period.",
-      "angle": "Highlights heightened security risks and operational pressures for physical retail stores during the critical festive trading season.",
+      "summary": "A Lumina Foundation and Gallup survey reveals that employers prioritise durable human skills like communication and critical thinking over AI-specific technical expertise in entry-level candidates.",
+      "angle": "Informs curriculum development and learning outcomes, highlighting a shift towards soft skills over purely technical AI training.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "dd35bd1fc5d7b7ab",
+      "id": "2892172f2ba5be4f",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
-      "title": "Report Urges Colleges to ‘Face the Facts’ About Excess Capacity",
-      "url": "https://www.insidehighered.com/news/business/financial-health/2026/12/01/report-urges-colleges-face-facts-about-excess-capacity",
+      "title": "Updated ED Data Shows Earnings Test Could Impact More Students",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/updated-data-shows-earnings-test-could-impact-more-students",
       "source": "insidehighered.com",
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "first_seen": "2026-12-02T07:49:18.158899+00:00",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
       "score": 85,
-      "summary": "A TIAA Institute report indicates that U.S. higher education faces significant excess capacity, with consolidation, mergers, and closures becoming an inevitable path for many institutions.",
-      "angle": "Declining enrollment and institutional consolidation threaten the long-term addressable market for higher education publishing and learning technology services.",
+      "summary": "Updated data indicates that approximately 689,000 students are enrolled in higher education programs projected to fail the U.S. Department of Education's new earnings-based accountability metric.",
+      "angle": "Increased regulatory scrutiny on program outcomes impacts institutional demand for curriculum efficacy and student success tools.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "479d3d4bbb59ddea",
+      "id": "2cc389822e879950",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
-      "title": "What Your Students Aren’t Telling You About AI",
-      "url": "https://www.insidehighered.com/opinion/views/2026/12/01/what-your-students-arent-telling-you-about-ai-opinion",
+      "title": "College Board Hack Delays Early Applicants and Impacts SAT Takers",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline",
       "source": "insidehighered.com",
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "first_seen": "2026-12-02T07:49:18.158899+00:00",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
       "score": 85,
-      "summary": "Research from the University of Oregon indicates that students make case-by-case decisions on using generative AI based on assignment meaningfulness rather than following blanket syllabus policies.",
-      "angle": "Highlights the need for publishers to provide task-specific AI guidance and pedagogical support within digital learning platforms.",
+      "summary": "The College Board’s CSS Profile financial aid tool is currently offline following a cyberattack, causing significant disruption for students facing early-decision application deadlines.",
+      "angle": "Highlights critical cybersecurity risks and operational vulnerabilities for major education platforms handling sensitive student data and high-stakes admissions.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "283520686ac3dbf5",
+      "id": "65e2f6169a835e9b",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
-      "title": "Students Say They Don’t Use AI in ‘Harmful’ Ways, but Their Peers Do",
-      "url": "https://www.insidehighered.com/news/students/academics/2026/11/25/students-say-they-dont-use-ai-harmful-ways-peers-do",
+      "title": "The Invisible Short List",
+      "url": "https://www.insidehighered.com/opinion/columns/call-action/2026/12/02/invisible-short-list-how-ai-shapes-college-search",
       "source": "insidehighered.com",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "first_seen": "2026-11-26T07:48:25.014937+00:00",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
       "score": 85,
-      "summary": "A NBER working paper reveals a significant gap between students' self-reported AI use and their perceptions of peer cheating, with many students using AI for academic tasks.",
-      "angle": "Highlights the prevalence of AI in higher education and the ongoing challenge of academic integrity in digital learning.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "45d7d97c64607ee6",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "Global Higher Education Enrollments ‘to Peak by 2036’",
-      "url": "https://www.insidehighered.com/news/global/2026/11/25/global-higher-education-enrollments-peak-2036",
-      "source": "insidehighered.com",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "first_seen": "2026-11-26T07:48:25.014937+00:00",
-      "score": 85,
-      "summary": "A report by Higher Education Strategy Associates projects that global higher education enrollments will peak by 2036 due to significant declines in youth populations across many major nations.",
-      "angle": "Long-term demographic shifts signal a contraction in the addressable market for traditional higher education publishing and learning technology.",
+      "summary": "Data indicates that 37 percent of undergraduates now use AI search engines to evaluate colleges, with 82 percent of those students removing institutions from their consideration lists based on results.",
+      "angle": "Highlights the critical shift in how prospective students research education, necessitating improved AI-optimised content and data accuracy.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -859,6 +885,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "e0bdb8d56483417a",
+      "company": "Roof-Maker",
+      "industry": "UK construction products and glazing",
+      "title": "Creditor concerns cited for dropping Ardmore BLO appeal",
+      "url": "https://www.constructionnews.co.uk/legal/creditor-concerns-cited-for-dropping-ardmore-blo-appeal-02-12-2026/",
+      "source": "constructionnews.co.uk",
+      "published_at": "2026-12-02T12:45:27+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "score": 85,
+      "summary": "Administrators have abandoned an appeal against Building Liability Orders, confirming that associated companies can be held jointly and severally liable for building-safety defects under the Building Safety Act.",
+      "angle": "Highlights increasing legal and financial risks for construction supply chains regarding building safety liabilities and corporate group accountability.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "8ff68264b227988f",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
@@ -898,20 +938,6 @@
       "score": 85,
       "summary": "The IOSH has warned that UK construction firms are overestimating their competence in managing safety risks, calling for better design-stage risk mitigation and improved supply chain accountability.",
       "angle": "Highlights increasing regulatory and industry pressure on manufacturers to provide safer, more robust product specifications and design-stage safety data.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "54ab0b33f31a18c9",
-      "company": "Roof-Maker",
-      "industry": "UK construction products and glazing",
-      "title": "How Brexit reset deal could aid construction recovery",
-      "url": "https://www.constructionnews.co.uk/sections/long-reads/how-brexit-reset-deal-could-aid-construction-recovery-25-11-2026/",
-      "source": "constructionnews.co.uk",
-      "published_at": "2026-11-25T10:22:00+00:00",
-      "first_seen": "2026-11-26T07:48:25.014937+00:00",
-      "score": 85,
-      "summary": "The UK government will exempt construction materials originating in the EU, EEA, and Switzerland from the forthcoming carbon border adjustment mechanism starting in 2027.",
-      "angle": "Reduces potential import costs and administrative burdens for manufacturers sourcing aluminium and steel components from European suppliers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -957,34 +983,34 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "e94a7bddb231efac",
+      "id": "8561ae977918daca",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Robotics investment set to reach $60.7 billion in 2026, but funding boom raises concerns",
-      "url": "https://roboticsandautomationnews.com/2026/11/22/robotics-investment-set-to-reach-60-7-billion-in-2026-but-funding-boom-raises-concerns/107478/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-11-22T20:11:05+00:00",
-      "first_seen": "2026-11-23T07:48:50.037479+00:00",
-      "score": 85,
-      "summary": "Global robotics investment is projected to reach $60.7 billion in 2026, though the report warns that valuations are increasingly outpacing commercial revenue and performance.",
-      "angle": "Highlights a critical industry shift towards prioritizing demonstrable business traction and sustainable revenue over speculative technological valuation.",
+      "title": "Light rail vehicle demand moves from new lines to fleet replacement",
+      "url": "https://www.railwaygazette.com/light-rail/2026/12/03/light-rail-vehicle-demand-moves-from-new-lines-to-fleet-replacement/",
+      "source": "railwaygazette.com",
+      "published_at": "2026-12-03T06:00:44+00:00",
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "score": 65,
+      "summary": "The global light rail vehicle market is shifting from new network construction towards fleet replacement, driven by aging assets in Europe and North America.",
+      "angle": "Fleet replacement cycles create opportunities for integrating autonomous inspection technology into new or refurbished rail assets.",
       "discovered_via": "Sector RSS"
     }
   ],
   "run_summary": {
     "companies_checked": 13,
     "companies_enriched": [],
-    "companies_with_stories": 2,
+    "companies_with_stories": 1,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 95,
-    "queued_candidates": 140,
-    "llm_requests_attempted": 21,
-    "llm_requests_succeeded": 11,
-    "dropped_no_valid_date": 29,
-    "dropped_thin_page": 12,
+    "providers_succeeded": 89,
+    "queued_candidates": 141,
+    "llm_requests_attempted": 93,
+    "llm_requests_succeeded": 92,
+    "dropped_no_valid_date": 28,
+    "dropped_thin_page": 20,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
-    "carried_forward": 4
+    "carried_forward": 3
   }
 }
