@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T07:49:17.895919+00:00",
-  "digest_intro": "Good morning. Today's briefing includes one update on McGraw Hill alongside three items covering the broader sector.",
+  "generated_at": "2026-12-03T15:08:15.820954+00:00",
+  "digest_intro": "",
   "archive_story_count": 23,
   "last_digest_sent_at": "2026-12-03T07:49:17.895919+00:00",
   "companies": [
@@ -1003,14 +1003,14 @@
     "companies_with_stories": 1,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 89,
-    "queued_candidates": 141,
-    "llm_requests_attempted": 93,
-    "llm_requests_succeeded": 92,
-    "dropped_no_valid_date": 28,
-    "dropped_thin_page": 20,
+    "providers_succeeded": 92,
+    "queued_candidates": 138,
+    "llm_requests_attempted": 16,
+    "llm_requests_succeeded": 3,
+    "dropped_no_valid_date": 29,
+    "dropped_thin_page": 9,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
-    "carried_forward": 3
+    "carried_forward": 4
   }
 }
