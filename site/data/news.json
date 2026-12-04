@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T07:49:04.873959+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on sector news, with ten items covering the broader market landscape.",
+  "generated_at": "2026-12-04T15:08:11.286845+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on 12 sector updates, as there is no news to report from our portfolio companies this morning.",
   "archive_story_count": 23,
   "last_digest_sent_at": "2026-12-04T07:49:04.873959+00:00",
   "companies": [
@@ -619,6 +619,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "9ec2df8c0b75f0e2",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "EA data shows 83% of producers report some red-rated packaging",
+      "url": "https://www.packagingnews.co.uk/news/environment/ea-data-shows-83-of-producers-report-some-red-rated-packaging-04-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-04T11:10:14+00:00",
+      "first_seen": "2026-12-04T15:08:11.286845+00:00",
+      "score": 90,
+      "summary": "Environment Agency data reveals 83% of UK packaging producers reported using red-rated packaging in 2025, which now incurs a 20% surcharge over amber-rated materials under new EPR fees.",
+      "angle": "Highlights the financial impact of recyclability ratings and EPR fee structures on plastic packaging commercial viability.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "393cd61b1eb3409e",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -630,20 +644,6 @@
       "score": 90,
       "summary": "UK PET manufacturers warn that proposed tariff-rate quotas and a 65% duty on imported PET resin could disadvantage domestic packaging production compared to imported finished goods.",
       "angle": "Potential structural cost disadvantages and supply chain risks for UK-based PET packaging manufacturers due to proposed trade remedies.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "a9092bf453dc8e9d",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "Exchange for Change launches DRS container-testing service",
-      "url": "https://www.packagingnews.co.uk/news/environment/exchange-for-change-launches-drs-container-testing-service-03-12-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-12-03T09:55:39+00:00",
-      "first_seen": "2026-12-04T07:49:04.873959+00:00",
-      "score": 85,
-      "summary": "Exchange for Change has commissioned Recoup to provide independent testing for non-standard drinks containers to assess their compatibility with reverse vending machines ahead of the UK DRS launch.",
-      "angle": "Provides critical regulatory and operational insight into container compatibility requirements for the upcoming UK Deposit Return Scheme.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -703,20 +703,6 @@
       "discovered_via": "GDELT"
     },
     {
-      "id": "1cd256d7f40fad97",
-      "company": "UOE",
-      "industry": "UK stationery and Post Office retail",
-      "title": "Postmaster bodies call for ‘meaningful influence’ on future of the Post Office",
-      "url": "https://www.talkingretail.com/featured/postmaster-bodies-call-for-meaningful-influence-on-future-of-the-post-office-24-11-2026/",
-      "source": "talkingretail.com",
-      "published_at": "2026-11-24T11:10:53+00:00",
-      "first_seen": "2026-11-25T07:48:24.027152+00:00",
-      "score": 95,
-      "summary": "Major postmaster representative bodies have issued a joint call for legally secured influence over Post Office governance, remuneration, and operational strategy.",
-      "angle": "Highlights potential structural changes to Post Office network governance and postmaster bargaining power.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "d677f48b99fc12bd",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
@@ -759,6 +745,48 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "8d22ce9089d3ea9a",
+      "company": "UOE",
+      "industry": "UK stationery and Post Office retail",
+      "title": "SGF welcomes Budget wins after campaigning for convenience stores",
+      "url": "https://www.talkingretail.com/featured/sgf-welcomes-budget-wins-after-campaigning-for-convenience-stores-03-12-2026/",
+      "source": "talkingretail.com",
+      "published_at": "2026-12-03T16:51:47+00:00",
+      "first_seen": "2026-12-04T15:08:11.286845+00:00",
+      "score": 75,
+      "summary": "The Scottish Budget includes increased Small Business Bonus Scheme thresholds and non-domestic rates relief, alongside additional investment in policing to address retail crime.",
+      "angle": "Regulatory changes to business rates and retail crime enforcement significantly impact the operating costs of independent retail chains.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "e80d9dd3ea2535ea",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "How States Can Advance College Student Success",
+      "url": "https://www.insidehighered.com/news/student-success/life-after-college/2026/12/04/how-states-can-advance-college-student-success",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "first_seen": "2026-12-04T15:08:11.286845+00:00",
+      "score": 85,
+      "summary": "State policymakers are increasingly tying higher education funding to post-graduation employment outcomes, wage data, and institutional accountability measures to drive economic mobility.",
+      "angle": "Shift toward outcomes-based funding and workforce alignment impacts curriculum development and demand for data-driven learning solutions.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "2a0c20ad9c44eb4b",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat",
+      "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/04/universities-urged-upgrade-cybersecurity",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "first_seen": "2026-12-04T15:08:11.286845+00:00",
+      "score": 85,
+      "summary": "Cybersecurity experts are urging universities to transition to post-quantum cryptography to protect sensitive student and research data against emerging threats from quantum computing and artificial intelligence.",
+      "angle": "Highlights critical data security infrastructure requirements and supply chain risks for education technology providers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "3419f6ace3b78582",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -784,34 +812,6 @@
       "score": 85,
       "summary": "A new AAUP report indicates faculty are increasingly using AI to manage administrative workloads caused by declining institutional support and staffing shortages.",
       "angle": "Highlights faculty resistance to AI-driven courseware and the tension between institutional austerity and pedagogical control.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "ab8c303c9b1b5db9",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "What Next for a Shrinking Sector?",
-      "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/03/what-next-shrinking-sector",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "first_seen": "2026-12-04T07:49:04.873959+00:00",
-      "score": 85,
-      "summary": "Higher education faces a period of 'managed descent' characterized by declining enrollments, excess capacity of 8.5 million seats, and mounting operational deficits across many institutions.",
-      "angle": "Declining institutional health and potential closures threaten the long-term addressable market for education publishing and learning technology providers.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "7e068690550503e5",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "Accreditors Can Help Solve the Transfer Credit Problem",
-      "url": "https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/03/accreditors-can-do-more-enforce-new-regulations",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "first_seen": "2026-12-04T07:49:04.873959+00:00",
-      "score": 85,
-      "summary": "New U.S. Department of Education regulations effective July 2027 will mandate stricter transparency and faster decision-making processes for higher education transfer-credit evaluations.",
-      "angle": "Regulatory shifts and AI-driven tools for credit evaluation will necessitate updated institutional technology and compliance solutions.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -871,6 +871,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "18e42d351062efa4",
+      "company": "Roof-Maker",
+      "industry": "UK construction products and glazing",
+      "title": "Housebuilding drags down construction activity again",
+      "url": "https://www.constructionnews.co.uk/buildings/housebuilding-drags-down-construction-activity-again-04-12-2026/",
+      "source": "constructionnews.co.uk",
+      "published_at": "2026-12-04T12:13:11+00:00",
+      "first_seen": "2026-12-04T15:08:11.286845+00:00",
+      "score": 85,
+      "summary": "The S&P Global UK Construction Purchasing Managers’ Index fell to 43 in November, marking the 23rd consecutive month of declining construction activity.",
+      "angle": "Indicates prolonged contraction in the UK construction market, signaling potential headwinds for demand in building products and glazing.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "e0bdb8d56483417a",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
@@ -910,20 +924,6 @@
       "score": 85,
       "summary": "Industry experts are urging contractors to involve specialist subcontractors earlier in the design process to avoid costly delays and regulatory issues on higher-risk building projects.",
       "angle": "Highlights a shift toward earlier manufacturer engagement, impacting how glazing and rooflight specifications are secured and validated.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "e0520cdb47f9c59c",
-      "company": "Roof-Maker",
-      "industry": "UK construction products and glazing",
-      "title": "Contractors may be overestimating competence, IOSH warns",
-      "url": "https://www.constructionnews.co.uk/buildings/building-safety/contractors-overconfident-on-competence-says-iosh-25-11-2026/",
-      "source": "constructionnews.co.uk",
-      "published_at": "2026-11-25T12:45:15+00:00",
-      "first_seen": "2026-11-26T07:48:25.014937+00:00",
-      "score": 85,
-      "summary": "The IOSH has warned that UK construction firms are overestimating their competence in managing safety risks, calling for better design-stage risk mitigation and improved supply chain accountability.",
-      "angle": "Highlights increasing regulatory and industry pressure on manufacturers to provide safer, more robust product specifications and design-stage safety data.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -989,12 +989,12 @@
     "companies_with_stories": 1,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 91,
-    "queued_candidates": 140,
-    "llm_requests_attempted": 101,
-    "llm_requests_succeeded": 101,
+    "providers_succeeded": 88,
+    "queued_candidates": 136,
+    "llm_requests_attempted": 75,
+    "llm_requests_succeeded": 73,
     "dropped_no_valid_date": 28,
-    "dropped_thin_page": 11,
+    "dropped_thin_page": 22,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 1,
     "carried_forward": 4
