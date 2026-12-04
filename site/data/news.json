@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T15:08:15.820954+00:00",
-  "digest_intro": "",
+  "generated_at": "2026-12-04T07:49:04.873959+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on sector news, with ten items covering the broader market landscape.",
   "archive_story_count": 23,
-  "last_digest_sent_at": "2026-12-03T07:49:17.895919+00:00",
+  "last_digest_sent_at": "2026-12-04T07:49:04.873959+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 0,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -252,7 +252,7 @@
   "sector_lookback_days": 10,
   "archive_days": 30,
   "story_count": 4,
-  "todays_story_count": 1,
+  "todays_story_count": 0,
   "stories": [
     {
       "id": "19e21fd28edc7254",
@@ -451,6 +451,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "66ae752f196095b7",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "SIA inspections find 50 suspected offences",
+      "url": "https://securityjournaluk.com/sia-inspections-find-50-suspected-offences/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-04T07:20:00+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
+      "score": 85,
+      "summary": "The Security Industry Authority conducted 717 checks on licence holders, identifying 50 suspected offences related to unlicensed conduct and breaches of licence conditions across the UK.",
+      "angle": "Highlights increased regulatory enforcement and scrutiny on security operative compliance, licensing standards, and business supply chain accountability.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "6f9a3bcb76e7b9d0",
       "company": "Clearway Group",
       "industry": "UK property and site security",
@@ -479,20 +493,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "59583eed1c24cd75",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "Drone Detection Systems: Technologies, Applications and the Future of Airspace Security",
-      "url": "https://securityjournaluk.com/drone-detection-system/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-11-24T06:47:57+00:00",
-      "first_seen": "2026-11-24T07:48:30.761744+00:00",
-      "score": 85,
-      "summary": "UK drone detection technology is evolving to address security gaps at critical sites, with new regulations mandating Remote ID for specific drone classes as of January 2026.",
-      "angle": "Highlights an emerging demand for integrated aerial security solutions within the broader UK site protection market.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "78c74be0d47a5899",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -504,6 +504,20 @@
       "score": 75,
       "summary": "Researchers at Rice University have developed a process to produce synthetic graphite for lithium-ion batteries in 0.2 seconds, potentially reducing production costs and energy usage by 80 per cent.",
       "angle": "Advancements in battery anode materials and faster charging capabilities directly impact the performance and cost-efficiency of e-bike power systems.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "cf2ef130ed14063c",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "Miles scales back use of EVs in Hamburg carsharing fleet",
+      "url": "https://www.electrive.com/2026/12/03/miles-scales-back-use-of-evs-in-hamburg-carsharing-fleet/",
+      "source": "electrive.com",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
+      "score": 65,
+      "summary": "Carsharing provider Miles Mobility is withdrawing most electric vehicles from its Hamburg fleet, citing economic challenges, procurement issues, and lower customer demand for EVs compared to combustion engines.",
+      "angle": "Highlights shifting consumer preferences and economic headwinds for shared electric mobility, potentially favouring personal micromobility alternatives.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -535,20 +549,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "cfb3cff2e3b82245",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "UK energy price cap increase could add up to £9 to EV charging costs",
-      "url": "https://www.electrive.com/2026/11/26/uk-energy-price-cap-increase-could-add-up-to-9-to-ev-charging-costs/",
-      "source": "electrive.com",
-      "published_at": "2026-11-26T14:30:00+00:00",
-      "first_seen": "2026-11-26T15:07:35.331696+00:00",
-      "score": 65,
-      "summary": "Ofgem has announced a 26 per cent increase in the electricity price cap for Q1 2027, raising the average unit rate to 32.69p per kWh.",
-      "angle": "Rising electricity costs for electric vehicles may increase consumer interest in low-energy, cost-effective micromobility alternatives like e-bikes.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "caf656c1fe71093e",
       "company": "Molinare",
       "industry": "TV and film post-production",
@@ -577,20 +577,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "ffab75e8cbbedae5",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Maxon Plus: New AI-Assisted Tools and 3D Review Services",
-      "url": "https://postperspective.com/maxon-plus-intros-new-ai-assisted-tools-and-3d-review-services/",
-      "source": "postperspective.com",
-      "published_at": "2026-11-23T19:08:30+00:00",
-      "first_seen": "2026-11-25T07:48:24.027152+00:00",
-      "score": 75,
-      "summary": "Maxon has launched Maxon Plus, a suite of AI-assisted tools for 3D modelling and texturing, alongside a new browser-based platform for asynchronous review and approval of creative assets.",
-      "angle": "Integration of generative AI and cloud-based review tools into standard post-production workflows enhances efficiency and remote collaboration capabilities.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "3fa9efc5f531bec9",
       "company": "Molinare",
       "industry": "TV and film post-production",
@@ -602,6 +588,20 @@
       "score": 65,
       "summary": "Director Simon Stone discusses the post-production workflow for his film Elsinore, highlighting the use of Evercast for remote editing and the importance of high-quality on-set sound recording.",
       "angle": "Highlights evolving remote collaboration workflows and the industry-wide emphasis on minimizing ADR through superior on-set sound capture.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "7b6ecd8a24ffde08",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Deposit return schemes cover 415 million people worldwide, Reloop reports",
+      "url": "https://www.packagingnews.co.uk/news/environment/deposit-return-schemes-cover-415-million-people-worldwide-reloop-reports-03-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-03T09:21:04+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
+      "score": 95,
+      "summary": "Research from Reloop indicates that deposit return schemes now cover 415 million people globally, with the UK's system scheduled for launch on 1 October 2027.",
+      "angle": "Regulatory shifts towards mandatory deposit return schemes significantly impact PET packaging collection rates and circular economy compliance requirements.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -633,31 +633,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "a6d501f7d312f2f1",
+      "id": "a9092bf453dc8e9d",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
-      "title": "Ellen MacArthur Foundation signatories report improvement but miss 2025 recycled plastic target",
-      "url": "https://www.packagingnews.co.uk/news/retailers/ellen-macarthur-foundation-signatories-report-improvement-but-miss-2025-recycled-plastic-target-01-12-2026",
+      "title": "Exchange for Change launches DRS container-testing service",
+      "url": "https://www.packagingnews.co.uk/news/environment/exchange-for-change-launches-drs-container-testing-service-03-12-2026",
       "source": "packagingnews.co.uk",
-      "published_at": "2026-12-01T08:39:01+00:00",
-      "first_seen": "2026-12-02T07:49:18.158899+00:00",
+      "published_at": "2026-12-03T09:55:39+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
       "score": 85,
-      "summary": "Signatories to the Ellen MacArthur Foundation’s Global Commitment reached 19% post-consumer recycled plastic in packaging by 2025, falling short of their collective 26% target.",
-      "angle": "Highlights industry-wide challenges in meeting recycled content targets, signalling potential regulatory pressure and shifting customer demand for sustainability.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "50f6600cfda5e4ac",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "Rugby fans put DRS to the test at Murrayfield stadium",
-      "url": "https://www.packagingnews.co.uk/news/markets/drinks/rugby-fans-put-drs-to-the-test-at-murrayfield-stadium-30-11-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-11-30T23:15:05+00:00",
-      "first_seen": "2026-12-03T07:49:17.895919+00:00",
-      "score": 85,
-      "summary": "Exchange For Change conducted Deposit Return Scheme trials at Murrayfield stadium using reverse vending machines ahead of the UK-wide scheme launch on 1 October 2027.",
-      "angle": "Provides critical insight into consumer behaviour and operational logistics for upcoming UK-wide beverage container recycling legislation.",
+      "summary": "Exchange for Change has commissioned Recoup to provide independent testing for non-standard drinks containers to assess their compatibility with reverse vending machines ahead of the UK DRS launch.",
+      "angle": "Provides critical regulatory and operational insight into container compatibility requirements for the upcoming UK Deposit Return Scheme.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -703,17 +689,17 @@
       "discovered_via": "GDELT"
     },
     {
-      "id": "e71283f480b7ee28",
+      "id": "cb11f65d8a513b39",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
-      "title": "Singapore courts AI firms in edge over its rival Hong Kong",
-      "url": "https://www.businesstimes.com.sg/singapore/singapore-courts-ai-firms-edge-over-its-rival-hong-kong",
-      "source": "businesstimes.com.sg",
-      "published_at": "2026-12-01T03:30:00+00:00",
-      "first_seen": "2026-12-01T07:49:13.935906+00:00",
+      "title": "CPU collab releases sovereign server for European AI",
+      "url": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
+      "source": "theregister.com",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
       "score": 85,
-      "summary": "Singapore is actively attracting global AI firms to establish regional hubs, positioning itself as a neutral, regulated test bed for deploying frontier AI models across Asia.",
-      "angle": "Highlights the growing importance of sovereign-aligned regulatory frameworks and government-led ecosystems for scaling enterprise AI internationally.",
+      "summary": "French CPU designer SiPearl and Dutch startup Axelera AI have launched a sovereign AI server aimed at reducing European dependence on non-European hardware.",
+      "angle": "Highlights the emergence of a domestic European hardware stack for sensitive, sovereign AI workloads.",
       "discovered_via": "GDELT"
     },
     {
@@ -773,59 +759,59 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "c0cfd792ca2b2982",
+      "id": "3419f6ace3b78582",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
-      "title": "In AI Era, Employers Want Workers With Human Skills",
-      "url": "https://www.insidehighered.com/news/students/careers/2026/12/02/ai-era-employers-want-workers-human-skills",
+      "title": "The State of the College Student Experience",
+      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/03/state-college-student-experience",
       "source": "insidehighered.com",
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
       "score": 85,
-      "summary": "A Lumina Foundation and Gallup survey reveals that employers prioritise durable human skills like communication and critical thinking over AI-specific technical expertise in entry-level candidates.",
-      "angle": "Informs curriculum development and learning outcomes, highlighting a shift towards soft skills over purely technical AI training.",
+      "summary": "A survey of 5,000 undergraduates reveals that students increasingly use AI for academic efficiency, though concerns persist regarding institutional trust and the effectiveness of AI detection tools.",
+      "angle": "Highlights shifting student learning behaviours and the critical need for AI-integrated, transparent educational tools and support systems.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "2892172f2ba5be4f",
+      "id": "c7ed12e05cc573b7",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
-      "title": "Updated ED Data Shows Earnings Test Could Impact More Students",
-      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/updated-data-shows-earnings-test-could-impact-more-students",
+      "title": "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds",
+      "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use",
       "source": "insidehighered.com",
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
       "score": 85,
-      "summary": "Updated data indicates that approximately 689,000 students are enrolled in higher education programs projected to fail the U.S. Department of Education's new earnings-based accountability metric.",
-      "angle": "Increased regulatory scrutiny on program outcomes impacts institutional demand for curriculum efficacy and student success tools.",
+      "summary": "A new AAUP report indicates faculty are increasingly using AI to manage administrative workloads caused by declining institutional support and staffing shortages.",
+      "angle": "Highlights faculty resistance to AI-driven courseware and the tension between institutional austerity and pedagogical control.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "2cc389822e879950",
+      "id": "ab8c303c9b1b5db9",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
-      "title": "College Board Hack Delays Early Applicants and Impacts SAT Takers",
-      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline",
+      "title": "What Next for a Shrinking Sector?",
+      "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/03/what-next-shrinking-sector",
       "source": "insidehighered.com",
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
       "score": 85,
-      "summary": "The College Board’s CSS Profile financial aid tool is currently offline following a cyberattack, causing significant disruption for students facing early-decision application deadlines.",
-      "angle": "Highlights critical cybersecurity risks and operational vulnerabilities for major education platforms handling sensitive student data and high-stakes admissions.",
+      "summary": "Higher education faces a period of 'managed descent' characterized by declining enrollments, excess capacity of 8.5 million seats, and mounting operational deficits across many institutions.",
+      "angle": "Declining institutional health and potential closures threaten the long-term addressable market for education publishing and learning technology providers.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "65e2f6169a835e9b",
+      "id": "7e068690550503e5",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
-      "title": "The Invisible Short List",
-      "url": "https://www.insidehighered.com/opinion/columns/call-action/2026/12/02/invisible-short-list-how-ai-shapes-college-search",
+      "title": "Accreditors Can Help Solve the Transfer Credit Problem",
+      "url": "https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/03/accreditors-can-do-more-enforce-new-regulations",
       "source": "insidehighered.com",
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
       "score": 85,
-      "summary": "Data indicates that 37 percent of undergraduates now use AI search engines to evaluate colleges, with 82 percent of those students removing institutions from their consideration lists based on results.",
-      "angle": "Highlights the critical shift in how prospective students research education, necessitating improved AI-optimised content and data accuracy.",
+      "summary": "New U.S. Department of Education regulations effective July 2027 will mandate stricter transparency and faster decision-making processes for higher education transfer-credit evaluations.",
+      "angle": "Regulatory shifts and AI-driven tools for credit evaluation will necessitate updated institutional technology and compliance solutions.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -941,6 +927,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "39a519be9b2f17dd",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014/",
+      "source": "roboticsandautomationnews.com",
+      "published_at": "2026-12-03T23:39:37+00:00",
+      "first_seen": "2026-12-04T07:49:04.873959+00:00",
+      "score": 85,
+      "summary": "Asylon Robotics secured a US Air Force contract to integrate Agility Robotics' humanoid robots into an autonomous aircraft inspection system alongside aerial and quadruped platforms.",
+      "angle": "Demonstrates the shift toward multi-robot, agentic AI architectures for complex industrial and aviation maintenance environments.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "1cc92ed750ced51f",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
@@ -981,20 +981,6 @@
       "summary": "Industrial automation increasingly requires treating network infrastructure as a core machine specification to ensure reliable latency, capacity, and failover for remote and mobile robotic operations.",
       "angle": "Highlights critical connectivity requirements for autonomous inspection robots operating in remote rail and aviation environments.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "8561ae977918daca",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Light rail vehicle demand moves from new lines to fleet replacement",
-      "url": "https://www.railwaygazette.com/light-rail/2026/12/03/light-rail-vehicle-demand-moves-from-new-lines-to-fleet-replacement/",
-      "source": "railwaygazette.com",
-      "published_at": "2026-12-03T06:00:44+00:00",
-      "first_seen": "2026-12-03T07:49:17.895919+00:00",
-      "score": 65,
-      "summary": "The global light rail vehicle market is shifting from new network construction towards fleet replacement, driven by aging assets in Europe and North America.",
-      "angle": "Fleet replacement cycles create opportunities for integrating autonomous inspection technology into new or refurbished rail assets.",
-      "discovered_via": "Sector RSS"
     }
   ],
   "run_summary": {
@@ -1003,14 +989,14 @@
     "companies_with_stories": 1,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 92,
-    "queued_candidates": 138,
-    "llm_requests_attempted": 16,
-    "llm_requests_succeeded": 3,
-    "dropped_no_valid_date": 29,
-    "dropped_thin_page": 9,
+    "providers_succeeded": 91,
+    "queued_candidates": 140,
+    "llm_requests_attempted": 101,
+    "llm_requests_succeeded": 101,
+    "dropped_no_valid_date": 28,
+    "dropped_thin_page": 11,
     "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 2,
+    "skipped_recently_evaluated": 1,
     "carried_forward": 4
   }
 }
