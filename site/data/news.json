@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T15:08:11.286845+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on 12 sector updates, as there is no news to report from our portfolio companies this morning.",
+  "generated_at": "2026-12-05T07:49:16.534940+00:00",
+  "digest_intro": "Good morning. Today's briefing features one update regarding Petainer, which has earned an A- CDP climate score for 2026.",
   "archive_story_count": 23,
-  "last_digest_sent_at": "2026-12-04T07:49:04.873959+00:00",
+  "last_digest_sent_at": "2026-12-05T07:49:16.534940+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -105,7 +105,7 @@
       "description": "PET packaging manufacturer, known for petainerKeg one-way kegs.",
       "website": "https://www.petainer.com/",
       "newsroom_url": "https://www.petainer.com/insights",
-      "story_count": 0,
+      "story_count": 1,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Petainer%22+OR+%22petainerKeg%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,8 +251,8 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 4,
-  "todays_story_count": 0,
+  "story_count": 5,
+  "todays_story_count": 1,
   "stories": [
     {
       "id": "19e21fd28edc7254",
@@ -285,6 +285,37 @@
       },
       "status": "ready",
       "discovered_via": "GDELT"
+    },
+    {
+      "id": "c0e7055f454d7fdd",
+      "company": "Petainer",
+      "company_domain": "petainer.com",
+      "industry": "PET and beverage packaging",
+      "title": "Petainer Earns A- CDP Climate Score for 2026",
+      "url": "https://www.petainer.com/insights/news/cdp-scores-2026",
+      "source": "petainer.com",
+      "published_at": "2026-12-02T12:00:00+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-12-05T07:49:16.534940+00:00",
+      "score": 90,
+      "tier": "lead",
+      "recency": "fresh",
+      "story_type": "Update",
+      "summary": "Petainer has achieved an A- rating for Climate Change in the 2026 CDP assessment, marking a significant improvement from their previous B rating.",
+      "why_it_matters": "This improvement demonstrates Petainer's operational progress in decarbonisation and transparency, validating their commitment to science-based targets and sustainable manufacturing practices.",
+      "verified_facts": [
+        "Petainer achieved an A- CDP Climate Change score and a B- Water Security score in 2026.",
+        "Scope 1 and 2 emissions are down 98% against the 2018 baseline.",
+        "100% of energy used in European manufacturing is from renewable sources."
+      ],
+      "warnings": [],
+      "drafts": {
+        "concise": "Petainer has been awarded an A- rating for Climate Change in the 2026 CDP assessment, reflecting a significant year-on-year improvement. This recognition highlights the company's progress in operational transparency and its commitment to science-based targets. Notably, Petainer has reduced Scope 1 and 2 emissions by 98% against its 2018 baseline, supported by the use of 100% renewable energy across its European manufacturing sites. These results underscore the company's ongoing efforts to integrate sustainability into its core packaging operations and value chain. #Sustainability #Packaging #CircularEconomy",
+        "investor": "Petainer continues to demonstrate strong ESG performance, achieving an A- rating for Climate Change in the 2026 CDP assessment. This improvement is underpinned by rigorous data management and operational efficiency, including a 98% reduction in Scope 1 and 2 emissions compared to 2018. By aligning its production with EU regulatory requirements for reuse and increasing the use of recycled content—reaching 38% of resin purchased—Petainer is effectively positioning itself to meet the growing market demand for sustainable packaging solutions. This progress reflects a disciplined approach to long-term value creation and environmental responsibility. #ESG #Investment #SustainableGrowth",
+        "people": "Congratulations to the team at Petainer for their improved 2026 CDP scores, achieving an A- for Climate Change and a B- for Water Security. This milestone is a testament to the hard work of the entire organisation in refining internal reporting and advancing sustainability initiatives. As Sustainability and Development Director Michael Joyes noted, this progress is a vital step toward the company's 2028 goal of an A rating. It is encouraging to see the team's dedication to operational transparency and science-based targets delivering such tangible environmental results. #TeamSuccess #Sustainability #Leadership"
+      },
+      "status": "ready",
+      "discovered_via": "Company newsroom"
     },
     {
       "id": "3ef91f7ee7888ecd",
@@ -381,6 +412,20 @@
   ],
   "sector_stories": [
     {
+      "id": "e117cf13a31d096a",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "IPC: The postal industry shows an average revenue growth of 1%",
+      "url": "https://postandparcel.info/163479/news/e-commerce/ipc-the-postal-industry-shows-an-average-revenue-growth-of-1/",
+      "source": "postandparcel.info",
+      "published_at": "2026-12-04T21:40:55+00:00",
+      "first_seen": "2026-12-05T07:49:16.534940+00:00",
+      "score": 85,
+      "summary": "The 2026 IPC Global Postal Industry Report indicates that global postal operators saw average revenue growth of 1% in 2025, driven by parcels despite declining mail volumes.",
+      "angle": "Provides critical benchmarking data on sector-wide revenue trends, parcel volume deceleration, and the ongoing shift toward e-commerce services.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "ba6348ded25b86ce",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -420,20 +465,6 @@
       "score": 85,
       "summary": "Royal Mail forecasts a record Black Friday period with parcel volumes rising 40% above average November levels, driven by earlier consumer spending and extended promotional periods.",
       "angle": "Provides critical market demand benchmarks and seasonal volume trends for UK parcel and e-commerce logistics planning.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "97dbfafc05e4090d",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "Posten Bring: It’s no longer enough for goods to arrive quickly",
-      "url": "https://postandparcel.info/163462/news/e-commerce/posten-bring-its-no-longer-enough-for-goods-to-arrive-quickly/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-01T17:44:21+00:00",
-      "first_seen": "2026-12-02T07:49:18.158899+00:00",
-      "score": 75,
-      "summary": "Posten Bring reports that parcel locker usage has grown by 40% as customers increasingly prioritise delivery flexibility and choice over speed alone during the peak e-commerce season.",
-      "angle": "Highlights the shift in consumer demand towards flexible, self-service delivery options as a critical component of e-commerce logistics.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -675,20 +706,6 @@
       "discovered_via": "GDELT"
     },
     {
-      "id": "f39fdcfbf3cdf8f8",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "Dell ( DELL ) Q3 2027 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/dell-dell-q3-2027-earnings-call-transcript/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published_at": "2026-11-25T05:15:00+00:00",
-      "first_seen": "2026-11-26T07:48:25.014937+00:00",
-      "score": 90,
-      "summary": "Dell reported record Q3 revenue of $54.9 billion, driven by a 291% increase in AI-optimized server revenue and a $132.3 billion backlog for AI infrastructure.",
-      "angle": "Highlights surging global demand for sovereign AI infrastructure and a shift toward high-density, liquid-cooled data centre architectures.",
-      "discovered_via": "GDELT"
-    },
-    {
       "id": "cb11f65d8a513b39",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -701,6 +718,34 @@
       "summary": "French CPU designer SiPearl and Dutch startup Axelera AI have launched a sovereign AI server aimed at reducing European dependence on non-European hardware.",
       "angle": "Highlights the emergence of a domestic European hardware stack for sensitive, sovereign AI workloads.",
       "discovered_via": "GDELT"
+    },
+    {
+      "id": "e71283f480b7ee28",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "Singapore courts AI firms in edge over its rival Hong Kong",
+      "url": "https://www.businesstimes.com.sg/singapore/singapore-courts-ai-firms-edge-over-its-rival-hong-kong",
+      "source": "businesstimes.com.sg",
+      "published_at": "2026-12-01T03:30:00+00:00",
+      "first_seen": "2026-12-05T07:49:16.534940+00:00",
+      "score": 85,
+      "summary": "Singapore is actively attracting global AI firms to establish regional hubs, leveraging its neutral position to facilitate AI deployment in regulated sectors like finance and government.",
+      "angle": "Highlights the growing importance of sovereign AI, regulatory navigation, and cross-border data sovereignty in the Asia-Pacific market.",
+      "discovered_via": "GDELT"
+    },
+    {
+      "id": "61dccd487e4a3ec7",
+      "company": "UOE",
+      "industry": "UK stationery and Post Office retail",
+      "title": "Scotland confirms raising of small business rate relief threshold",
+      "url": "https://www.talkingretail.com/news/industry-news/scotland-confirms-raising-of-small-business-rate-relief-threshold-04-12-2026/",
+      "source": "talkingretail.com",
+      "published_at": "2026-12-04T14:36:35+00:00",
+      "first_seen": "2026-12-05T07:49:16.534940+00:00",
+      "score": 85,
+      "summary": "The Scottish government is raising the small business rate relief threshold to £18,000 in rateable value for the 2027-2028 period.",
+      "angle": "Changes to business rates policy directly impact operational costs and profitability for independent retail chains in Scotland.",
+      "discovered_via": "Sector RSS"
     },
     {
       "id": "d677f48b99fc12bd",
@@ -742,20 +787,6 @@
       "score": 85,
       "summary": "Police investigating the Post Office Horizon scandal have narrowed their primary focus to 15 suspects, with the investigation team set to expand to 200 staff by April 2027.",
       "angle": "Ongoing reputational and regulatory scrutiny of the Post Office brand impacts all retail partners operating under its banner.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "8d22ce9089d3ea9a",
-      "company": "UOE",
-      "industry": "UK stationery and Post Office retail",
-      "title": "SGF welcomes Budget wins after campaigning for convenience stores",
-      "url": "https://www.talkingretail.com/featured/sgf-welcomes-budget-wins-after-campaigning-for-convenience-stores-03-12-2026/",
-      "source": "talkingretail.com",
-      "published_at": "2026-12-03T16:51:47+00:00",
-      "first_seen": "2026-12-04T15:08:11.286845+00:00",
-      "score": 75,
-      "summary": "The Scottish Budget includes increased Small Business Bonus Scheme thresholds and non-domestic rates relief, alongside additional investment in policing to address retail crime.",
-      "angle": "Regulatory changes to business rates and retail crime enforcement significantly impact the operating costs of independent retail chains.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -986,15 +1017,15 @@
   "run_summary": {
     "companies_checked": 13,
     "companies_enriched": [],
-    "companies_with_stories": 1,
+    "companies_with_stories": 2,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 88,
-    "queued_candidates": 136,
-    "llm_requests_attempted": 75,
-    "llm_requests_succeeded": 73,
-    "dropped_no_valid_date": 28,
-    "dropped_thin_page": 22,
+    "providers_succeeded": 95,
+    "queued_candidates": 137,
+    "llm_requests_attempted": 96,
+    "llm_requests_succeeded": 96,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 15,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 1,
     "carried_forward": 4
