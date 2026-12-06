@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:48:34.643120+00:00",
+  "generated_at": "2026-12-06T15:07:37.221344+00:00",
   "stories": [
     {
       "id": "5430cad38a053fe9",
@@ -733,6 +733,38 @@
       },
       "status": "ready",
       "discovered_via": "Google News RSS"
+    },
+    {
+      "id": "19e21fd28edc7254",
+      "company": "McGraw Hill",
+      "company_domain": "mheducation.com",
+      "industry": "Education publishing and edtech",
+      "title": "McGraw Hill ( MH ) Q2 2027 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/mcgraw-hill-mh-q2-2027-earnings-call-transcript/?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published_at": "2026-11-06T09:30:00+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-11-06T15:08:01.815185+00:00",
+      "score": 95,
+      "tier": "lead",
+      "recency": "fresh",
+      "story_type": "Update",
+      "summary": "McGraw Hill reported its fiscal Q2 2027 results, highlighting a shift toward digital and recurring revenue streams, which now represent 60% and 71% of the business mix respectively. The company also announced the acquisitions of TeachFX and Teachally to bolster its AI-driven curriculum and coaching capabilities.",
+      "why_it_matters": "The results demonstrate the company's successful transition to a digital-first, recurring revenue model. Strategic investments in AI, including partnerships with Microsoft and Anthropic, and the acquisition of specialized edtech firms position the company for a projected growth inflection in fiscal year 2028.",
+      "verified_facts": [
+        "Total revenue for fiscal Q2 2027 was $632.2 million.",
+        "Acquired TeachFX for $24.0 million and Teachally for $5.2 million.",
+        "Robin Lucas appointed as President of Higher Education and Jana Thompson as President of K-12.",
+        "Digital revenue increased 5.6% year over year in the first half of fiscal 2027."
+      ],
+      "warnings": [],
+      "drafts": {
+        "concise": "McGraw Hill has released its fiscal Q2 2027 earnings, reporting a strategic pivot toward digital and recurring revenue models. Digital revenue grew 5.6% year-over-year in the first half, supported by over 100 million active curriculum licenses globally. The company also announced the acquisitions of TeachFX and Teachally to enhance its AI-enabled teaching tools. Additionally, the firm confirmed leadership changes, appointing Robin Lucas as President of Higher Education and Jana Thompson as President of K-12. These developments reflect a continued focus on operational efficiency and the integration of advanced AI technologies across their K-12 and higher education portfolios as they prepare for the upcoming English Language Arts market cycle. #McGrawHill #EdTech #FinancialResults",
+        "investor": "McGraw Hill’s Q2 2027 results underscore the strength of its transition to a recurring revenue model, which now accounts for 71% of the business mix. With $632.2 million in quarterly revenue and a robust Remaining Performance Obligation of $1.791 billion, the company is demonstrating clear revenue visibility. Management is actively scaling its AI capabilities through partnerships with Microsoft and Anthropic, alongside the strategic acquisitions of TeachFX and Teachally. These investments, combined with a disciplined approach to debt reduction—totalling $700 million since the IPO—position the company for a multiyear growth inflection in fiscal 2028. The firm remains focused on margin expansion and capturing share in the evolving education market. #Investment #GrowthStrategy #Education",
+        "people": "We are pleased to note the leadership appointments at McGraw Hill as they continue to execute their long-term growth strategy. Robin Lucas has been named President of Higher Education, and Jana Thompson has been appointed President of K-12. These appointments come at a pivotal time for the company as it integrates agentic AI into its curriculum offerings and prepares for the upcoming K-12 English Language Arts super-cycle. With over 100 million active curriculum licenses globally, the company continues to rely on strong leadership to drive pedagogical trust and digital adoption. We look forward to seeing the impact of these appointments on the company’s continued innovation in the global education sector. #Leadership #Education #Management"
+      },
+      "status": "ready",
+      "discovered_via": "GDELT"
     }
   ]
 }

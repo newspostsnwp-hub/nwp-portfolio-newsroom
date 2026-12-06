@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T07:48:34.643120+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses on one sector update, with no specific news to report from Future Maintenance Technologies or the wider portfolio.",
-  "archive_story_count": 23,
+  "generated_at": "2026-12-06T15:07:37.221344+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on five sector-related updates, as there is no specific news to report from the portfolio companies this morning.",
+  "archive_story_count": 24,
   "last_digest_sent_at": "2026-12-06T07:48:34.643120+00:00",
   "companies": [
     {
@@ -162,7 +162,7 @@
       "description": "Global education publishing and learning technology company.",
       "website": "https://www.mheducation.com/",
       "newsroom_url": "https://www.mheducation.com/news-media.html",
-      "story_count": 4,
+      "story_count": 3,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22McGraw+Hill+Education%22+OR+%22McGraw-Hill%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,41 +251,9 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 5,
+  "story_count": 4,
   "todays_story_count": 0,
   "stories": [
-    {
-      "id": "19e21fd28edc7254",
-      "company": "McGraw Hill",
-      "company_domain": "mheducation.com",
-      "industry": "Education publishing and edtech",
-      "title": "McGraw Hill ( MH ) Q2 2027 Earnings Call Transcript",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/mcgraw-hill-mh-q2-2027-earnings-call-transcript/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published_at": "2026-11-06T09:30:00+00:00",
-      "date_estimated": false,
-      "first_seen": "2026-11-06T15:08:01.815185+00:00",
-      "score": 95,
-      "tier": "lead",
-      "recency": "fresh",
-      "story_type": "Update",
-      "summary": "McGraw Hill reported its fiscal Q2 2027 results, highlighting a shift toward digital and recurring revenue streams, which now represent 60% and 71% of the business mix respectively. The company also announced the acquisitions of TeachFX and Teachally to bolster its AI-driven curriculum and coaching capabilities.",
-      "why_it_matters": "The results demonstrate the company's successful transition to a digital-first, recurring revenue model. Strategic investments in AI, including partnerships with Microsoft and Anthropic, and the acquisition of specialized edtech firms position the company for a projected growth inflection in fiscal year 2028.",
-      "verified_facts": [
-        "Total revenue for fiscal Q2 2027 was $632.2 million.",
-        "Acquired TeachFX for $24.0 million and Teachally for $5.2 million.",
-        "Robin Lucas appointed as President of Higher Education and Jana Thompson as President of K-12.",
-        "Digital revenue increased 5.6% year over year in the first half of fiscal 2027."
-      ],
-      "warnings": [],
-      "drafts": {
-        "concise": "McGraw Hill has released its fiscal Q2 2027 earnings, reporting a strategic pivot toward digital and recurring revenue models. Digital revenue grew 5.6% year-over-year in the first half, supported by over 100 million active curriculum licenses globally. The company also announced the acquisitions of TeachFX and Teachally to enhance its AI-enabled teaching tools. Additionally, the firm confirmed leadership changes, appointing Robin Lucas as President of Higher Education and Jana Thompson as President of K-12. These developments reflect a continued focus on operational efficiency and the integration of advanced AI technologies across their K-12 and higher education portfolios as they prepare for the upcoming English Language Arts market cycle. #McGrawHill #EdTech #FinancialResults",
-        "investor": "McGraw Hill’s Q2 2027 results underscore the strength of its transition to a recurring revenue model, which now accounts for 71% of the business mix. With $632.2 million in quarterly revenue and a robust Remaining Performance Obligation of $1.791 billion, the company is demonstrating clear revenue visibility. Management is actively scaling its AI capabilities through partnerships with Microsoft and Anthropic, alongside the strategic acquisitions of TeachFX and Teachally. These investments, combined with a disciplined approach to debt reduction—totalling $700 million since the IPO—position the company for a multiyear growth inflection in fiscal 2028. The firm remains focused on margin expansion and capturing share in the evolving education market. #Investment #GrowthStrategy #Education",
-        "people": "We are pleased to note the leadership appointments at McGraw Hill as they continue to execute their long-term growth strategy. Robin Lucas has been named President of Higher Education, and Jana Thompson has been appointed President of K-12. These appointments come at a pivotal time for the company as it integrates agentic AI into its curriculum offerings and prepares for the upcoming K-12 English Language Arts super-cycle. With over 100 million active curriculum licenses globally, the company continues to rely on strong leadership to drive pedagogical trust and digital adoption. We look forward to seeing the impact of these appointments on the company’s continued innovation in the global education sector. #Leadership #Education #Management"
-      },
-      "status": "ready",
-      "discovered_via": "GDELT"
-    },
     {
       "id": "c0e7055f454d7fdd",
       "company": "Petainer",
@@ -496,20 +464,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "114a60fd85598608",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "The trends set to shape alarm and intruder detection in 2027",
-      "url": "https://securityjournaluk.com/alarm-and-intruder-detection-trends-in-2027/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-11-26T12:05:37+00:00",
-      "first_seen": "2026-11-27T07:48:42.219479+00:00",
-      "score": 85,
-      "summary": "The UK PSTN switch-off on 31 January 2027 necessitates upgrading legacy alarm systems to digital or wireless communication pathways to maintain connectivity.",
-      "angle": "Critical infrastructure transition requiring urgent upgrades to alarm and intruder detection systems across the UK property sector.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "29766a5354803516",
       "company": "Clearway Group",
       "industry": "UK property and site security",
@@ -521,6 +475,20 @@
       "score": 75,
       "summary": "Devon & Cornwall Police partnered with Auror to implement a retail crime intelligence platform, resulting in faster investigations and a 64% increase in retail crime charge rates.",
       "angle": "Demonstrates how digital intelligence platforms are improving police-retailer collaboration and increasing conviction rates for high-volume business crime.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "646fb958732a2ea3",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "UK launches new military command centre",
+      "url": "https://securityjournaluk.com/uk-launches-new-military-command-centre/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-02T08:51:20+00:00",
+      "first_seen": "2026-12-06T15:07:37.221344+00:00",
+      "score": 75,
+      "summary": "The UK Ministry of Defence has launched the Homeland Joint Command to coordinate the protection of military bases and Critical National Infrastructure against state-sponsored threats and sabotage.",
+      "angle": "Increased government focus on protecting Critical National Infrastructure creates potential demand for high-level physical and electronic security services.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -636,20 +604,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "4e4f732c204513d0",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "PackUK EPR fees for 2026/2027 assessment year higher than illustrative estimates",
-      "url": "https://www.packagingnews.co.uk/news/environment/legislation/packuk-epr-fees-for-2026-2027-assessment-year-higher-than-illustrative-estimates-26-11-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-11-26T09:45:13+00:00",
-      "first_seen": "2026-11-26T15:07:35.331696+00:00",
-      "score": 95,
-      "summary": "PackUK confirmed 2026/2027 packaging EPR waste management fees are higher than previous illustrative estimates, with plastic base fees increasing by approximately 19% compared to the 2025/26 period.",
-      "angle": "Increased EPR costs for plastic packaging impact operational overheads and necessitate strategic focus on recyclability modulation.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "9ec2df8c0b75f0e2",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -675,6 +629,20 @@
       "score": 90,
       "summary": "UK PET manufacturers warn that proposed tariff-rate quotas and a 65% duty on imported PET resin could disadvantage domestic packaging production compared to imported finished goods.",
       "angle": "Potential structural cost disadvantages and supply chain risks for UK-based PET packaging manufacturers due to proposed trade remedies.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "a9092bf453dc8e9d",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Exchange for Change launches DRS container-testing service",
+      "url": "https://www.packagingnews.co.uk/news/environment/exchange-for-change-launches-drs-container-testing-service-03-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-03T09:55:39+00:00",
+      "first_seen": "2026-12-06T15:07:37.221344+00:00",
+      "score": 85,
+      "summary": "Exchange for Change has commissioned Recoup to provide independent testing for non-standard drinks containers to assess their compatibility with reverse vending machines ahead of the UK DRS launch.",
+      "angle": "Provides critical regulatory and technical insight into container compatibility requirements for the upcoming UK Deposit Return Scheme.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -818,6 +786,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "0b7386ffb0c06532",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "ED Rescinds ‘Outdated’ Guidance Docs",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/ed-rescinds-outdated-guidance-docs",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "first_seen": "2026-12-06T15:07:37.221344+00:00",
+      "score": 85,
+      "summary": "The U.S. Department of Education has rescinded 118 guidance documents, including those related to diversity, equity, inclusion, and student support, citing them as outdated or unnecessary.",
+      "angle": "Significant regulatory shift impacting institutional compliance, policy frameworks, and curriculum standards within the higher education publishing market.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "3419f6ace3b78582",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -829,20 +811,6 @@
       "score": 85,
       "summary": "A survey of 5,000 undergraduates reveals that students increasingly use AI for academic efficiency, though concerns persist regarding institutional trust and the effectiveness of AI detection tools.",
       "angle": "Highlights shifting student learning behaviours and the critical need for AI-integrated, transparent educational tools and support systems.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "c7ed12e05cc573b7",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds",
-      "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "first_seen": "2026-12-04T07:49:04.873959+00:00",
-      "score": 85,
-      "summary": "A new AAUP report indicates faculty are increasingly using AI to manage administrative workloads caused by declining institutional support and staffing shortages.",
-      "angle": "Highlights faculty resistance to AI-driven courseware and the tension between institutional austerity and pedagogical control.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -986,20 +954,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "d55964441d253f2f",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Physical AI model outpaces human operator in robot manipulation tests",
-      "url": "https://roboticsandautomationnews.com/2026/11/26/physical-ai-model-outpaces-human-operator-in-robot-manipulation-tests/107719/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-11-26T10:21:17+00:00",
-      "first_seen": "2026-11-27T07:48:42.219479+00:00",
-      "score": 85,
-      "summary": "New physical AI models based on video-action architectures have outperformed human operators in speed and demonstrated improved reliability in robotic manipulation tasks.",
-      "angle": "Video-based world-action models offer significant potential for increasing the speed and autonomous reliability of industrial inspection robotics.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "d5c1e314dfe8378e",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
@@ -1012,6 +966,20 @@
       "summary": "Generative Bionics is developing humanoid robots with full-body tactile sensing and independent safety-critical control systems to enable safe operation alongside humans in industrial environments.",
       "angle": "Highlights the critical industry shift from vision-only AI to multimodal tactile sensing for safety-critical autonomous robotics.",
       "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "550e782a086b4836",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "Toray develops flexible carbon fiber rope stronger than conventional carbon fiber-reinforced plastic",
+      "url": "https://roboticsandautomationnews.com/2026/12/06/toray-develops-flexible-carbon-fiber-rope-stronger-than-conventional-carbon-fiber-reinforced-plastic/108161/",
+      "source": "roboticsandautomationnews.com",
+      "published_at": "2026-12-06T14:54:06+00:00",
+      "first_seen": "2026-12-06T15:07:37.221344+00:00",
+      "score": 65,
+      "summary": "Toray Industries has developed a resin-free carbon fiber rope that offers 21 percent higher tensile strength than conventional carbon fiber-reinforced plastic while maintaining flexibility.",
+      "angle": "New lightweight, high-strength materials could enhance the durability and design of autonomous inspection robot components.",
+      "discovered_via": "Sector RSS"
     }
   ],
   "run_summary": {
@@ -1020,14 +988,14 @@
     "companies_with_stories": 2,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 85,
-    "queued_candidates": 133,
-    "llm_requests_attempted": 88,
-    "llm_requests_succeeded": 88,
-    "dropped_no_valid_date": 27,
-    "dropped_thin_page": 18,
+    "providers_succeeded": 81,
+    "queued_candidates": 134,
+    "llm_requests_attempted": 82,
+    "llm_requests_succeeded": 82,
+    "dropped_no_valid_date": 28,
+    "dropped_thin_page": 24,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
-    "carried_forward": 5
+    "carried_forward": 4
   }
 }
