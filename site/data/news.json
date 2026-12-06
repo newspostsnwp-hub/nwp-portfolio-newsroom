@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T15:08:13.285009+00:00",
-  "digest_intro": "Good morning. Today's briefing features one update regarding Petainer, which has earned an A- CDP climate score for 2026.",
+  "generated_at": "2026-12-06T07:48:34.643120+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses on one sector update, with no specific news to report from Future Maintenance Technologies or the wider portfolio.",
   "archive_story_count": 23,
-  "last_digest_sent_at": "2026-12-05T07:49:16.534940+00:00",
+  "last_digest_sent_at": "2026-12-06T07:48:34.643120+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -252,7 +252,7 @@
   "sector_lookback_days": 10,
   "archive_days": 30,
   "story_count": 5,
-  "todays_story_count": 1,
+  "todays_story_count": 0,
   "stories": [
     {
       "id": "19e21fd28edc7254",
@@ -1000,17 +1000,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "6123a31d9b73839b",
+      "id": "d5c1e314dfe8378e",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Flexoo secures €2.4 million to advance tactile intelligence for robots",
-      "url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/",
+      "title": "Interview with Generative Bionics CEO: ‘A machine that is clever on average is not the same as a machine that is safe in the worst case’",
+      "url": "https://roboticsandautomationnews.com/2026/12/06/interview-with-generative-bionics-ceo-a-machine-that-is-clever-on-average-is-not-the-same-as-a-machine-that-is-safe-in-the-worst-case/108147/",
       "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-04T18:43:21+00:00",
-      "first_seen": "2026-12-05T15:08:13.285009+00:00",
+      "published_at": "2026-12-06T02:50:07+00:00",
+      "first_seen": "2026-12-06T07:48:34.643120+00:00",
       "score": 75,
-      "summary": "German firm Flexoo secured €2.4 million in funding to develop Reflex, a tactile-first physical AI platform that enhances robotic sensing of pressure, slippage, and object deformation.",
-      "angle": "Advancements in tactile sensing offer potential to improve precision and reliability in autonomous robotic inspection and manipulation tasks.",
+      "summary": "Generative Bionics is developing humanoid robots with full-body tactile sensing and independent safety-critical control systems to enable safe operation alongside humans in industrial environments.",
+      "angle": "Highlights the critical industry shift from vision-only AI to multimodal tactile sensing for safety-critical autonomous robotics.",
       "discovered_via": "Sector RSS"
     }
   ],
@@ -1020,13 +1020,13 @@
     "companies_with_stories": 2,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 61,
-    "queued_candidates": 126,
-    "llm_requests_attempted": 89,
-    "llm_requests_succeeded": 89,
-    "dropped_no_valid_date": 30,
-    "dropped_thin_page": 4,
-    "dropped_not_about_company": 3,
+    "providers_succeeded": 85,
+    "queued_candidates": 133,
+    "llm_requests_attempted": 88,
+    "llm_requests_succeeded": 88,
+    "dropped_no_valid_date": 27,
+    "dropped_thin_page": 18,
+    "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
     "carried_forward": 5
   }
