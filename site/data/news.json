@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T07:48:40.020117+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on three sector-related updates, as there is no specific news to report from our portfolio companies.",
+  "generated_at": "2026-12-07T15:08:18.114478+00:00",
+  "digest_intro": "",
   "archive_story_count": 24,
   "last_digest_sent_at": "2026-12-07T07:48:40.020117+00:00",
   "companies": [
@@ -201,7 +201,7 @@
       "website": "https://roof-maker.co.uk/",
       "newsroom_url": "https://roof-maker.co.uk/blog/",
       "story_count": 0,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Roof-Maker+rooflights%22+OR+%22Roofmaker+rooflights%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Roof-Maker+rooflights%22+OR+%22Roofmaker+rooflights%22&tbm=nws",
@@ -912,20 +912,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "71ed8a4ac210cf3f",
-      "company": "Roof-Maker",
-      "industry": "UK construction products and glazing",
-      "title": "Contractors urged to ditch ‘divide and conquer’ procurement",
-      "url": "https://www.constructionnews.co.uk/buildings/building-safety/contractors-urged-to-ditch-divide-and-conquer-procurement-27-11-2026/",
-      "source": "constructionnews.co.uk",
-      "published_at": "2026-11-27T12:45:51+00:00",
-      "first_seen": "2026-11-27T15:07:39.966944+00:00",
-      "score": 85,
-      "summary": "Industry experts are urging contractors to involve specialist subcontractors earlier in the design process to avoid costly delays and regulatory issues on higher-risk building projects.",
-      "angle": "Highlights a shift toward earlier manufacturer engagement, impacting how glazing and rooflight specifications are secured and validated.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "39a519be9b2f17dd",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
@@ -988,12 +974,12 @@
     "companies_with_stories": 2,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 86,
+    "providers_succeeded": 82,
     "queued_candidates": 128,
-    "llm_requests_attempted": 79,
-    "llm_requests_succeeded": 79,
-    "dropped_no_valid_date": 27,
-    "dropped_thin_page": 22,
+    "llm_requests_attempted": 22,
+    "llm_requests_succeeded": 0,
+    "dropped_no_valid_date": 28,
+    "dropped_thin_page": 14,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
     "carried_forward": 4
