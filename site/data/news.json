@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T15:07:37.221344+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on five sector-related updates, as there is no specific news to report from the portfolio companies this morning.",
+  "generated_at": "2026-12-07T07:48:40.020117+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on three sector-related updates, as there is no specific news to report from our portfolio companies.",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-06T07:48:34.643120+00:00",
+  "last_digest_sent_at": "2026-12-07T07:48:40.020117+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -408,20 +408,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "2e8cb6bfed428718",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "ParcelHero: Retailers should prepare now for early, heavy parcel demand.",
-      "url": "https://postandparcel.info/163415/news/e-commerce/parcelhero-retailers-should-prepare-now-for-early-heavy-parcel-demand/",
-      "source": "postandparcel.info",
-      "published_at": "2026-11-26T17:36:06+00:00",
-      "first_seen": "2026-11-27T07:48:42.219479+00:00",
-      "score": 85,
-      "summary": "ONS data indicates UK online spending rose 8.9% compared to October 2025, with online sales accounting for 29.2% of total retail activity.",
-      "angle": "Provides critical volume forecasts for peak season planning and capacity management across the UK delivery sector.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "97dbfafc05e4090d",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -436,6 +422,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "2538e54afad7e872",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "One in five refrains from online shopping out of fear of fraud",
+      "url": "https://postandparcel.info/163481/news/e-commerce/one-in-five-refrains-from-online-shopping-out-of-fear-of-fraud/",
+      "source": "postandparcel.info",
+      "published_at": "2026-12-04T06:43:18+00:00",
+      "first_seen": "2026-12-07T07:48:40.020117+00:00",
+      "score": 65,
+      "summary": "Research indicates that 22% of Swedish consumers occasionally avoid online shopping due to fears of fraud, with scammers frequently exploiting parcel delivery notifications to deceive recipients.",
+      "angle": "Rising consumer fraud concerns and delivery-related phishing scams can negatively impact e-commerce volumes and trust in logistics providers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "66ae752f196095b7",
       "company": "Clearway Group",
       "industry": "UK property and site security",
@@ -447,20 +447,6 @@
       "score": 85,
       "summary": "The Security Industry Authority conducted 717 checks on licence holders, identifying 50 suspected offences related to unlicensed conduct and breaches of licence conditions across the UK.",
       "angle": "Highlights increased regulatory enforcement and scrutiny on security operative compliance, licensing standards, and business supply chain accountability.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "6f9a3bcb76e7b9d0",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "As threats heighten, access intelligence is a must",
-      "url": "https://securityjournaluk.com/as-threats-heighten-access-intel-is-a-must/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-11-27T07:30:00+00:00",
-      "first_seen": "2026-11-27T07:48:42.219479+00:00",
-      "score": 85,
-      "summary": "Martyn’s Law, effective Spring 2027, mandates that public venues implement robust security and emergency procedures, with potential fines for non-compliance reaching up to £18 million.",
-      "angle": "Regulatory pressure regarding Martyn's Law increases demand for integrated access control and site security compliance solutions.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -489,6 +475,20 @@
       "score": 75,
       "summary": "The UK Ministry of Defence has launched the Homeland Joint Command to coordinate the protection of military bases and Critical National Infrastructure against state-sponsored threats and sabotage.",
       "angle": "Increased government focus on protecting Critical National Infrastructure creates potential demand for high-level physical and electronic security services.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "b74153d09b7ddfed",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "Paxton’s Solo wins Software Product Innovation of the Year",
+      "url": "https://securityjournaluk.com/paxtons-solo-product-innovation-of-the-year/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-04T10:36:21+00:00",
+      "first_seen": "2026-12-07T07:48:40.020117+00:00",
+      "score": 65,
+      "summary": "Paxton’s cloud-hosted, mobile-first access control system, Solo, has won Software Product Innovation of the Year at the 2026 Security & Fire Awards for Excellence.",
+      "angle": "Highlights market demand for scalable, mobile-managed, and network-independent access control solutions in remote or temporary site environments.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -968,17 +968,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "550e782a086b4836",
+      "id": "5a6e95add08b41ba",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Toray develops flexible carbon fiber rope stronger than conventional carbon fiber-reinforced plastic",
-      "url": "https://roboticsandautomationnews.com/2026/12/06/toray-develops-flexible-carbon-fiber-rope-stronger-than-conventional-carbon-fiber-reinforced-plastic/108161/",
+      "title": "Interview with GEFIT’s Raffaella Zavattaro: ‘Intelligent machines should not replace people but enhance their capabilities’",
+      "url": "https://roboticsandautomationnews.com/2026/12/06/interview-with-gefits-raffaella-zavattaro-intelligent-machines-should-not-replace-people-but-enhance-their-capabilities/108183/",
       "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-06T14:54:06+00:00",
-      "first_seen": "2026-12-06T15:07:37.221344+00:00",
+      "published_at": "2026-12-06T20:51:50+00:00",
+      "first_seen": "2026-12-07T07:48:40.020117+00:00",
       "score": 65,
-      "summary": "Toray Industries has developed a resin-free carbon fiber rope that offers 21 percent higher tensile strength than conventional carbon fiber-reinforced plastic while maintaining flexibility.",
-      "angle": "New lightweight, high-strength materials could enhance the durability and design of autonomous inspection robot components.",
+      "summary": "GEFIT is developing AI-driven industrial automation, including local AI assistants for maintenance technicians and collaborative robots designed to enhance human capabilities rather than replace them.",
+      "angle": "Highlights industry trends in human-centric design, local AI processing for maintenance, and pragmatic, problem-focused automation development.",
       "discovered_via": "Sector RSS"
     }
   ],
@@ -988,12 +988,12 @@
     "companies_with_stories": 2,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 81,
-    "queued_candidates": 134,
-    "llm_requests_attempted": 82,
-    "llm_requests_succeeded": 82,
-    "dropped_no_valid_date": 28,
-    "dropped_thin_page": 24,
+    "providers_succeeded": 86,
+    "queued_candidates": 128,
+    "llm_requests_attempted": 79,
+    "llm_requests_succeeded": 79,
+    "dropped_no_valid_date": 27,
+    "dropped_thin_page": 22,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
     "carried_forward": 4
