@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T15:08:18.114478+00:00",
-  "digest_intro": "",
+  "generated_at": "2026-12-08T07:49:18.934219+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on sector news, covering 11 items of interest across the wider market.",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-07T07:48:40.020117+00:00",
+  "last_digest_sent_at": "2026-12-08T07:49:18.934219+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 0,
-      "sector_count": 3,
+      "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -201,7 +201,7 @@
       "website": "https://roof-maker.co.uk/",
       "newsroom_url": "https://roof-maker.co.uk/blog/",
       "story_count": 0,
-      "sector_count": 3,
+      "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Roof-Maker+rooflights%22+OR+%22Roofmaker+rooflights%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Roof-Maker+rooflights%22+OR+%22Roofmaker+rooflights%22&tbm=nws",
@@ -408,6 +408,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "ebc36ffc5b439895",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "UK Post Office to “support Joybuy customers with all their parcel needs”",
+      "url": "https://postandparcel.info/163487/news/e-commerce/uk-post-office-to-support-joybuy-customers-with-all-their-parcel-needs/",
+      "source": "postandparcel.info",
+      "published_at": "2026-12-07T08:25:39+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "score": 75,
+      "summary": "The UK Post Office has partnered with e-commerce platform Joybuy to provide parcel collection and drop-off services at 1,200 branches, with plans to expand further by 2028.",
+      "angle": "Highlights the Post Office's aggressive expansion into third-party e-commerce logistics and its strategy to capture parcel volume.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "97dbfafc05e4090d",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -422,20 +436,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "2538e54afad7e872",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "One in five refrains from online shopping out of fear of fraud",
-      "url": "https://postandparcel.info/163481/news/e-commerce/one-in-five-refrains-from-online-shopping-out-of-fear-of-fraud/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-04T06:43:18+00:00",
-      "first_seen": "2026-12-07T07:48:40.020117+00:00",
-      "score": 65,
-      "summary": "Research indicates that 22% of Swedish consumers occasionally avoid online shopping due to fears of fraud, with scammers frequently exploiting parcel delivery notifications to deceive recipients.",
-      "angle": "Rising consumer fraud concerns and delivery-related phishing scams can negatively impact e-commerce volumes and trust in logistics providers.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "66ae752f196095b7",
       "company": "Clearway Group",
       "industry": "UK property and site security",
@@ -447,6 +447,20 @@
       "score": 85,
       "summary": "The Security Industry Authority conducted 717 checks on licence holders, identifying 50 suspected offences related to unlicensed conduct and breaches of licence conditions across the UK.",
       "angle": "Highlights increased regulatory enforcement and scrutiny on security operative compliance, licensing standards, and business supply chain accountability.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "815db7436c8f53fa",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "National recognition for SFJ Awards’ collaboration with NaCTSO",
+      "url": "https://securityjournaluk.com/recognition-sfj-collaboration-with-nactso/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-07T11:03:42+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "score": 75,
+      "summary": "SFJ Awards and NaCTSO have launched a Level 3 qualification in Counter-Terrorism Protective Security and Preparedness, aligned with the Terrorism (Protection of Premises) Act 2025.",
+      "angle": "Highlights regulatory focus on counter-terrorism preparedness and professional standards for public-facing site security under Martyn's Law.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -475,20 +489,6 @@
       "score": 75,
       "summary": "The UK Ministry of Defence has launched the Homeland Joint Command to coordinate the protection of military bases and Critical National Infrastructure against state-sponsored threats and sabotage.",
       "angle": "Increased government focus on protecting Critical National Infrastructure creates potential demand for high-level physical and electronic security services.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "b74153d09b7ddfed",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "Paxton’s Solo wins Software Product Innovation of the Year",
-      "url": "https://securityjournaluk.com/paxtons-solo-product-innovation-of-the-year/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-12-04T10:36:21+00:00",
-      "first_seen": "2026-12-07T07:48:40.020117+00:00",
-      "score": 65,
-      "summary": "Paxton’s cloud-hosted, mobile-first access control system, Solo, has won Software Product Innovation of the Year at the 2026 Security & Fire Awards for Excellence.",
-      "angle": "Highlights market demand for scalable, mobile-managed, and network-independent access control solutions in remote or temporary site environments.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -576,6 +576,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "32091478830a89a2",
+      "company": "Molinare",
+      "industry": "TV and film post-production",
+      "title": "Codex Intros 80Gbps Thunderbolt-Compatible CompactDrive Reader",
+      "url": "https://postperspective.com/codex-intros-80gbps-thunderbolt-compatible-compactdrive-reader/",
+      "source": "postperspective.com",
+      "published_at": "2026-12-07T23:23:14+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "score": 65,
+      "summary": "Codex has launched the CompactDrive Reader XTS, an 80Gbps USB4-compatible device featuring NFC-enabled security and improved data transfer speeds for professional production workflows.",
+      "angle": "Faster, more secure data ingestion hardware directly impacts the efficiency of post-production pipelines and on-set DIT operations.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "3fa9efc5f531bec9",
       "company": "Molinare",
       "industry": "TV and film post-production",
@@ -632,17 +646,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "a9092bf453dc8e9d",
+      "id": "98f834127d0ce1da",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
-      "title": "Exchange for Change launches DRS container-testing service",
-      "url": "https://www.packagingnews.co.uk/news/environment/exchange-for-change-launches-drs-container-testing-service-03-12-2026",
+      "title": "PackUK acknowledges ‘A functioning scheme – but not a finished one’",
+      "url": "https://www.packagingnews.co.uk/news/environment/legislation/packuk-acknowledges-a-functioning-scheme-but-not-a-finished-one-07-12-2026",
       "source": "packagingnews.co.uk",
-      "published_at": "2026-12-03T09:55:39+00:00",
-      "first_seen": "2026-12-06T15:07:37.221344+00:00",
+      "published_at": "2026-12-07T15:16:02+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
       "score": 85,
-      "summary": "Exchange for Change has commissioned Recoup to provide independent testing for non-standard drinks containers to assess their compatibility with reverse vending machines ahead of the UK DRS launch.",
-      "angle": "Provides critical regulatory and technical insight into container compatibility requirements for the upcoming UK Deposit Return Scheme.",
+      "summary": "PackUK’s chief executive outlined the next phase of the packaging EPR scheme, focusing on recyclability, local authority performance, and increased eco-modulation fees for non-recyclable materials.",
+      "angle": "Regulatory shifts in EPR and eco-modulation directly impact packaging design, material selection, and compliance costs for manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -674,6 +688,20 @@
       "discovered_via": "GDELT"
     },
     {
+      "id": "5f39c6e6a77dfa61",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "2027 Enterprise AI Economics: Why Cost Per Query, Sovereign AI Mandates, and Storage-as-a-Service Will Redefine IT Budgets - CXOToday.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdkJjMnYyN3JaX3FDMHpkYjRNS1RuMzNTRUI0dW1kd1oxWE9qd2Via25EN05VTm1xbU1BYnhKZlZBS3dmR3NjeFRNNHgtLVZOaFNSTjVyY194YmRqYkcyMmUtOHpsQ20yNmJaTDNza1NSOU8zWXNPdGoxOVdsUU0yQUh1a3c4ckwzOTd0VUdrUWJRSTFWSWFJQTJmQ0N1azR2cW1kV1FBczhwcnVEMTU2bFE2eVN5djJYcTNkSndBSWl6RGRrRjMyczg0UFpaZzNpLTFfb0NwRjh5blM0UXN3S2N6Y1RrQy1xYzF1VQ?oc=5",
+      "source": "CXOToday.com",
+      "published_at": "2026-12-08T05:50:58+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "score": 85,
+      "summary": "The article discusses how 2027 enterprise AI economics will be reshaped by cost-per-query metrics, sovereign AI mandates, and storage-as-a-service models.",
+      "angle": "Highlights shifting enterprise budget priorities and regulatory mandates directly impacting the sovereign AI market landscape.",
+      "discovered_via": "Google News RSS"
+    },
+    {
       "id": "cb11f65d8a513b39",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -688,18 +716,18 @@
       "discovered_via": "GDELT"
     },
     {
-      "id": "fcd803020ab7c655",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "Equipment Arrives for New Tech Project at Old IBM - Endicott Site",
-      "url": "https://991thewhale.com/ixp/499/p/ibm-endicott-new-project/",
-      "source": "991thewhale.com",
-      "published_at": "2026-12-01T21:30:00+00:00",
-      "first_seen": "2026-12-05T15:08:13.285009+00:00",
-      "score": 85,
-      "summary": "Global AI has expanded its Endicott data center capacity, utilising NVIDIA technology to support secure, high-density sovereign AI infrastructure and large-scale model training.",
-      "angle": "Demonstrates significant infrastructure investment and energy-intensive scaling trends within the sovereign AI sector.",
-      "discovered_via": "GDELT"
+      "id": "6b1b9c63a137c7c6",
+      "company": "UOE",
+      "industry": "UK stationery and Post Office retail",
+      "title": "Post Office to take parcels from Chinese retail shopping site",
+      "url": "https://www.talkingretail.com/news/industry-news/post-office-to-take-parcels-from-chinese-retail-shopping-site-07-12-2026/",
+      "source": "talkingretail.com",
+      "published_at": "2026-12-07T08:45:28+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "score": 90,
+      "summary": "The Post Office has partnered with Chinese retail platform Joybuy to offer parcel collection and drop-off services at 1,200 branches, aiming to increase high street footfall.",
+      "angle": "Strategic shift towards e-commerce partnerships to drive branch footfall and diversify revenue streams for independent postmasters.",
+      "discovered_via": "Sector RSS"
     },
     {
       "id": "61dccd487e4a3ec7",
@@ -741,20 +769,6 @@
       "score": 85,
       "summary": "New research indicates that 63% of UK adults prefer shopping in physical stores for the festive experience, with younger demographics showing strong engagement with high street retail.",
       "angle": "Validates the continued importance of physical retail presence and highlights consumer demand for seamless in-store checkout experiences.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "b6fc7c39bbb16d08",
-      "company": "UOE",
-      "industry": "UK stationery and Post Office retail",
-      "title": "Police narrow Post Office Horizon criminal probe to 15 core suspects",
-      "url": "https://www.talkingretail.com/news/industry-news/police-narrow-post-office-horizon-criminal-probe-to-15-core-suspects-01-12-2026/",
-      "source": "talkingretail.com",
-      "published_at": "2026-12-01T11:07:47+00:00",
-      "first_seen": "2026-12-02T07:49:18.158899+00:00",
-      "score": 85,
-      "summary": "Police investigating the Post Office Horizon scandal have narrowed their primary focus to 15 suspects, with the investigation team set to expand to 200 staff by April 2027.",
-      "angle": "Ongoing reputational and regulatory scrutiny of the Post Office brand impacts all retail partners operating under its banner.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -814,6 +828,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "b94752c0e9d86cfd",
+      "company": "Fertility Associates",
+      "industry": "Fertility and IVF services",
+      "title": "Monash IVF patient data accessed in cyber-attack",
+      "url": "https://www.progress.org.uk/monash-ivf-patient-data-accessed-in-cyber-attack/",
+      "source": "bionews.org.uk",
+      "published_at": "2026-12-07T17:26:38+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "score": 90,
+      "summary": "Australian fertility provider Monash IVF suffered a cyber-attack resulting in the theft of sensitive patient health, treatment, and personal data.",
+      "angle": "Highlights escalating cybersecurity risks and regulatory scrutiny for fertility clinics managing sensitive patient data in the Asia-Pacific region.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "020de01100c721dc",
       "company": "Fertility Associates",
       "industry": "Fertility and IVF services",
@@ -842,31 +870,31 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "88e9055764e1f0ac",
+      "id": "c79c22df2422a012",
       "company": "Fertility Associates",
       "industry": "Fertility and IVF services",
-      "title": "Risk Assessment: The Dangers of Creating a Family via Unregulated Donation",
-      "url": "https://www.progress.org.uk/risk-assessment-the-dangers-of-creating-a-family-via-unregulated-donation/",
+      "title": "Surrogacy in Georgia: Moving beyond prohibition and permissiveness",
+      "url": "https://www.progress.org.uk/surrogacy-in-georgia-moving-beyond-prohibition-and-permissiveness/",
       "source": "bionews.org.uk",
-      "published_at": "2026-11-30T17:27:14+00:00",
-      "first_seen": "2026-12-01T07:49:13.935906+00:00",
+      "published_at": "2026-12-07T17:16:04+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
       "score": 75,
-      "summary": "Experts and regulators are highlighting the clinical, legal, and safety risks associated with the growing use of unregulated sperm donation platforms compared to licensed fertility clinics.",
-      "angle": "Highlights the competitive advantage of clinical safety and legal security in attracting patients away from unregulated alternatives.",
+      "summary": "Georgia remains a significant hub for transnational surrogacy, though the industry faces increasing scrutiny regarding the treatment of migrant surrogates and potential regulatory reforms.",
+      "angle": "Highlights the risks of cross-border reproductive services and the evolving regulatory landscape for international fertility clinics.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "966c3c51fd3e1c18",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "Sperm retaining mitochondrial DNA associated with reduced fertility",
-      "url": "https://www.progress.org.uk/sperm-retaining-mitochondrial-dna-associated-with-reduced-fertility/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-11-30T17:07:56+00:00",
-      "first_seen": "2026-12-01T07:49:13.935906+00:00",
-      "score": 75,
-      "summary": "A Wayne State University study found that retained mitochondrial DNA in sperm is associated with lower pregnancy rates, even in men with otherwise normal semen analysis results.",
-      "angle": "Identifies a potential new biomarker for male fertility that could improve diagnostic accuracy beyond conventional semen analysis.",
+      "id": "e66164effaa13e9c",
+      "company": "Roof-Maker",
+      "industry": "UK construction products and glazing",
+      "title": "CBAM 2027: who is accounting for the risks and rewards?",
+      "url": "https://www.constructionnews.co.uk/sections/long-reads/opinion/cbam-2027-who-is-accounting-for-the-risks-and-rewards-07-12-2026/",
+      "source": "constructionnews.co.uk",
+      "published_at": "2026-12-07T11:58:36+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "score": 85,
+      "summary": "The UK’s Carbon Border Adjustment Mechanism (CBAM) is set to come into force in January 2027, introducing new costs for businesses with high import volumes.",
+      "angle": "Regulatory shift impacting supply chain costs and procurement strategies for UK construction product manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -912,6 +940,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "50448661bdb15bf3",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "Swiss insurtech 1B plans liability insurance for humanoid robots",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/swiss-insurtech-1b-plans-liability-insurance-for-humanoid-robots/108229/",
+      "source": "roboticsandautomationnews.com",
+      "published_at": "2026-12-07T19:01:01+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "score": 85,
+      "summary": "Swiss insurtech 1B is launching liability insurance for autonomous systems, including industrial robots, alongside a data-recording platform to assess risk under the EU's revised Product Liability Directive.",
+      "angle": "Regulatory shifts and new insurance frameworks for AI-driven autonomous systems directly impact operational liability and compliance for robotics.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "39a519be9b2f17dd",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
@@ -923,20 +965,6 @@
       "score": 85,
       "summary": "Asylon Robotics secured a US Air Force contract to integrate Agility Robotics' humanoid robots into an autonomous aircraft inspection system alongside aerial and quadruped platforms.",
       "angle": "Demonstrates the shift toward multi-robot, agentic AI architectures for complex industrial and aviation maintenance environments.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "1cc92ed750ced51f",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Robbyant open-sources AI models to improve robotic navigation and spatial memory",
-      "url": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-11-27T18:59:42+00:00",
-      "first_seen": "2026-11-28T15:07:20.743469+00:00",
-      "score": 85,
-      "summary": "Robbyant has open-sourced LingBot-Map 2.0 and LingBot-Navi, AI models that significantly reduce spatial mapping errors and enable persistent memory for autonomous robotic navigation.",
-      "angle": "Advancements in spatial memory and navigation accuracy are critical for autonomous inspection robots operating in complex industrial environments.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -954,17 +982,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "5a6e95add08b41ba",
+      "id": "c5f62d7a5a7c5d18",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Interview with GEFIT’s Raffaella Zavattaro: ‘Intelligent machines should not replace people but enhance their capabilities’",
-      "url": "https://roboticsandautomationnews.com/2026/12/06/interview-with-gefits-raffaella-zavattaro-intelligent-machines-should-not-replace-people-but-enhance-their-capabilities/108183/",
+      "title": "Tensor begins production of Nvidia-powered autonomous car at VinFast factory",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/tensor-begins-production-of-nvidia-powered-autonomous-car-at-vinfast-factory/108249/",
       "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-06T20:51:50+00:00",
-      "first_seen": "2026-12-07T07:48:40.020117+00:00",
+      "published_at": "2026-12-07T19:53:45+00:00",
+      "first_seen": "2026-12-08T07:49:18.934219+00:00",
       "score": 65,
-      "summary": "GEFIT is developing AI-driven industrial automation, including local AI assistants for maintenance technicians and collaborative robots designed to enhance human capabilities rather than replace them.",
-      "angle": "Highlights industry trends in human-centric design, local AI processing for maintenance, and pragmatic, problem-focused automation development.",
+      "summary": "Tensor has commenced series production of its Level 4 autonomous vehicle, utilising Nvidia's Blackwell architecture and advanced sensor suites to achieve commercial-scale physical AI deployment.",
+      "angle": "Demonstrates rapid commercialisation of high-compute physical AI and sensor integration relevant to autonomous industrial inspection robotics.",
       "discovered_via": "Sector RSS"
     }
   ],
@@ -974,12 +1002,12 @@
     "companies_with_stories": 2,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 82,
-    "queued_candidates": 128,
-    "llm_requests_attempted": 22,
-    "llm_requests_succeeded": 0,
+    "providers_succeeded": 92,
+    "queued_candidates": 138,
+    "llm_requests_attempted": 89,
+    "llm_requests_succeeded": 89,
     "dropped_no_valid_date": 28,
-    "dropped_thin_page": 14,
+    "dropped_thin_page": 21,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
     "carried_forward": 4
