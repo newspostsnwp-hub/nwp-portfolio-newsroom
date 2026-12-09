@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T07:49:16.668848+00:00",
-  "digest_intro": "Good morning. Today's briefing includes one update on Molinare and two additional sector news items.",
+  "generated_at": "2026-12-09T15:08:09.900277+00:00",
+  "digest_intro": "Good morning. Today's briefing includes one update on Molinare and two additional items from across the sector.",
   "archive_story_count": 24,
   "last_digest_sent_at": "2026-12-09T07:49:16.668848+00:00",
   "companies": [
@@ -454,17 +454,31 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "ebc36ffc5b439895",
+      "id": "1e3e2565a79729ea",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
-      "title": "UK Post Office to “support Joybuy customers with all their parcel needs”",
-      "url": "https://postandparcel.info/163487/news/e-commerce/uk-post-office-to-support-joybuy-customers-with-all-their-parcel-needs/",
+      "title": "Cainiao Sees Strong Black Friday and Cyber Monday Growth Across Global Logistics Network",
+      "url": "https://postandparcel.info/163511/news/e-commerce/cainiao-sees-strong-black-friday-and-cyber-monday-growth-across-global-logistics-network/",
       "source": "postandparcel.info",
-      "published_at": "2026-12-07T08:25:39+00:00",
-      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "published_at": "2026-12-09T14:58:17+00:00",
+      "first_seen": "2026-12-09T15:08:09.900277+00:00",
       "score": 75,
-      "summary": "The UK Post Office has partnered with e-commerce platform Joybuy to provide parcel collection and drop-off services at 1,200 branches, with plans to expand further by 2028.",
-      "angle": "Highlights the Post Office's aggressive expansion into third-party e-commerce logistics and its strategy to capture parcel volume.",
+      "summary": "Cainiao reported record-breaking cross-border logistics volumes during the Black Friday and Cyber Monday period, driven by significant growth in global routes and increased demand for air freight capacity.",
+      "angle": "Highlights shifting global e-commerce demand patterns and the increasing role of AI-driven automation in managing peak-season logistics capacity.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "f3500d1d952b7e1a",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "‘2027 State of Physical Security’ report published by Genetec",
+      "url": "https://securityjournaluk.com/genetec-27-state-of-physical-security-report/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-09T13:31:00+00:00",
+      "first_seen": "2026-12-09T15:08:09.900277+00:00",
+      "score": 85,
+      "summary": "The 2027 State of Physical Security report indicates that organisations are prioritising the modernisation of existing systems over new deployments and increasing their adoption of AI technologies.",
+      "angle": "Highlights shifting client demand toward measurable outcomes, hybrid-cloud integration, and the necessity of AI-readiness in security services.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -496,31 +510,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "66ae752f196095b7",
+      "id": "07ecdcf831f9ad72",
       "company": "Clearway Group",
       "industry": "UK property and site security",
-      "title": "SIA inspections find 50 suspected offences",
-      "url": "https://securityjournaluk.com/sia-inspections-find-50-suspected-offences/",
+      "title": "Christmas markets should feel festive, not fortified",
+      "url": "https://securityjournaluk.com/christmas-markets-festive-not-fortified/",
       "source": "securityjournaluk.com",
-      "published_at": "2026-12-04T07:20:00+00:00",
-      "first_seen": "2026-12-04T07:49:04.873959+00:00",
+      "published_at": "2026-12-08T08:37:16+00:00",
+      "first_seen": "2026-12-09T15:08:09.900277+00:00",
       "score": 85,
-      "summary": "The Security Industry Authority conducted 717 checks on licence holders, identifying 50 suspected offences related to unlicensed conduct and breaches of licence conditions across the UK.",
-      "angle": "Highlights increased regulatory enforcement and scrutiny on security operative compliance, licensing standards, and business supply chain accountability.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "3e7d9eee8e244642",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "Abloy launches new Martyn’s Law RIBA CPD course",
-      "url": "https://securityjournaluk.com/abloy-launches-martyns-law-riba-cpd-course/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-12-09T07:30:00+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 75,
-      "summary": "Abloy UK has launched a RIBA-accredited CPD course providing guidance on the Terrorism Protection of Premises Act and its implications for security planning and building design.",
-      "angle": "Highlights regulatory shifts under Martyn's Law requiring integrated security and fire safety planning for public premises.",
+      "summary": "The article discusses the necessity of balancing public safety and festive aesthetics at Christmas markets through risk-based hostile vehicle mitigation and integrated security planning.",
+      "angle": "Highlights evolving security requirements and the impact of upcoming legislation on protecting temporary public event spaces.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -535,6 +535,20 @@
       "score": 75,
       "summary": "The EU-funded SUCCESSOR project is developing LMFP battery cells targeting 220 Wh/kg energy density to combine the cost benefits of LFP with improved performance and longer service life.",
       "angle": "LMFP technology offers potential weight and performance improvements for micromobility battery packs, enhancing range and cold-weather efficiency.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "d8c3e56e45112465",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "EU designates 19 additional strategic raw material projects",
+      "url": "https://www.electrive.com/2026/12/09/eu-designates-19-additional-strategic-raw-material-projects/",
+      "source": "electrive.com",
+      "published_at": "2026-12-09T10:53:26+00:00",
+      "first_seen": "2026-12-09T15:08:09.900277+00:00",
+      "score": 65,
+      "summary": "The European Commission has designated 19 additional strategic raw material projects globally to diversify supply chains for battery production and electric motor components.",
+      "angle": "Securing supply chains for batteries and rare earth magnets is critical for long-term e-bike manufacturing cost stability.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -563,20 +577,6 @@
       "score": 65,
       "summary": "DHL Supply Chain India has launched a nationwide logistics network specifically designed for the storage, handling, and transportation of electric vehicle batteries and components.",
       "angle": "Highlights growing global infrastructure support for battery supply chains and safety standards in emerging EV markets.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "cf2ef130ed14063c",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "Miles scales back use of EVs in Hamburg carsharing fleet",
-      "url": "https://www.electrive.com/2026/12/03/miles-scales-back-use-of-evs-in-hamburg-carsharing-fleet/",
-      "source": "electrive.com",
-      "published_at": "2026-12-03T15:00:00+00:00",
-      "first_seen": "2026-12-04T07:49:04.873959+00:00",
-      "score": 65,
-      "summary": "Carsharing provider Miles Mobility is withdrawing most electric vehicles from its Hamburg fleet, citing economic challenges, procurement issues, and lower customer demand for EVs compared to combustion engines.",
-      "angle": "Highlights shifting consumer preferences and economic headwinds for shared electric mobility, potentially favouring personal micromobility alternatives.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -650,6 +650,34 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "bc8c3b8a6361a880",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Government seeks evidence on increasing adoption of reusable packaging",
+      "url": "https://www.packagingnews.co.uk/news/environment/legislation/government-seeks-evidence-increasing-adoption-of-reusable-packaging-09-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-09T11:26:30+00:00",
+      "first_seen": "2026-12-09T15:08:09.900277+00:00",
+      "score": 90,
+      "summary": "Defra and devolved administrations have launched a call for evidence to inform future policy on scaling reusable packaging systems across the UK.",
+      "angle": "Regulatory shifts towards reuse models directly impact the long-term strategic viability of PET and beverage packaging formats.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "98f834127d0ce1da",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "PackUK acknowledges ‘A functioning scheme – but not a finished one’",
+      "url": "https://www.packagingnews.co.uk/news/environment/legislation/packuk-acknowledges-a-functioning-scheme-but-not-a-finished-one-07-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-07T23:59:02+00:00",
+      "first_seen": "2026-12-09T15:08:09.900277+00:00",
+      "score": 90,
+      "summary": "PackUK’s first year of EPR implementation focused on administrative systems, with future phases prioritising recyclability, local authority performance, and the environmental outcomes of producer investment.",
+      "angle": "EPR fee modulation and recyclability assessments directly impact packaging design, compliance costs, and long-term material strategy.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "9ec2df8c0b75f0e2",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -661,34 +689,6 @@
       "score": 90,
       "summary": "Environment Agency data reveals 83% of UK packaging producers reported using red-rated packaging in 2025, which now incurs a 20% surcharge over amber-rated materials under new EPR fees.",
       "angle": "Highlights the financial impact of recyclability ratings and EPR fee structures on plastic packaging commercial viability.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "393cd61b1eb3409e",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "UK PET manufacturers warn tariff loophole could shift manufacturing overseas",
-      "url": "https://www.packagingnews.co.uk/news/retailers/uk-pet-manufacturers-warn-tariff-loophole-could-shift-manufacturing-overseas-30-11-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-11-30T12:41:16+00:00",
-      "first_seen": "2026-11-30T15:08:08.731606+00:00",
-      "score": 90,
-      "summary": "UK PET manufacturers warn that proposed tariff-rate quotas and a 65% duty on imported PET resin could disadvantage domestic packaging production compared to imported finished goods.",
-      "angle": "Potential structural cost disadvantages and supply chain risks for UK-based PET packaging manufacturers due to proposed trade remedies.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "7a5fd4beee003c71",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "Defra outlines next package of legislative changes to pEPR",
-      "url": "https://www.packagingnews.co.uk/news/environment/legislation/defra-outlines-next-package-of-legislative-changes-to-pepr-07-12-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-12-07T23:57:50+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 85,
-      "summary": "Defra has announced upcoming legislative amendments to pEPR regulations, including new registration requirements for packaging brokers and adjustments to glass container disposal fees, expected in early 2027.",
-      "angle": "Regulatory changes to pEPR and PRN market oversight directly impact compliance costs and operational reporting for packaging manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1034,14 +1034,14 @@
     "companies_with_stories": 3,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 87,
-    "queued_candidates": 151,
-    "llm_requests_attempted": 100,
-    "llm_requests_succeeded": 100,
+    "providers_succeeded": 84,
+    "queued_candidates": 134,
+    "llm_requests_attempted": 81,
+    "llm_requests_succeeded": 81,
     "dropped_no_valid_date": 28,
-    "dropped_thin_page": 22,
-    "dropped_not_about_company": 1,
-    "skipped_recently_evaluated": 2,
-    "carried_forward": 4
+    "dropped_thin_page": 25,
+    "dropped_not_about_company": 0,
+    "skipped_recently_evaluated": 1,
+    "carried_forward": 5
   }
 }
