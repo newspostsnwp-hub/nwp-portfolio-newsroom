@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T15:08:09.900277+00:00",
-  "digest_intro": "Good morning. Today's briefing includes one update on Molinare and two additional items from across the sector.",
+  "generated_at": "2026-12-10T07:49:09.999948+00:00",
+  "digest_intro": "",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-09T07:49:16.668848+00:00",
+  "last_digest_sent_at": "2026-12-10T07:49:09.999948+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -252,7 +252,7 @@
   "sector_lookback_days": 10,
   "archive_days": 30,
   "story_count": 5,
-  "todays_story_count": 1,
+  "todays_story_count": 0,
   "stories": [
     {
       "id": "c0e7055f454d7fdd",
@@ -538,6 +538,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "ffcb3449ab987a89",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "Battery recycling plant opens in Israel",
+      "url": "https://www.electrive.com/2026/12/09/battery-recycling-plant-opens-in-israel/",
+      "source": "electrive.com",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "first_seen": "2026-12-10T07:49:09.999948+00:00",
+      "score": 65,
+      "summary": "A new lithium-ion battery recycling facility, MILI, has opened in Israel with an initial processing capacity of 3,500 tonnes per year, aiming to recover valuable raw materials.",
+      "angle": "Highlights the global expansion of battery recycling infrastructure and circular economy initiatives for lithium-ion technology.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "d8c3e56e45112465",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -563,20 +577,6 @@
       "score": 65,
       "summary": "Lithium de France has completed a feasibility study for a geothermal lithium extraction project in Alsace, targeting 27,000 tonnes of annual production by 2033.",
       "angle": "Increased European lithium supply and lower production costs could improve long-term battery affordability for the micromobility sector.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "6403afea66de02ef",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "DHL establishes India-wide EV and battery logistics network",
-      "url": "https://www.electrive.com/2026/12/05/dhl-establishes-india-wide-ev-and-battery-logistics-network/",
-      "source": "electrive.com",
-      "published_at": "2026-12-05T11:00:00+00:00",
-      "first_seen": "2026-12-05T15:08:13.285009+00:00",
-      "score": 65,
-      "summary": "DHL Supply Chain India has launched a nationwide logistics network specifically designed for the storage, handling, and transportation of electric vehicle batteries and components.",
-      "angle": "Highlights growing global infrastructure support for battery supply chains and safety standards in emerging EV markets.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1034,14 +1034,14 @@
     "companies_with_stories": 3,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 84,
+    "providers_succeeded": 80,
     "queued_candidates": 134,
-    "llm_requests_attempted": 81,
-    "llm_requests_succeeded": 81,
-    "dropped_no_valid_date": 28,
-    "dropped_thin_page": 25,
+    "llm_requests_attempted": 36,
+    "llm_requests_succeeded": 30,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 19,
     "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 1,
+    "skipped_recently_evaluated": 2,
     "carried_forward": 5
   }
 }
