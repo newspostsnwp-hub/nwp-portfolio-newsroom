@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:49:15.406131+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on the 11 sector items relevant to our market, as there are no updates from the portfolio companies this morning.",
+  "generated_at": "2026-12-11T15:08:09.470587+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on 15 sector-related updates, as there are no specific developments to report from our portfolio companies.",
   "archive_story_count": 24,
   "last_digest_sent_at": "2026-12-11T07:49:15.406131+00:00",
   "companies": [
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 1,
-      "sector_count": 3,
+      "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -538,6 +538,34 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "cef779b1ff3e45ba",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "Researchers increase energy density of solid-state lithium-sulphur batteries",
+      "url": "https://www.electrive.com/2026/12/11/researchers-increase-energy-density-of-solid-state-lithium-sulphur-batteries/",
+      "source": "electrive.com",
+      "published_at": "2026-12-11T13:29:12+00:00",
+      "first_seen": "2026-12-11T15:08:09.470587+00:00",
+      "score": 65,
+      "summary": "Stanford University researchers have improved lithium-sulphur battery energy density to 500 Wh/kg by optimising cathode interfaces, though cycle stability remains a significant challenge for commercialisation.",
+      "angle": "Advances in high-energy-density, lightweight battery chemistries could eventually improve range and reduce weight for micromobility applications.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "0db60337a1482b4d",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "Electric motorcycle manufacturer LiveWire files for bankruptcy",
+      "url": "https://www.electrive.com/2026/12/11/electric-motorcycle-manufacturer-livewire-files-for-bankruptcy/",
+      "source": "electrive.com",
+      "published_at": "2026-12-11T11:30:00+00:00",
+      "first_seen": "2026-12-11T15:08:09.470587+00:00",
+      "score": 65,
+      "summary": "Electric motorcycle manufacturer LiveWire has filed for Chapter 11 bankruptcy protection in the US, citing recurring operating losses and limited liquidity despite increasing sales volumes.",
+      "angle": "Highlights the significant financial challenges and capital intensity associated with scaling premium electric two-wheeler brands.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "c9af2ffe2f02b092",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -552,34 +580,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "3190ac33f4ad951e",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "EU states postpone decision on relaxing combustion engine phase-out",
-      "url": "https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/",
-      "source": "electrive.com",
-      "published_at": "2026-12-10T14:30:00+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 65,
-      "summary": "EU member states have postponed a decision on relaxing the 2035 combustion engine phase-out, with ongoing debates regarding CO2 reduction targets and the role of renewable fuels.",
-      "angle": "Regulatory uncertainty regarding the future of internal combustion engines impacts the broader transition toward electric mobility and micromobility adoption.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "ffcb3449ab987a89",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "Battery recycling plant opens in Israel",
-      "url": "https://www.electrive.com/2026/12/09/battery-recycling-plant-opens-in-israel/",
-      "source": "electrive.com",
-      "published_at": "2026-12-09T14:00:00+00:00",
-      "first_seen": "2026-12-10T07:49:09.999948+00:00",
-      "score": 65,
-      "summary": "A new lithium-ion battery recycling facility, MILI, has opened in Israel with an initial processing capacity of 3,500 tonnes per year, aiming to recover valuable raw materials.",
-      "angle": "Highlights the global expansion of battery recycling infrastructure and circular economy initiatives for lithium-ion technology.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "caf656c1fe71093e",
       "company": "Molinare",
       "industry": "TV and film post-production",
@@ -591,6 +591,20 @@
       "score": 75,
       "summary": "Evercast and Miris have announced a beta integration allowing high-fidelity, interactive 3D asset streaming within standard video conferencing tools for remote production workflows.",
       "angle": "Enhances remote collaboration efficiency for VFX and post-production teams by enabling secure, high-quality 3D asset reviews.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "b50ef13c4d9c49e6",
+      "company": "Molinare",
+      "industry": "TV and film post-production",
+      "title": "Behind the Title: Sugar Studios Founder and CEO Jijo Reed",
+      "url": "https://postperspective.com/behind-the-title-sugar-studios-founder-ceo-jijo-reed/",
+      "source": "postperspective.com",
+      "published_at": "2026-12-09T16:45:09+00:00",
+      "first_seen": "2026-12-11T15:08:09.470587+00:00",
+      "score": 65,
+      "summary": "Sugar Studios CEO Jijo Reed discusses navigating industry contraction, the integration of AI in post-production workflows, and the shift toward remote and hybrid operational models.",
+      "angle": "Provides insights into operational strategies and technological adoption trends within the competitive independent post-production market.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -790,6 +804,34 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "1577bb33825827f8",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "At House Hearing, Kent Defends ABA Accreditation Decision",
+      "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/11/house-hearing-kent-defends-aba-accreditation-decision",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "first_seen": "2026-12-11T15:08:09.470587+00:00",
+      "score": 85,
+      "summary": "The U.S. Department of Education has revoked federal recognition of the American Bar Association’s accreditation arm, sparking significant debate over regulatory oversight and the future of higher education accreditation.",
+      "angle": "Signals a major shift in federal accreditation policy, impacting regulatory compliance and institutional standards for higher education providers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "eab5a2e89b0f1928",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "Preparing Students for a Changing World",
+      "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/11/preparing-students-changing-world",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "first_seen": "2026-12-11T15:08:09.470587+00:00",
+      "score": 85,
+      "summary": "Higher education institutions are increasingly integrating career readiness throughout the undergraduate journey and re-evaluating the role of AI in fostering student development and critical thinking.",
+      "angle": "Highlights shifting institutional demand for integrated career-readiness tools and AI-literate pedagogical resources in higher education.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "11d1d81cf0d53f32",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -815,34 +857,6 @@
       "score": 85,
       "summary": "Higher education institutions are increasingly redesigning academic programs to better integrate prior student learning, including dual-enrollment, industry credentials, and technical associate degrees, to improve student mobility.",
       "angle": "Highlights the growing demand for flexible, credit-aware curriculum design and integrated technology solutions in higher education publishing.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "a443ef6073b87089",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "The Commission Approves New Standards",
-      "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/08/commission-approves-new-standards",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 85,
-      "summary": "The Commission on Colleges and Universities has adopted new accreditation standards that reduce faculty control over curriculum and remove requirements for full-time faculty in every program.",
-      "angle": "Regulatory shifts in accreditation standards directly impact higher education curriculum design and institutional procurement of learning materials.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "62bb61849f5eb039",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "Despite Wins in Court, International Ed Experts Say Battle Not Over",
-      "url": "https://www.insidehighered.com/news/global/international-students-us/2026/12/08/where-international-education-stands-going-2027",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 85,
-      "summary": "International student applications to U.S. universities are rising again despite ongoing visa processing delays and increased global competition from countries like Japan.",
-      "angle": "Shifts in international student mobility and enrolment impact demand for higher education publishing and learning technology solutions.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1020,12 +1034,12 @@
     "companies_with_stories": 3,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 80,
-    "queued_candidates": 114,
-    "llm_requests_attempted": 66,
-    "llm_requests_succeeded": 66,
-    "dropped_no_valid_date": 25,
-    "dropped_thin_page": 23,
+    "providers_succeeded": 88,
+    "queued_candidates": 120,
+    "llm_requests_attempted": 69,
+    "llm_requests_succeeded": 69,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 25,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
     "carried_forward": 5
