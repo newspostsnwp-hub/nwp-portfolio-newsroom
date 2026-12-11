@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T15:08:09.806890+00:00",
-  "digest_intro": "",
+  "generated_at": "2026-12-11T07:49:15.406131+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on the 11 sector items relevant to our market, as there are no updates from the portfolio companies this morning.",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-10T07:49:09.999948+00:00",
+  "last_digest_sent_at": "2026-12-11T07:49:15.406131+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 1,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -454,17 +454,31 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "1e3e2565a79729ea",
+      "id": "3293a903dc7998a0",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
-      "title": "Cainiao Sees Strong Black Friday and Cyber Monday Growth Across Global Logistics Network",
-      "url": "https://postandparcel.info/163511/news/e-commerce/cainiao-sees-strong-black-friday-and-cyber-monday-growth-across-global-logistics-network/",
+      "title": "Austrian Post strengthens its European cross-border e-commerce network with major acquisition",
+      "url": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
       "source": "postandparcel.info",
-      "published_at": "2026-12-09T14:58:17+00:00",
-      "first_seen": "2026-12-09T15:08:09.900277+00:00",
+      "published_at": "2026-12-10T17:26:26+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
       "score": 75,
-      "summary": "Cainiao reported record-breaking cross-border logistics volumes during the Black Friday and Cyber Monday period, driven by significant growth in global routes and increased demand for air freight capacity.",
-      "angle": "Highlights shifting global e-commerce demand patterns and the increasing role of AI-driven automation in managing peak-season logistics capacity.",
+      "summary": "Austrian Post has agreed to acquire a 90% stake in Seven Senders, a technology-based cross-border shipping platform, for approximately 100 million euros.",
+      "angle": "Highlights consolidation trends and the increasing importance of technology-led cross-border delivery networks in the European e-commerce market.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "f9317d4328a132a5",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "Police perceptions of private security",
+      "url": "https://securityjournaluk.com/police-perception-of-private-security/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-10T09:01:00+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 85,
+      "summary": "A Security Research Initiative report indicates growing police recognition that private security can assist with anti-social behaviour, CCTV monitoring, and intelligence sharing, provided standards and governance are improved.",
+      "angle": "Highlights potential for increased public-private collaboration and new service opportunities for security firms through formalised police partnerships.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -510,20 +524,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "07ecdcf831f9ad72",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "Christmas markets should feel festive, not fortified",
-      "url": "https://securityjournaluk.com/christmas-markets-festive-not-fortified/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-12-08T08:37:16+00:00",
-      "first_seen": "2026-12-09T15:08:09.900277+00:00",
-      "score": 85,
-      "summary": "The article discusses the necessity of balancing public safety and festive aesthetics at Christmas markets through risk-based hostile vehicle mitigation and integrated security planning.",
-      "angle": "Highlights evolving security requirements and the impact of upcoming legislation on protecting temporary public event spaces.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "79d07ecff5aad6fe",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -535,6 +535,34 @@
       "score": 75,
       "summary": "The EU-funded SUCCESSOR project is developing LMFP battery cells targeting 220 Wh/kg energy density to combine the cost benefits of LFP with improved performance and longer service life.",
       "angle": "LMFP technology offers potential weight and performance improvements for micromobility battery packs, enhancing range and cold-weather efficiency.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "c9af2ffe2f02b092",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "Cyberattack on LG Energy Solution raises questions about centralised plant control",
+      "url": "https://www.electrive.com/2026/12/10/cyberattack-on-lg-energy-solution-raises-questions-about-centralised-plant-control/",
+      "source": "electrive.com",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 65,
+      "summary": "A cyberattack on LG Energy Solution forced a global production shutdown, highlighting the systemic risks of centralised 'mother factory' control models in battery manufacturing.",
+      "angle": "Highlights supply chain vulnerability and the critical need for operational resilience in battery production and procurement.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "3190ac33f4ad951e",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "EU states postpone decision on relaxing combustion engine phase-out",
+      "url": "https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/",
+      "source": "electrive.com",
+      "published_at": "2026-12-10T14:30:00+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 65,
+      "summary": "EU member states have postponed a decision on relaxing the 2035 combustion engine phase-out, with ongoing debates regarding CO2 reduction targets and the role of renewable fuels.",
+      "angle": "Regulatory uncertainty regarding the future of internal combustion engines impacts the broader transition toward electric mobility and micromobility adoption.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -552,34 +580,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "d8c3e56e45112465",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "EU designates 19 additional strategic raw material projects",
-      "url": "https://www.electrive.com/2026/12/09/eu-designates-19-additional-strategic-raw-material-projects/",
-      "source": "electrive.com",
-      "published_at": "2026-12-09T10:53:26+00:00",
-      "first_seen": "2026-12-09T15:08:09.900277+00:00",
-      "score": 65,
-      "summary": "The European Commission has designated 19 additional strategic raw material projects globally to diversify supply chains for battery production and electric motor components.",
-      "angle": "Securing supply chains for batteries and rare earth magnets is critical for long-term e-bike manufacturing cost stability.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "f1742571558b0607",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "Lithium de France plant to launch production in 2028",
-      "url": "https://www.electrive.com/2026/12/08/lithium-de-france-plant-to-launch-production-in-2028/",
-      "source": "electrive.com",
-      "published_at": "2026-12-08T13:00:00+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 65,
-      "summary": "Lithium de France has completed a feasibility study for a geothermal lithium extraction project in Alsace, targeting 27,000 tonnes of annual production by 2033.",
-      "angle": "Increased European lithium supply and lower production costs could improve long-term battery affordability for the micromobility sector.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "caf656c1fe71093e",
       "company": "Molinare",
       "industry": "TV and film post-production",
@@ -591,20 +591,6 @@
       "score": 75,
       "summary": "Evercast and Miris have announced a beta integration allowing high-fidelity, interactive 3D asset streaming within standard video conferencing tools for remote production workflows.",
       "angle": "Enhances remote collaboration efficiency for VFX and post-production teams by enabling secure, high-quality 3D asset reviews.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "346fd13b88d01fd8",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Vizrt Adds Gaussian Splatting, Speeding up Virtual Environment Creation",
-      "url": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
-      "source": "postperspective.com",
-      "published_at": "2026-11-30T21:36:49+00:00",
-      "first_seen": "2026-12-01T07:49:13.935906+00:00",
-      "score": 75,
-      "summary": "Vizrt has integrated Gaussian splatting into its Viz Engine 5.6, enabling the rapid reconstruction of photorealistic 3D environments for virtual production and augmented reality.",
-      "angle": "Advances in real-time environment capture technology significantly reduce modelling time for virtual production and high-end post-production workflows.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -720,6 +706,20 @@
       "discovered_via": "GDELT"
     },
     {
+      "id": "c9eabf228cd092da",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "Dell says AI governance & costs will shape adoption",
+      "url": "https://itbrief.co.nz/story/dell-says-ai-governance-costs-will-shape-adoption",
+      "source": "itbrief.co.nz",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 85,
+      "summary": "Dell reports that enterprise AI adoption is shifting from experimentation to a focus on operational costs, agentic governance, and the necessity of verifiable digital identities for autonomous systems.",
+      "angle": "Validates the growing market demand for sovereign, controllable, and cost-efficient AI infrastructure and governance frameworks.",
+      "discovered_via": "GDELT"
+    },
+    {
       "id": "5f39c6e6a77dfa61",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -732,20 +732,6 @@
       "summary": "The article discusses how 2027 enterprise AI economics will be reshaped by cost-per-query metrics, sovereign AI mandates, and storage-as-a-service models.",
       "angle": "Highlights shifting enterprise budget priorities and regulatory mandates directly impacting the sovereign AI market landscape.",
       "discovered_via": "Google News RSS"
-    },
-    {
-      "id": "cb11f65d8a513b39",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "CPU collab releases sovereign server for European AI",
-      "url": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
-      "source": "theregister.com",
-      "published_at": "2026-12-03T21:30:00+00:00",
-      "first_seen": "2026-12-04T07:49:04.873959+00:00",
-      "score": 85,
-      "summary": "French CPU designer SiPearl and Dutch startup Axelera AI have launched a sovereign AI server aimed at reducing European dependence on non-European hardware.",
-      "angle": "Highlights the emergence of a domestic European hardware stack for sensitive, sovereign AI workloads.",
-      "discovered_via": "GDELT"
     },
     {
       "id": "6b1b9c63a137c7c6",
@@ -804,6 +790,34 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "11d1d81cf0d53f32",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "AI Job Disruption Could Be Higher Ed’s Moment to Shine",
+      "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/10/ai-job-disruption-could-be-higher-eds-moment-shine",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 85,
+      "summary": "Higher education institutions are increasingly pressured to integrate AI literacy, apprenticeships, and employer-aligned curricula to address workforce disruption and improve graduate employability.",
+      "angle": "Highlights the growing demand for higher education providers to bridge the gap between academic degrees and workforce readiness.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "19590c1fad5d32e2",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "Transfer by Design",
+      "url": "https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/10/building-academic-programs-around-student-mobility",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 85,
+      "summary": "Higher education institutions are increasingly redesigning academic programs to better integrate prior student learning, including dual-enrollment, industry credentials, and technical associate degrees, to improve student mobility.",
+      "angle": "Highlights the growing demand for flexible, credit-aware curriculum design and integrated technology solutions in higher education publishing.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "a443ef6073b87089",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -832,34 +846,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "e80d9dd3ea2535ea",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "How States Can Advance College Student Success",
-      "url": "https://www.insidehighered.com/news/student-success/life-after-college/2026/12/04/how-states-can-advance-college-student-success",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-04T08:00:00+00:00",
-      "first_seen": "2026-12-04T15:08:11.286845+00:00",
-      "score": 85,
-      "summary": "State policymakers are increasingly tying higher education funding to post-graduation employment outcomes, wage data, and institutional accountability measures to drive economic mobility.",
-      "angle": "Shift toward outcomes-based funding and workforce alignment impacts curriculum development and demand for data-driven learning solutions.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "2a0c20ad9c44eb4b",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat",
-      "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/04/universities-urged-upgrade-cybersecurity",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-04T08:00:00+00:00",
-      "first_seen": "2026-12-04T15:08:11.286845+00:00",
-      "score": 85,
-      "summary": "Cybersecurity experts are urging universities to transition to post-quantum cryptography to protect sensitive student and research data against emerging threats from quantum computing and artificial intelligence.",
-      "angle": "Highlights critical data security infrastructure requirements and supply chain risks for education technology providers.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "b94752c0e9d86cfd",
       "company": "Fertility Associates",
       "industry": "Fertility and IVF services",
@@ -874,34 +860,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "020de01100c721dc",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "'Molecular glue' reduces aneuploidy in eggs of older mice",
-      "url": "https://www.progress.org.uk/molecular-glue-reduces-aneuploidy-in-eggs-of-older-mice/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-11-30T17:17:43+00:00",
-      "first_seen": "2026-12-01T07:49:13.935906+00:00",
-      "score": 85,
-      "summary": "Researchers have developed an artificial molecular glue called TALhesin that successfully reduces chromosome errors in ageing mouse eggs, showing potential for future human fertility treatments.",
-      "angle": "Represents a significant technological breakthrough in addressing age-related fertility decline, a core challenge for IVF service providers.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "238aa543a230012f",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "DNA shed into embryo culture media could enable PGT-M without biopsy",
-      "url": "https://www.progress.org.uk/dna-shed-into-embryo-culture-media-could-enable-pgt-m-without-biopsy/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-11-30T16:52:27+00:00",
-      "first_seen": "2026-12-01T07:49:13.935906+00:00",
-      "score": 85,
-      "summary": "Researchers have developed a non-invasive method to test for monogenic conditions using cell-free DNA found in spent embryo culture medium, potentially replacing traditional embryo biopsies.",
-      "angle": "Represents a significant technological shift towards non-invasive PGT-M, potentially improving clinical workflows and patient outcomes in fertility services.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "c79c22df2422a012",
       "company": "Fertility Associates",
       "industry": "Fertility and IVF services",
@@ -913,6 +871,34 @@
       "score": 75,
       "summary": "Georgia remains a significant hub for transnational surrogacy, though the industry faces increasing scrutiny regarding the treatment of migrant surrogates and potential regulatory reforms.",
       "angle": "Highlights the risks of cross-border reproductive services and the evolving regulatory landscape for international fertility clinics.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "5bf46715be54e6ef",
+      "company": "Fertility Associates",
+      "industry": "Fertility and IVF services",
+      "title": "Lesbian couples still have to self-fund IUI before NHS IVF",
+      "url": "https://www.progress.org.uk/lesbian-couples-still-have-to-self-fund-iui-before-nhs-ivf/",
+      "source": "bionews.org.uk",
+      "published_at": "2026-12-07T17:25:40+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 65,
+      "summary": "Legal challenges are mounting against NHS Integrated Care Boards in England for requiring female same-sex couples to self-fund IUI cycles before qualifying for NHS-funded IVF.",
+      "angle": "Highlights ongoing regulatory and funding disparities for LGBTQ+ patients, impacting private market demand and public policy advocacy.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "d253e55faabfdc52",
+      "company": "Fertility Associates",
+      "industry": "Fertility and IVF services",
+      "title": "Enzyme identified that helps sperm shed mitochondrial DNA",
+      "url": "https://www.progress.org.uk/enzyme-identified-that-helps-sperm-shed-mitochondrial-dna/",
+      "source": "bionews.org.uk",
+      "published_at": "2026-12-07T17:23:59+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 65,
+      "summary": "Researchers have identified a specific endonuclease enzyme, named Hotaru, that facilitates the degradation of paternal mitochondrial DNA during spermatogenesis in fruit flies.",
+      "angle": "Advances in understanding male fertility mechanisms and mitochondrial DNA inheritance patterns relevant to clinical diagnostics and reproductive research.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -972,6 +958,34 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "7a0b690f3bb7dfaf",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "Interview with Amazon Robotics engineer: ‘A robot is a physical system first’",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/interview-with-amazon-robotics-engineer-a-robot-is-a-physical-system-first/108453/",
+      "source": "roboticsandautomationnews.com",
+      "published_at": "2026-12-10T22:31:51+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 85,
+      "summary": "An Amazon Robotics engineer highlights that physical hardware constraints, such as inertia and mechanical wear, remain the primary bottleneck for industrial AI systems operating in variable real-world environments.",
+      "angle": "Emphasises that robust mechanical design and deterministic control are essential prerequisites for successful AI-driven industrial inspection robotics.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "4a192412b49f9c83",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "Beyond the memory shortage: How AI demand could reshape electronics design in 2027",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/beyond-the-memory-shortage-how-ai-demand-could-reshape-electronics-design-in-2027/108433/",
+      "source": "roboticsandautomationnews.com",
+      "published_at": "2026-12-10T18:50:35+00:00",
+      "first_seen": "2026-12-11T07:49:15.406131+00:00",
+      "score": 85,
+      "summary": "Rising demand for AI infrastructure is causing semiconductor and PCB component shortages, forcing industrial manufacturers to reconsider hardware design, modularity, and long-term supply chain strategies.",
+      "angle": "Supply chain constraints and component scarcity threaten production timelines and design flexibility for complex autonomous inspection robotics.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "5ab29fcb8125d2b0",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
@@ -998,34 +1012,6 @@
       "summary": "Oxa has received TÜV SÜD safety certification for an autonomous terminal tractor using physical AI, complying with the upcoming EU Machinery Regulation (EU) 2023/1230.",
       "angle": "Sets a critical regulatory precedent for certifying AI-based safety functions and perception systems in autonomous industrial machinery.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "50448661bdb15bf3",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Swiss insurtech 1B plans liability insurance for humanoid robots",
-      "url": "https://roboticsandautomationnews.com/2026/12/07/swiss-insurtech-1b-plans-liability-insurance-for-humanoid-robots/108229/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-07T19:01:01+00:00",
-      "first_seen": "2026-12-08T07:49:18.934219+00:00",
-      "score": 85,
-      "summary": "Swiss insurtech 1B is launching liability insurance for autonomous systems, including industrial robots, alongside a data-recording platform to assess risk under the EU's revised Product Liability Directive.",
-      "angle": "Regulatory shifts and new insurance frameworks for AI-driven autonomous systems directly impact operational liability and compliance for robotics.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "39a519be9b2f17dd",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections",
-      "url": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-03T23:39:37+00:00",
-      "first_seen": "2026-12-04T07:49:04.873959+00:00",
-      "score": 85,
-      "summary": "Asylon Robotics secured a US Air Force contract to integrate Agility Robotics' humanoid robots into an autonomous aircraft inspection system alongside aerial and quadruped platforms.",
-      "angle": "Demonstrates the shift toward multi-robot, agentic AI architectures for complex industrial and aviation maintenance environments.",
-      "discovered_via": "Sector RSS"
     }
   ],
   "run_summary": {
@@ -1034,12 +1020,12 @@
     "companies_with_stories": 3,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 90,
-    "queued_candidates": 150,
-    "llm_requests_attempted": 22,
-    "llm_requests_succeeded": 0,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 17,
+    "providers_succeeded": 80,
+    "queued_candidates": 114,
+    "llm_requests_attempted": 66,
+    "llm_requests_succeeded": 66,
+    "dropped_no_valid_date": 25,
+    "dropped_thin_page": 23,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 2,
     "carried_forward": 5
