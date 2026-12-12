@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T15:08:09.470587+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on 15 sector-related updates, as there are no specific developments to report from our portfolio companies.",
+  "generated_at": "2026-12-12T07:49:09.660689+00:00",
+  "digest_intro": "Good morning. Today’s briefing includes one update regarding The Delivery Group and a single item covering broader sector news.",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-11T07:49:15.406131+00:00",
+  "last_digest_sent_at": "2026-12-12T07:49:09.660689+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -10,7 +10,7 @@
       "description": "UK mail, parcel and e-commerce delivery group (brands include Secured Mail, CMS Network and OnePost).",
       "website": "https://thedeliverygroup.co.uk/",
       "newsroom_url": "https://thedeliverygroup.co.uk/news/",
-      "story_count": 0,
+      "story_count": 1,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22The+Delivery+Group%22+OR+%22Secured+Mail%22+OR+%22CMS+Network%22+OR+%22OnePost%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,8 +251,8 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 5,
-  "todays_story_count": 0,
+  "story_count": 6,
+  "todays_story_count": 1,
   "stories": [
     {
       "id": "c0e7055f454d7fdd",
@@ -348,6 +348,39 @@
       "discovered_via": "Google News RSS"
     },
     {
+      "id": "a477deb537f2e796",
+      "company": "The Delivery Group",
+      "company_domain": "thedeliverygroup.co.uk",
+      "industry": "UK parcel and mail delivery",
+      "title": "ETRAK Network Updates",
+      "url": "https://thedeliverygroup.co.uk/news/etrak-network-updates/",
+      "source": "thedeliverygroup.co.uk",
+      "published_at": "2026-12-11T17:05:00+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-12-12T07:49:09.660689+00:00",
+      "score": 65,
+      "tier": "reported",
+      "recency": "fresh",
+      "story_type": "Update",
+      "summary": "The Delivery Group has issued a network status update regarding global delivery disruptions, citing various geopolitical conflicts, weather events, and customs delays affecting international routes.",
+      "why_it_matters": "Operational transparency is critical for logistics firms. Providing clients with real-time visibility into network disruptions demonstrates proactive management and commitment to service reliability during challenging global conditions.",
+      "verified_facts": [
+        "The Delivery Group reports delays in Europe due to customs checks, weather, and strikes.",
+        "The company has identified specific embargoed destinations including Iran, Russia, and North Korea."
+      ],
+      "warnings": [
+        "The source material is a service status update rather than a commercial milestone; it is operational in nature.",
+        "The information provided is highly subject to change based on evolving geopolitical situations."
+      ],
+      "drafts": {
+        "concise": "The Delivery Group has released an updated status report regarding its international network. As global logistics environments remain complex, the team is providing transparency on current service impacts, including customs-related delays in Europe and the Americas, as well as weather-related disruptions in several regions. The company continues to monitor these developments closely to maintain service standards for its clients. For the latest information on specific destinations and service availability, please refer to the official network updates provided by The Delivery Group. #Logistics #SupplyChain #TheDeliveryGroup",
+        "investor": "Operational resilience is a key focus for The Delivery Group as it navigates a challenging global logistics landscape. The firm has issued a comprehensive network update detailing the impact of external factors—ranging from regional weather events to evolving customs requirements—on its international delivery capabilities. By maintaining clear communication channels with its client base, The Delivery Group demonstrates its commitment to proactive supply chain management and service continuity. We continue to support the management team as they navigate these complex international operational requirements. #Logistics #SupplyChainManagement #OperationalExcellence",
+        "people": "Our colleagues at The Delivery Group are working hard to keep clients informed amidst a complex global delivery environment. The team has published a detailed network update to ensure transparency regarding international service disruptions, including weather-related delays and changing customs requirements across several regions. This commitment to clear communication helps clients manage their own logistics planning effectively during periods of uncertainty. We commend the team for their dedication to maintaining service reliability and keeping stakeholders updated as the situation evolves. #Logistics #TeamWork #TheDeliveryGroup"
+      },
+      "status": "needs_review",
+      "discovered_via": "Official RSS"
+    },
+    {
       "id": "6dc18c2c890b16e7",
       "company": "McGraw Hill",
       "company_domain": "mheducation.com",
@@ -426,6 +459,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "e642438a3bcd2a07",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "Royal Mail: We’ve seen our busiest day ever",
+      "url": "https://postandparcel.info/163542/news/e-commerce/royal-mail-weve-seen-our-busiest-day-ever/",
+      "source": "postandparcel.info",
+      "published_at": "2026-12-11T16:25:18+00:00",
+      "first_seen": "2026-12-12T07:49:09.660689+00:00",
+      "score": 85,
+      "summary": "Royal Mail recorded its busiest day ever on 9 December, delivering 8.7 million parcels, more than double its average daily volume.",
+      "angle": "Provides critical market benchmarking for peak season capacity, operational scaling, and parcel volume trends in the UK.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "e117cf13a31d096a",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -437,20 +484,6 @@
       "score": 85,
       "summary": "The 2026 IPC Global Postal Industry Report indicates that global postal operators saw average revenue growth of 1% in 2025, driven by parcels despite declining mail volumes.",
       "angle": "Provides critical benchmarking data on sector-wide revenue trends, parcel volume deceleration, and the ongoing shift toward e-commerce services.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "ba6348ded25b86ce",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "UK Parcel Market Size Report 2027",
-      "url": "https://postandparcel.info/163456/research/reports-digests/uk-parcel-market-size-report-2027/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-01T15:20:04+00:00",
-      "first_seen": "2026-12-02T07:49:18.158899+00:00",
-      "score": 85,
-      "summary": "Triangle Management Services has released a 2027 report providing market size, volume, revenue, and competitive analysis for thirteen leading UK express carriers.",
-      "angle": "Provides essential benchmarking data and competitive intelligence on UK parcel market trends, volumes, and operational pressures.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -608,6 +641,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "122be2663d6ea877",
+      "company": "Molinare",
+      "industry": "TV and film post-production",
+      "title": "Tripo AI’s H3.5 3D Generation Model: 3D Printing, High-Poly Game Assets",
+      "url": "https://postperspective.com/tripo-ais-h3-5-3d-generation-model-3d-printing-high-poly-game-assets/",
+      "source": "postperspective.com",
+      "published_at": "2026-12-08T17:52:32+00:00",
+      "first_seen": "2026-12-12T07:49:09.660689+00:00",
+      "score": 65,
+      "summary": "Tripo AI has released H3.5, a 3D-native foundation model that generates high-polygon 3D assets and textures from reference images for digital content creation and 3D printing workflows.",
+      "angle": "Advancements in generative AI for 3D asset creation could accelerate post-production workflows and reduce manual modelling requirements.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "03b3d33c46021772",
       "company": "Molinare",
       "industry": "TV and film post-production",
@@ -619,20 +666,6 @@
       "score": 65,
       "summary": "Dell has updated its Precision workstation lineup to include the latest Nvidia Blackwell GPUs to support growing industry demand for local AI and GPU-accelerated workflows.",
       "angle": "Highlights the increasing industry reliance on high-performance hardware to facilitate AI-assisted post-production and rendering tasks.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "7da864d701633a45",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Gift Guide: PNY Offering NVIDIA’s RTX Pro 4000 Blackwell GPU",
-      "url": "https://postperspective.com/gift-guide-pny-offering-nvidia-rtx-pro-4000-blackwell/",
-      "source": "postperspective.com",
-      "published_at": "2026-12-08T00:23:33+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 65,
-      "summary": "PNY has released the NVIDIA RTX Pro 4000 Blackwell GPU, designed to accelerate AI-powered tasks, raytracing, and high-resolution video encoding for professional creative workflows.",
-      "angle": "Highlights the industry shift toward local AI processing and hardware-accelerated workflows in professional post-production environments.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -692,34 +725,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "c390d5aa684e0c4f",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "First Sovereign AI procurement contracts go to Arondite and Doubleword",
-      "url": "https://military-technologies.net/sovereign-ai-first-contracts-arondite-doubleword/",
-      "source": "military-technologies.net",
-      "published_at": "2026-12-02T06:30:00+00:00",
-      "first_seen": "2026-12-02T07:49:18.158899+00:00",
-      "score": 95,
-      "summary": "The UK government has awarded its first £5.1 million in Sovereign AI R&D procurement contracts to Arondite and Doubleword to support defence and infrastructure efficiency.",
-      "angle": "Signals government procurement priorities and funding mechanisms for UK-based sovereign AI technology providers.",
-      "discovered_via": "GDELT"
-    },
-    {
-      "id": "e38ad563dfc3d336",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "British AI to strengthen defence and cut government costs",
-      "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
-      "source": "gov.uk",
-      "published_at": "2026-12-02T04:30:00+00:00",
-      "first_seen": "2026-12-02T07:49:18.158899+00:00",
-      "score": 90,
-      "summary": "The UK government has awarded the first contracts from its £180 million Sovereign AI R&D Procurement Programme to Arondite and Doubleword to enhance defence and compute efficiency.",
-      "angle": "Signals significant government commitment to sovereign AI procurement and infrastructure, directly impacting the UK market landscape.",
-      "discovered_via": "GDELT"
-    },
-    {
       "id": "c9eabf228cd092da",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -748,6 +753,34 @@
       "discovered_via": "Google News RSS"
     },
     {
+      "id": "feab248b6f78cdd7",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "AI is the biggest driver of rising cybersecurity complexity, research finds",
+      "url": "https://www.uktech.news/cybersecurity/ai-is-the-biggest-driver-of-rising-cybersecurity-complexity-research-finds-20261210",
+      "source": "uktech.news",
+      "published_at": "2026-12-10T16:00:30+00:00",
+      "first_seen": "2026-12-12T07:49:09.660689+00:00",
+      "score": 75,
+      "summary": "Research from HLB International indicates that 63% of IT professionals identify AI adoption as the primary driver of increasing cybersecurity complexity for businesses.",
+      "angle": "Highlights the critical demand for robust, AI-integrated security governance and resilient infrastructure within the sovereign AI market.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "3009e01f48a52666",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "Lightyear lets customers plug AI agents into their investment accounts",
+      "url": "https://www.uktech.news/fintech/lightyear-lets-customers-plug-ai-agents-into-their-investment-accounts-20261207",
+      "source": "uktech.news",
+      "published_at": "2026-12-07T15:28:07+00:00",
+      "first_seen": "2026-12-12T07:49:09.660689+00:00",
+      "score": 75,
+      "summary": "Investment platform Lightyear has launched agentic investing features using the Model Context Protocol, allowing users to connect AI assistants to their accounts for portfolio management and research.",
+      "angle": "Demonstrates practical adoption of the Model Context Protocol for secure, agentic AI integration within regulated financial services.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "6b1b9c63a137c7c6",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
@@ -762,45 +795,45 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "fa96ea63bead3e64",
+      "id": "ca7d860485bee9ec",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
-      "title": "Evri reveals its Top 10 busiest parcel locker locations",
-      "url": "https://www.talkingretail.com/news/industry-news/evri-reveals-its-top-10-busiest-parcel-locker-locations-08-12-2026/",
+      "title": "Retailers’ card costs climb sharply as credit card use rebounds",
+      "url": "https://www.talkingretail.com/featured/retailers-card-costs-climb-sharply-as-credit-rebounds-11-12-2026/",
       "source": "talkingretail.com",
-      "published_at": "2026-12-08T16:54:18+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
+      "published_at": "2026-12-11T09:46:41+00:00",
+      "first_seen": "2026-12-12T07:49:09.660689+00:00",
       "score": 85,
-      "summary": "Evri has reached 500 owned parcel lockers as part of its network expansion, with high-volume locations handling over 830 parcels weekly.",
-      "angle": "Highlights growing consumer demand for automated parcel collection points, impacting footfall and service requirements for retail-based delivery hubs.",
+      "summary": "UK retailers paid a record £1.71bn in card processing fees in 2025, a 16% increase driven by higher credit card usage and rising operational costs.",
+      "angle": "Rising payment processing fees directly impact operational margins for physical retail chains relying on card transactions.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "208c91f6e8c779af",
+      "id": "ca45289e3ec01adb",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
-      "title": "Retailers hope for strong end of year amid under pressure budgets",
-      "url": "https://www.talkingretail.com/featured/retailers-hope-for-strong-end-of-year-amid-under-pressure-budgets-08-12-2026/",
+      "title": "Post Office expands Post Office Plus with new locations opening before Christmas",
+      "url": "https://www.talkingretail.com/featured/post-office-expands-post-office-plus-with-new-locations-opening-before-christmas-10-12-2026/",
       "source": "talkingretail.com",
-      "published_at": "2026-12-08T16:08:30+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
+      "published_at": "2026-12-10T13:11:14+00:00",
+      "first_seen": "2026-12-12T07:49:09.660689+00:00",
       "score": 85,
-      "summary": "UK retail sales growth slowed to 0.6% in November, with non-food sales declining by 1.1% amid weak consumer confidence and rising household financial pressures.",
-      "angle": "Highlights challenging trading conditions and reduced discretionary spending power impacting the non-food retail sector heading into 2027.",
+      "summary": "The Post Office is expanding its 'Post Office Plus' community hub model to seven additional UK locations, offering in-person services like digital training and estate planning.",
+      "angle": "Highlights a strategic shift toward multi-service community hubs to drive high street footfall and diversify branch revenue streams.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "61dccd487e4a3ec7",
+      "id": "721cb193ee51c37c",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
-      "title": "Scotland confirms raising of small business rate relief threshold",
-      "url": "https://www.talkingretail.com/news/industry-news/scotland-confirms-raising-of-small-business-rate-relief-threshold-04-12-2026/",
+      "title": "Independent retail crime survey shows repeat offender rise and Christmas peaks",
+      "url": "https://www.talkingretail.com/featured/independent-retail-crime-survey-shows-repeat-offender-rise-and-christmas-peaks-10-12-2026/",
       "source": "talkingretail.com",
-      "published_at": "2026-12-04T14:36:35+00:00",
-      "first_seen": "2026-12-05T07:49:16.534940+00:00",
+      "published_at": "2026-12-10T12:46:21+00:00",
+      "first_seen": "2026-12-12T07:49:09.660689+00:00",
       "score": 85,
-      "summary": "The Scottish government is raising the small business rate relief threshold to £18,000 in rateable value for the 2027-2028 period.",
-      "angle": "Changes to business rates policy directly impact operational costs and profitability for independent retail chains in Scotland.",
+      "summary": "Bira research indicates that 52% of independent retailers experienced increased shop theft during the pre-Christmas period, with 83% of incidents attributed to repeat offenders.",
+      "angle": "Rising retail crime and staff abuse during peak trading periods directly impact operational costs and security strategies for independent retailers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -972,6 +1005,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "5e17b5a6388376a3",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "Interview with Wells Fargo’s John Huber: ‘We need to distinguish between technological progress and commercial readiness’",
+      "url": "https://roboticsandautomationnews.com/2026/12/11/interview-with-wells-fargos-john-huber-we-need-to-distinguish-between-technological-progress-and-commercial-readiness/108589/",
+      "source": "roboticsandautomationnews.com",
+      "published_at": "2026-12-11T22:24:27+00:00",
+      "first_seen": "2026-12-12T07:49:09.660689+00:00",
+      "score": 85,
+      "summary": "A Wells Fargo report highlights that industrial inspection robots currently offer strong commercial returns by performing hazardous tasks in structured environments with measurable economic benefits.",
+      "angle": "Validates the commercial viability of purpose-built inspection robotics over speculative humanoid alternatives in industrial settings.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "7a0b690f3bb7dfaf",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
@@ -1012,36 +1059,22 @@
       "summary": "OLO Robotics COO Eleanor Tang-Smith highlights that the 'sim-to-real' gap remains a primary barrier to scaling industrial robotics, necessitating better real-world data collection alongside simulation.",
       "angle": "Highlights critical challenges in transitioning from successful simulation-based testing to reliable, long-term autonomous operations in complex industrial environments.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "d959ff56d71461cc",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Oxa gains TÜV SÜD safety certification for autonomous terminal tractor using physical AI",
-      "url": "https://roboticsandautomationnews.com/2026/12/08/oxa-gains-tuv-sud-safety-certification-for-autonomous-terminal-tractor-using-physical-ai/108320/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-08T21:09:00+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 85,
-      "summary": "Oxa has received TÜV SÜD safety certification for an autonomous terminal tractor using physical AI, complying with the upcoming EU Machinery Regulation (EU) 2023/1230.",
-      "angle": "Sets a critical regulatory precedent for certifying AI-based safety functions and perception systems in autonomous industrial machinery.",
-      "discovered_via": "Sector RSS"
     }
   ],
   "run_summary": {
     "companies_checked": 13,
     "companies_enriched": [],
-    "companies_with_stories": 3,
+    "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 88,
-    "queued_candidates": 120,
-    "llm_requests_attempted": 69,
-    "llm_requests_succeeded": 69,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 25,
+    "providers_succeeded": 85,
+    "queued_candidates": 142,
+    "llm_requests_attempted": 98,
+    "llm_requests_succeeded": 98,
+    "dropped_no_valid_date": 24,
+    "dropped_thin_page": 20,
     "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 2,
+    "skipped_recently_evaluated": 0,
     "carried_forward": 5
   }
 }
