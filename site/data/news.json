@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T07:49:09.660689+00:00",
-  "digest_intro": "Good morning. Today’s briefing includes one update regarding The Delivery Group and a single item covering broader sector news.",
+  "generated_at": "2026-12-12T15:07:50.835606+00:00",
+  "digest_intro": "Good morning. Today’s briefing includes one update on The Delivery Group regarding the ETRAK Network, alongside one additional sector item for your review.",
   "archive_story_count": 24,
   "last_digest_sent_at": "2026-12-12T07:49:09.660689+00:00",
   "companies": [
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 1,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -613,20 +613,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "caf656c1fe71093e",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Evercast Presenter Adds Interactive 3D Through Miris Integration",
-      "url": "https://postperspective.com/evercast-presenter-adds-interactive-3d-through-miris-integration/",
-      "source": "postperspective.com",
-      "published_at": "2026-12-02T14:40:57+00:00",
-      "first_seen": "2026-12-03T07:49:17.895919+00:00",
-      "score": 75,
-      "summary": "Evercast and Miris have announced a beta integration allowing high-fidelity, interactive 3D asset streaming within standard video conferencing tools for remote production workflows.",
-      "angle": "Enhances remote collaboration efficiency for VFX and post-production teams by enabling secure, high-quality 3D asset reviews.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "b50ef13c4d9c49e6",
       "company": "Molinare",
       "industry": "TV and film post-production",
@@ -991,17 +977,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "e0bdb8d56483417a",
+      "id": "77cf6baf072a166e",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
-      "title": "Creditor concerns cited for dropping Ardmore BLO appeal",
-      "url": "https://www.constructionnews.co.uk/legal/creditor-concerns-cited-for-dropping-ardmore-blo-appeal-02-12-2026/",
+      "title": "Visa salary threshold rises for key trades",
+      "url": "https://www.constructionnews.co.uk/skills/visa-salary-threshold-rises-for-key-trades-11-12-2026/",
       "source": "constructionnews.co.uk",
-      "published_at": "2026-12-02T12:45:27+00:00",
-      "first_seen": "2026-12-03T07:49:17.895919+00:00",
-      "score": 85,
-      "summary": "Administrators have abandoned an appeal against Building Liability Orders, confirming that associated companies can be held jointly and severally liable for building-safety defects under the Building Safety Act.",
-      "angle": "Highlights increasing legal and financial risks for construction supply chains regarding building safety liabilities and corporate group accountability.",
+      "published_at": "2026-12-11T12:33:35+00:00",
+      "first_seen": "2026-12-12T15:07:50.835606+00:00",
+      "score": 75,
+      "summary": "The UK government has increased the standard salary threshold for recruiting bricklayers, roofers, and carpenters from overseas by nearly 25 per cent.",
+      "angle": "Increased salary thresholds for skilled trades may impact labour costs and recruitment strategies across the UK construction sector.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1067,14 +1053,14 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 85,
-    "queued_candidates": 142,
-    "llm_requests_attempted": 98,
-    "llm_requests_succeeded": 98,
-    "dropped_no_valid_date": 24,
-    "dropped_thin_page": 20,
+    "providers_succeeded": 95,
+    "queued_candidates": 143,
+    "llm_requests_attempted": 92,
+    "llm_requests_succeeded": 92,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 25,
     "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 0,
-    "carried_forward": 5
+    "skipped_recently_evaluated": 1,
+    "carried_forward": 6
   }
 }
