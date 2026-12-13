@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T15:07:50.835606+00:00",
-  "digest_intro": "Good morning. Today’s briefing includes one update on The Delivery Group regarding the ETRAK Network, alongside one additional sector item for your review.",
+  "generated_at": "2026-12-13T07:49:02.153257+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on two sector-related updates, with no specific news to report from McGraw Hill or Whitespace.",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-12T07:49:09.660689+00:00",
+  "last_digest_sent_at": "2026-12-13T07:49:02.153257+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -252,7 +252,7 @@
   "sector_lookback_days": 10,
   "archive_days": 30,
   "story_count": 6,
-  "todays_story_count": 1,
+  "todays_story_count": 0,
   "stories": [
     {
       "id": "c0e7055f454d7fdd",
@@ -739,6 +739,20 @@
       "discovered_via": "Google News RSS"
     },
     {
+      "id": "4875d44ec8653435",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "C3 . ai vs . UiPath : Which Artificial Intelligence Stock Is a Better Buy for 2027 ?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published_at": "2026-12-12T01:30:00+00:00",
+      "first_seen": "2026-12-13T07:49:02.153257+00:00",
+      "score": 75,
+      "summary": "UiPath is expanding into sovereign AI automation through a partnership with S3NS, a joint venture between Thales and Google Cloud, while C3.ai faces significant revenue declines.",
+      "angle": "Highlights competitive shifts in sovereign cloud-integrated AI automation and evolving enterprise demand for secure, regulated AI platforms.",
+      "discovered_via": "GDELT"
+    },
+    {
       "id": "feab248b6f78cdd7",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -750,20 +764,6 @@
       "score": 75,
       "summary": "Research from HLB International indicates that 63% of IT professionals identify AI adoption as the primary driver of increasing cybersecurity complexity for businesses.",
       "angle": "Highlights the critical demand for robust, AI-integrated security governance and resilient infrastructure within the sovereign AI market.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "3009e01f48a52666",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "Lightyear lets customers plug AI agents into their investment accounts",
-      "url": "https://www.uktech.news/fintech/lightyear-lets-customers-plug-ai-agents-into-their-investment-accounts-20261207",
-      "source": "uktech.news",
-      "published_at": "2026-12-07T15:28:07+00:00",
-      "first_seen": "2026-12-12T07:49:09.660689+00:00",
-      "score": 75,
-      "summary": "Investment platform Lightyear has launched agentic investing features using the Model Context Protocol, allowing users to connect AI assistants to their accounts for portfolio management and research.",
-      "angle": "Demonstrates practical adoption of the Model Context Protocol for secure, agentic AI integration within regulated financial services.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -851,6 +851,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "16f397a6c57cad75",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "Connecticut Rep Tapped to Lead House Education Committee",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/11/longtime-house-education-committee-leader-ousted",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "first_seen": "2026-12-13T07:49:02.153257+00:00",
+      "score": 85,
+      "summary": "House Democrats have selected Representative Jahana Hayes to lead the House education committee, succeeding longtime leader Representative Bobby Scott.",
+      "angle": "Leadership changes in the House education committee signal potential shifts in federal education policy, funding, and legislative priorities.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "11d1d81cf0d53f32",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -862,20 +876,6 @@
       "score": 85,
       "summary": "Higher education institutions are increasingly pressured to integrate AI literacy, apprenticeships, and employer-aligned curricula to address workforce disruption and improve graduate employability.",
       "angle": "Highlights the growing demand for higher education providers to bridge the gap between academic degrees and workforce readiness.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "19590c1fad5d32e2",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "Transfer by Design",
-      "url": "https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/10/building-academic-programs-around-student-mobility",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 85,
-      "summary": "Higher education institutions are increasingly redesigning academic programs to better integrate prior student learning, including dual-enrollment, industry credentials, and technical associate degrees, to improve student mobility.",
-      "angle": "Highlights the growing demand for flexible, credit-aware curriculum design and integrated technology solutions in higher education publishing.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1053,14 +1053,14 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 95,
-    "queued_candidates": 143,
-    "llm_requests_attempted": 92,
-    "llm_requests_succeeded": 92,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 25,
+    "providers_succeeded": 93,
+    "queued_candidates": 138,
+    "llm_requests_attempted": 95,
+    "llm_requests_succeeded": 95,
+    "dropped_no_valid_date": 24,
+    "dropped_thin_page": 19,
     "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 1,
+    "skipped_recently_evaluated": 0,
     "carried_forward": 6
   }
 }
