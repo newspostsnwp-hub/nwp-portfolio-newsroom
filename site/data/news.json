@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T07:49:02.153257+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on two sector-related updates, with no specific news to report from McGraw Hill or Whitespace.",
+  "generated_at": "2026-12-13T15:07:53.025076+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on three sector-related updates, as there is no news to report from McGraw Hill, Petainer, or Whitespace.",
   "archive_story_count": 24,
   "last_digest_sent_at": "2026-12-13T07:49:02.153257+00:00",
   "companies": [
@@ -655,20 +655,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "7b6ecd8a24ffde08",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "Deposit return schemes cover 415 million people worldwide, Reloop reports",
-      "url": "https://www.packagingnews.co.uk/news/environment/deposit-return-schemes-cover-415-million-people-worldwide-reloop-reports-03-12-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-12-03T09:21:04+00:00",
-      "first_seen": "2026-12-04T07:49:04.873959+00:00",
-      "score": 95,
-      "summary": "Research from Reloop indicates that deposit return schemes now cover 415 million people globally, with the UK's system scheduled for launch on 1 October 2027.",
-      "angle": "Regulatory shifts towards mandatory deposit return schemes significantly impact PET packaging collection rates and circular economy compliance requirements.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "bc8c3b8a6361a880",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -708,6 +694,20 @@
       "score": 90,
       "summary": "Environment Agency data reveals 83% of UK packaging producers reported using red-rated packaging in 2025, which now incurs a 20% surcharge over amber-rated materials under new EPR fees.",
       "angle": "Highlights the financial impact of recyclability ratings and EPR fee structures on plastic packaging commercial viability.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "eb056a9c60b7bbfb",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "DRS & trays | Who gets the good plastic?",
+      "url": "https://www.packagingnews.co.uk/top-story/drs-trays-who-gets-the-good-plastic-11-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-11T09:41:01+00:00",
+      "first_seen": "2026-12-13T15:07:53.025076+00:00",
+      "score": 85,
+      "summary": "The UK's upcoming Deposit Return Scheme grants drinks producers priority access to recovered PET, potentially tightening supply and increasing costs for other PET packaging manufacturers.",
+      "angle": "Regulatory changes to PET feedstock access and recycled content tax rules impact procurement and material availability for manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1053,14 +1053,14 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 93,
-    "queued_candidates": 138,
-    "llm_requests_attempted": 95,
-    "llm_requests_succeeded": 95,
-    "dropped_no_valid_date": 24,
-    "dropped_thin_page": 19,
+    "providers_succeeded": 85,
+    "queued_candidates": 133,
+    "llm_requests_attempted": 87,
+    "llm_requests_succeeded": 87,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 20,
     "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 0,
+    "skipped_recently_evaluated": 1,
     "carried_forward": 6
   }
 }
