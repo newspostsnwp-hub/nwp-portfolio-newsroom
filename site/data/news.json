@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T07:48:53.543466+00:00",
-  "digest_intro": "",
+  "generated_at": "2026-12-14T15:07:53.584940+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on six sector-related updates, as there is no specific news to report from our portfolio companies.",
   "archive_story_count": 24,
   "last_digest_sent_at": "2026-12-14T07:48:53.543466+00:00",
   "companies": [
@@ -571,6 +571,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "16ec2b3224d6670f",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "Residual capacity of battery cells: researchers develop 3-minute rapid test",
+      "url": "https://www.electrive.com/2026/12/14/residual-capacity-of-battery-cells-researchers-develop-3-minute-rapid-test/",
+      "source": "electrive.com",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "first_seen": "2026-12-14T15:07:53.584940+00:00",
+      "score": 65,
+      "summary": "Researchers at Chalmers University of Technology have developed a three-minute rapid testing method to determine the residual capacity of used battery cells without needing prior usage data.",
+      "angle": "Accelerates battery recycling and second-life applications, potentially reducing costs and improving sustainability within the micromobility supply chain.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "cef779b1ff3e45ba",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -596,20 +610,6 @@
       "score": 65,
       "summary": "Electric motorcycle manufacturer LiveWire has filed for Chapter 11 bankruptcy protection in the US, citing recurring operating losses and limited liquidity despite increasing sales volumes.",
       "angle": "Highlights the significant financial challenges and capital intensity associated with scaling premium electric two-wheeler brands.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "c9af2ffe2f02b092",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "Cyberattack on LG Energy Solution raises questions about centralised plant control",
-      "url": "https://www.electrive.com/2026/12/10/cyberattack-on-lg-energy-solution-raises-questions-about-centralised-plant-control/",
-      "source": "electrive.com",
-      "published_at": "2026-12-10T15:00:00+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 65,
-      "summary": "A cyberattack on LG Energy Solution forced a global production shutdown, highlighting the systemic risks of centralised 'mother factory' control models in battery manufacturing.",
-      "angle": "Highlights supply chain vulnerability and the critical need for operational resilience in battery production and procurement.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -683,17 +683,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "9ec2df8c0b75f0e2",
+      "id": "ce16e1e5791c7ae7",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
-      "title": "EA data shows 83% of producers report some red-rated packaging",
-      "url": "https://www.packagingnews.co.uk/news/environment/ea-data-shows-83-of-producers-report-some-red-rated-packaging-04-12-2026",
+      "title": "Amcor urges manufacturers to prepare for Plastic Packaging Tax changes",
+      "url": "https://www.packagingnews.co.uk/news/materials/rigid-plastics/amcor-urges-manufacturers-to-prepare-for-plastic-packaging-tax-changes-14-12-2026",
       "source": "packagingnews.co.uk",
-      "published_at": "2026-12-04T11:10:14+00:00",
-      "first_seen": "2026-12-04T15:08:11.286845+00:00",
-      "score": 90,
-      "summary": "Environment Agency data reveals 83% of UK packaging producers reported using red-rated packaging in 2025, which now incurs a 20% surcharge over amber-rated materials under new EPR fees.",
-      "angle": "Highlights the financial impact of recyclability ratings and EPR fee structures on plastic packaging commercial viability.",
+      "published_at": "2026-12-14T10:53:40+00:00",
+      "first_seen": "2026-12-14T15:07:53.584940+00:00",
+      "score": 85,
+      "summary": "The UK government will exclude pre-consumer plastic waste from recycled content tax exemptions starting 1 April 2027, requiring businesses to adopt approved mass balance approaches for chemically recycled plastics.",
+      "angle": "Regulatory changes to plastic tax definitions necessitate stricter supply chain traceability and validation of recycled content materials.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -739,6 +739,20 @@
       "discovered_via": "Google News RSS"
     },
     {
+      "id": "efde570577d9bf61",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "du expands sovereign AI infrastructure with new data centre brand and strategic partnerships at GITEX Global 2026 - Gulf Business",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNjhnVWRBU29JUEkweFJXOW9uU0hBYS1aTFpXcnc5a3Y2VEhJVWc4TjcxX2ZQQ3BETm9MY09SdW45aE9QWFFUTUZnd1lrNkM5RzFpUGUzb1VwZzBRTWJSRHZzd0p5Z1htZGRNYVM5d1FzN0ViYnFMT0pCMy1IOUxnQ2diTzFPOHhhYTR0ZGNVQ0ZfNmthQ1o0T1NnaXdDbjFtMF8wbGdyajVrWXRrTzhtRWZVSU1PVERjdnRPSnJFRDkyZFFKRXFHWUJrVVZ3VEpQQ0N0TkxkYlpwbVcyYWlaUEF0RlhNLUl2NU1MalR1RQ?oc=5",
+      "source": "Gulf Business",
+      "published_at": "2026-12-14T13:06:13+00:00",
+      "first_seen": "2026-12-14T15:07:53.584940+00:00",
+      "score": 75,
+      "summary": "Telecommunications provider du has launched a new data centre brand and formed strategic partnerships to expand sovereign AI infrastructure at GITEX Global 2026.",
+      "angle": "Highlights regional investment trends and infrastructure scaling strategies within the growing sovereign AI market.",
+      "discovered_via": "Google News RSS"
+    },
+    {
       "id": "4875d44ec8653435",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -751,20 +765,6 @@
       "summary": "UiPath is expanding into sovereign AI automation through a partnership with S3NS, a joint venture between Thales and Google Cloud, while C3.ai faces significant revenue declines.",
       "angle": "Highlights competitive shifts in sovereign cloud-integrated AI automation and evolving enterprise demand for secure, regulated AI platforms.",
       "discovered_via": "GDELT"
-    },
-    {
-      "id": "feab248b6f78cdd7",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "AI is the biggest driver of rising cybersecurity complexity, research finds",
-      "url": "https://www.uktech.news/cybersecurity/ai-is-the-biggest-driver-of-rising-cybersecurity-complexity-research-finds-20261210",
-      "source": "uktech.news",
-      "published_at": "2026-12-10T16:00:30+00:00",
-      "first_seen": "2026-12-12T07:49:09.660689+00:00",
-      "score": 75,
-      "summary": "Research from HLB International indicates that 63% of IT professionals identify AI adoption as the primary driver of increasing cybersecurity complexity for businesses.",
-      "angle": "Highlights the critical demand for robust, AI-integrated security governance and resilient infrastructure within the sovereign AI market.",
-      "discovered_via": "Sector RSS"
     },
     {
       "id": "6b1b9c63a137c7c6",
@@ -823,6 +823,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "979d9db769e15e11",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "The Year of the Higher Ed Cyber Hack",
+      "url": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/12/14/2026-year-higher-ed-cyber-hack",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "first_seen": "2026-12-14T15:07:53.584940+00:00",
+      "score": 90,
+      "summary": "Ransomware attacks on higher education institutions surged 88 percent between the second and third quarters of 2026, with hackers increasingly targeting major education technology platforms.",
+      "angle": "Highlights systemic cybersecurity risks for edtech providers and the growing necessity for robust data protection and vendor audits.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "1577bb33825827f8",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -865,20 +879,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "11d1d81cf0d53f32",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "AI Job Disruption Could Be Higher Ed’s Moment to Shine",
-      "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/10/ai-job-disruption-could-be-higher-eds-moment-shine",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 85,
-      "summary": "Higher education institutions are increasingly pressured to integrate AI literacy, apprenticeships, and employer-aligned curricula to address workforce disruption and improve graduate employability.",
-      "angle": "Highlights the growing demand for higher education providers to bridge the gap between academic degrees and workforce readiness.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "b94752c0e9d86cfd",
       "company": "Fertility Associates",
       "industry": "Fertility and IVF services",
@@ -890,6 +890,20 @@
       "score": 90,
       "summary": "Australian fertility provider Monash IVF suffered a cyber-attack resulting in the theft of sensitive patient health, treatment, and personal data.",
       "angle": "Highlights escalating cybersecurity risks and regulatory scrutiny for fertility clinics managing sensitive patient data in the Asia-Pacific region.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "c3d2b90311c9fbbb",
+      "company": "Fertility Associates",
+      "industry": "Fertility and IVF services",
+      "title": "Advanced sperm selection approaches may have no clear clinical benefit",
+      "url": "https://www.progress.org.uk/advanced-sperm-selection-approaches-may-have-no-clear-clinical-benefit/",
+      "source": "bionews.org.uk",
+      "published_at": "2026-12-14T15:02:18+00:00",
+      "first_seen": "2026-12-14T15:07:53.584940+00:00",
+      "score": 85,
+      "summary": "A narrative review in Frontiers in Urology suggests that advanced sperm selection techniques for addressing DNA fragmentation lack clear clinical evidence to support their routine use in IVF.",
+      "angle": "Informs clinical protocols and evidence-based practice regarding the adoption of costly, non-essential sperm selection technologies.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -921,20 +935,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "d253e55faabfdc52",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "Enzyme identified that helps sperm shed mitochondrial DNA",
-      "url": "https://www.progress.org.uk/enzyme-identified-that-helps-sperm-shed-mitochondrial-dna/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-12-07T17:23:59+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 65,
-      "summary": "Researchers have identified a specific endonuclease enzyme, named Hotaru, that facilitates the degradation of paternal mitochondrial DNA during spermatogenesis in fruit flies.",
-      "angle": "Advances in understanding male fertility mechanisms and mitochondrial DNA inheritance patterns relevant to clinical diagnostics and reproductive research.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "f46c826d58af9818",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
@@ -963,17 +963,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "18e42d351062efa4",
+      "id": "2f362ccd9bc83cf9",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
-      "title": "Housebuilding drags down construction activity again",
-      "url": "https://www.constructionnews.co.uk/buildings/housebuilding-drags-down-construction-activity-again-04-12-2026/",
+      "title": "2027 Preview: recovery, reinvention and hard choices",
+      "url": "https://www.constructionnews.co.uk/sections/long-reads/2027-preview-recovery-reinvention-and-hard-choices-14-12-2026/",
       "source": "constructionnews.co.uk",
-      "published_at": "2026-12-04T12:13:11+00:00",
-      "first_seen": "2026-12-04T15:08:11.286845+00:00",
-      "score": 85,
-      "summary": "The S&P Global UK Construction Purchasing Managers’ Index fell to 43 in November, marking the 23rd consecutive month of declining construction activity.",
-      "angle": "Indicates prolonged contraction in the UK construction market, signaling potential headwinds for demand in building products and glazing.",
+      "published_at": "2026-12-14T12:11:49+00:00",
+      "first_seen": "2026-12-14T15:07:53.584940+00:00",
+      "score": 75,
+      "summary": "Ibstock has reduced UK brick production following a 17 per cent decline in volumes and sales performance that fell significantly below market expectations.",
+      "angle": "Indicates broader contraction in UK construction material demand and challenging market conditions for building product manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1053,12 +1053,12 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 78,
-    "queued_candidates": 109,
-    "llm_requests_attempted": 59,
-    "llm_requests_succeeded": 59,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 24,
+    "providers_succeeded": 80,
+    "queued_candidates": 136,
+    "llm_requests_attempted": 91,
+    "llm_requests_succeeded": 91,
+    "dropped_no_valid_date": 25,
+    "dropped_thin_page": 20,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 1,
     "carried_forward": 6
