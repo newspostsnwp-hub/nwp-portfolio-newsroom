@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T15:07:53.025076+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on three sector-related updates, as there is no news to report from McGraw Hill, Petainer, or Whitespace.",
+  "generated_at": "2026-12-14T07:48:53.543466+00:00",
+  "digest_intro": "",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-13T07:49:02.153257+00:00",
+  "last_digest_sent_at": "2026-12-14T07:48:53.543466+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -1053,12 +1053,12 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 85,
-    "queued_candidates": 133,
-    "llm_requests_attempted": 87,
-    "llm_requests_succeeded": 87,
+    "providers_succeeded": 78,
+    "queued_candidates": 109,
+    "llm_requests_attempted": 59,
+    "llm_requests_succeeded": 59,
     "dropped_no_valid_date": 26,
-    "dropped_thin_page": 20,
+    "dropped_thin_page": 24,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 1,
     "carried_forward": 6
