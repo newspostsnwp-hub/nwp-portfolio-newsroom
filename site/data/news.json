@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T15:07:53.584940+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on six sector-related updates, as there is no specific news to report from our portfolio companies.",
+  "generated_at": "2026-12-15T07:48:56.091484+00:00",
+  "digest_intro": "Good morning. Today's briefing includes one update regarding McGraw Hill's recent engagement with the School of Medicine and Health Sciences.",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-14T07:48:53.543466+00:00",
+  "last_digest_sent_at": "2026-12-15T07:48:56.091484+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -162,7 +162,7 @@
       "description": "Global education publishing and learning technology company.",
       "website": "https://www.mheducation.com/",
       "newsroom_url": "https://www.mheducation.com/news-media.html",
-      "story_count": 3,
+      "story_count": 4,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22McGraw+Hill+Education%22+OR+%22McGraw-Hill%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,8 +251,8 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 6,
-  "todays_story_count": 0,
+  "story_count": 7,
+  "todays_story_count": 1,
   "stories": [
     {
       "id": "c0e7055f454d7fdd",
@@ -345,6 +345,36 @@
         "people": "It is encouraging to see the team at McGraw Hill set such a clear and ambitious vision for the future. By targeting 5% to 8% annual revenue growth through 2030 and embracing agentic AI, the company is demonstrating a proactive approach to the changing needs of educators and students globally. This strategy reflects the hard work and forward-thinking mindset of the entire organisation as they continue to innovate within the edtech space. We are pleased to support their ongoing progress. #Leadership #EdTech #FutureOfLearning"
       },
       "status": "ready",
+      "discovered_via": "Google News RSS"
+    },
+    {
+      "id": "639eb258648d524d",
+      "company": "McGraw Hill",
+      "company_domain": "mheducation.com",
+      "industry": "Education publishing and edtech",
+      "title": "School of Medicine and Health Sciences meets with McGraw Hill to explore AccessMedicine digital learning resources for health sciences education - hutech.edu.vn",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUmUxVksxNE93U09oemxJSkpWX1lobmZMdzNvQl9Zc0l5UHBPRkJFaFJuWVNITkpHTlpPZUpPdXdCSWhpX3ZYb1hweVh5QW5ZUXEydXBTOWdqMGEzMWdINUdTRzhzRzd3ZVh0N0V2bEZ6bUIxYkVyTThYVUs3YlEtRlNPNTFtZnZOblhqQmxaSFo2M25jYjM2V0pHQ3NXZzhxSDRGVGI4VzdZanZfcjlDTHhVckVnbkRLNG1lamRhOENrVWRJTHpUcU4wNmUxTEdqSEJ1ekFBMVJsNlJHbVRiN3ZlOXhiNWxfTzhpRXhB?oc=5",
+      "source": "hutech.edu.vn",
+      "published_at": "2026-12-14T16:26:46+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-12-15T07:48:56.091484+00:00",
+      "score": 65,
+      "tier": "reported",
+      "recency": "fresh",
+      "story_type": "Partnership",
+      "summary": "The School of Medicine and Health Sciences at HUTECH University has engaged with McGraw Hill to evaluate the integration of AccessMedicine digital learning resources into their health sciences curriculum.",
+      "why_it_matters": "This development highlights the ongoing adoption of McGraw Hill's specialised digital platforms within higher education institutions, reinforcing the company's position as a key provider of medical learning technology.",
+      "verified_facts": [
+        "The School of Medicine and Health Sciences at HUTECH University met with McGraw Hill.",
+        "The discussion focused on exploring the implementation of AccessMedicine digital learning resources."
+      ],
+      "warnings": [],
+      "drafts": {
+        "concise": "McGraw Hill is currently working with the School of Medicine and Health Sciences at HUTECH University to explore the integration of AccessMedicine into their health sciences curriculum. This engagement highlights the continued demand for high-quality, digital-first learning tools in medical education. By providing students and faculty with access to comprehensive, evidence-based resources, McGraw Hill continues to support academic institutions in delivering robust training for the next generation of healthcare professionals. We look forward to seeing how these digital solutions enhance the learning experience at HUTECH. #EdTech #MedicalEducation #McGrawHill",
+        "investor": "McGraw Hill continues to expand its footprint in the higher education sector, with the School of Medicine and Health Sciences at HUTECH University recently meeting to discuss the adoption of the AccessMedicine platform. This move underscores the scalability of McGraw Hill’s digital learning ecosystem and its relevance to global medical training programmes. As institutions increasingly prioritise digital resources to support complex clinical curricula, McGraw Hill remains well-positioned to capture demand through its specialised, high-value content platforms. This engagement reflects the company's ongoing commitment to driving digital transformation in professional education. #HigherEducation #DigitalLearning #Growth",
+        "people": "It is encouraging to see the team at McGraw Hill engaging with the School of Medicine and Health Sciences at HUTECH University to support their medical education initiatives. By exploring the implementation of AccessMedicine, the university is taking a proactive step in providing students with advanced digital tools essential for modern clinical study. We are pleased to see the McGraw Hill team working closely with academic partners to ensure educators have the resources they need to foster student success in the health sciences. #Education #HealthSciences #Partnership"
+      },
+      "status": "needs_review",
       "discovered_via": "Google News RSS"
     },
     {
@@ -473,20 +503,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "e117cf13a31d096a",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "IPC: The postal industry shows an average revenue growth of 1%",
-      "url": "https://postandparcel.info/163479/news/e-commerce/ipc-the-postal-industry-shows-an-average-revenue-growth-of-1/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-04T21:40:55+00:00",
-      "first_seen": "2026-12-05T07:49:16.534940+00:00",
-      "score": 85,
-      "summary": "The 2026 IPC Global Postal Industry Report indicates that global postal operators saw average revenue growth of 1% in 2025, driven by parcels despite declining mail volumes.",
-      "angle": "Provides critical benchmarking data on sector-wide revenue trends, parcel volume deceleration, and the ongoing shift toward e-commerce services.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "3293a903dc7998a0",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -498,6 +514,20 @@
       "score": 75,
       "summary": "Austrian Post has agreed to acquire a 90% stake in Seven Senders, a technology-based cross-border shipping platform, for approximately 100 million euros.",
       "angle": "Highlights consolidation trends and the increasing importance of technology-led cross-border delivery networks in the European e-commerce market.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "1e3e2565a79729ea",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "Cainiao Sees Strong Black Friday and Cyber Monday Growth Across Global Logistics Network",
+      "url": "https://postandparcel.info/163511/news/e-commerce/cainiao-sees-strong-black-friday-and-cyber-monday-growth-across-global-logistics-network/",
+      "source": "postandparcel.info",
+      "published_at": "2026-12-09T14:58:17+00:00",
+      "first_seen": "2026-12-15T07:48:56.091484+00:00",
+      "score": 75,
+      "summary": "Cainiao reported record-breaking cross-border logistics volumes during the Black Friday and Cyber Monday period, driven by significant growth in global routes and increased demand for air freight capacity.",
+      "angle": "Highlights shifting global e-commerce demand patterns and the increasing role of AI-driven automation in managing peak-season logistics efficiency.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -739,6 +769,20 @@
       "discovered_via": "Google News RSS"
     },
     {
+      "id": "f9d86ba24d7cf2c9",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "Healthtech compliance startup Assuric raises £2m seed round",
+      "url": "https://www.uktech.news/tech-hubs/london/healthtech-compliance-startup-assuric-raises-2m-seed-round-20261214",
+      "source": "uktech.news",
+      "published_at": "2026-12-14T18:27:27+00:00",
+      "first_seen": "2026-12-15T07:48:56.091484+00:00",
+      "score": 75,
+      "summary": "London-based startup Assuric has raised £2m to expand its agentic compliance platform, which automates evidence-gathering and record-keeping for healthcare software and AI medical devices.",
+      "angle": "Demonstrates growing demand for automated, agentic compliance solutions to manage regulatory safety cases in high-stakes AI environments.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "efde570577d9bf61",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -751,20 +795,6 @@
       "summary": "Telecommunications provider du has launched a new data centre brand and formed strategic partnerships to expand sovereign AI infrastructure at GITEX Global 2026.",
       "angle": "Highlights regional investment trends and infrastructure scaling strategies within the growing sovereign AI market.",
       "discovered_via": "Google News RSS"
-    },
-    {
-      "id": "4875d44ec8653435",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "C3 . ai vs . UiPath : Which Artificial Intelligence Stock Is a Better Buy for 2027 ?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published_at": "2026-12-12T01:30:00+00:00",
-      "first_seen": "2026-12-13T07:49:02.153257+00:00",
-      "score": 75,
-      "summary": "UiPath is expanding into sovereign AI automation through a partnership with S3NS, a joint venture between Thales and Google Cloud, while C3.ai faces significant revenue declines.",
-      "angle": "Highlights competitive shifts in sovereign cloud-integrated AI automation and evolving enterprise demand for secure, regulated AI platforms.",
-      "discovered_via": "GDELT"
     },
     {
       "id": "6b1b9c63a137c7c6",
@@ -893,6 +923,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "2c74d00bf6a88d04",
+      "company": "Fertility Associates",
+      "industry": "Fertility and IVF services",
+      "title": "Full gene sequencing identifies more cystic fibrosis carriers",
+      "url": "https://www.progress.org.uk/full-gene-sequencing-identifies-more-cystic-fibrosis-carriers/",
+      "source": "bionews.org.uk",
+      "published_at": "2026-12-14T16:31:30+00:00",
+      "first_seen": "2026-12-15T07:48:56.091484+00:00",
+      "score": 85,
+      "summary": "A study of 175,858 people found that full-gene sequencing identifies significantly more cystic fibrosis carriers than conventional pre-selected variant screening panels used in reproductive health.",
+      "angle": "Highlights the potential for improved clinical accuracy in reproductive carrier screening through more comprehensive genetic testing technologies.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "c3d2b90311c9fbbb",
       "company": "Fertility Associates",
       "industry": "Fertility and IVF services",
@@ -907,31 +951,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "c79c22df2422a012",
+      "id": "471b09d873bd8d69",
       "company": "Fertility Associates",
       "industry": "Fertility and IVF services",
-      "title": "Surrogacy in Georgia: Moving beyond prohibition and permissiveness",
-      "url": "https://www.progress.org.uk/surrogacy-in-georgia-moving-beyond-prohibition-and-permissiveness/",
+      "title": "Double Duty: When fertility treatment becomes a second job",
+      "url": "https://www.progress.org.uk/double-duty-when-fertility-treatment-becomes-a-second-job/",
       "source": "bionews.org.uk",
-      "published_at": "2026-12-07T17:16:04+00:00",
-      "first_seen": "2026-12-08T07:49:18.934219+00:00",
+      "published_at": "2026-12-14T16:53:15+00:00",
+      "first_seen": "2026-12-15T07:48:56.091484+00:00",
       "score": 75,
-      "summary": "Georgia remains a significant hub for transnational surrogacy, though the industry faces increasing scrutiny regarding the treatment of migrant surrogates and potential regulatory reforms.",
-      "angle": "Highlights the risks of cross-border reproductive services and the evolving regulatory landscape for international fertility clinics.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "5bf46715be54e6ef",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "Lesbian couples still have to self-fund IUI before NHS IVF",
-      "url": "https://www.progress.org.uk/lesbian-couples-still-have-to-self-fund-iui-before-nhs-ivf/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-12-07T17:25:40+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 65,
-      "summary": "Legal challenges are mounting against NHS Integrated Care Boards in England for requiring female same-sex couples to self-fund IUI cycles before qualifying for NHS-funded IVF.",
-      "angle": "Highlights ongoing regulatory and funding disparities for LGBTQ+ patients, impacting private market demand and public policy advocacy.",
+      "summary": "Fertility Europe's 'Double Duty' report highlights that employees undergoing fertility treatment face significant workplace challenges, often lacking formal support, flexibility, or protection from career disadvantage.",
+      "angle": "Highlights growing demand for workplace fertility policies, impacting patient retention and the broader patient experience during treatment cycles.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1053,12 +1083,12 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 80,
-    "queued_candidates": 136,
-    "llm_requests_attempted": 91,
-    "llm_requests_succeeded": 91,
-    "dropped_no_valid_date": 25,
-    "dropped_thin_page": 20,
+    "providers_succeeded": 84,
+    "queued_candidates": 140,
+    "llm_requests_attempted": 96,
+    "llm_requests_succeeded": 96,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 18,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 1,
     "carried_forward": 6
