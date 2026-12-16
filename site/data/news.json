@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T15:07:53.508396+00:00",
-  "digest_intro": "Good morning. Today's briefing includes one update on McGraw Hill and three additional items from across the sector.",
+  "generated_at": "2026-12-16T07:48:55.906567+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on six sector-related updates, with no specific news to report from Future Maintenance Technologies, Molinare, Petainer, or Swytch.",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-15T07:48:56.091484+00:00",
+  "last_digest_sent_at": "2026-12-16T07:48:55.906567+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 1,
-      "sector_count": 3,
+      "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -252,7 +252,7 @@
   "sector_lookback_days": 10,
   "archive_days": 30,
   "story_count": 7,
-  "todays_story_count": 1,
+  "todays_story_count": 0,
   "stories": [
     {
       "id": "c0e7055f454d7fdd",
@@ -615,31 +615,59 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "74527b2cecb64919",
+      "id": "217660ca8e79e68d",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
-      "title": "Study: Asian manufacturers dominate Europe’s EV battery supply",
-      "url": "https://www.electrive.com/2026/12/15/study-asian-manufacturers-dominate-europes-ev-battery-supply/",
+      "title": "UK government could reduce 2030 EV sales target by 30 per cent",
+      "url": "https://www.electrive.com/2026/12/15/uk-government-could-reduce-2030-ev-sales-target-by-30-per-cent/",
       "source": "electrive.com",
-      "published_at": "2026-12-15T14:00:00+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "first_seen": "2026-12-16T07:48:55.906567+00:00",
       "score": 65,
-      "summary": "A Fraunhofer ISI study reveals that 94 per cent of new electric cars in Europe rely on battery cells from Chinese or South Korean manufacturers.",
-      "angle": "Highlights ongoing European reliance on Asian battery supply chains and potential regulatory shifts impacting future cell procurement costs.",
+      "summary": "The UK government is considering reducing the 2030 zero-emission vehicle sales mandate for manufacturers from 80 per cent to approximately 53 per cent.",
+      "angle": "Shifting automotive policy and EV adoption targets influence broader consumer sentiment and infrastructure investment in the UK micromobility sector.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "e6c5d3f4fa45d976",
+      "id": "abc6103994189336",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
-      "title": "Mercedes faces class action lawsuit over fire risk in EQB",
-      "url": "https://www.electrive.com/2026/12/15/mercedes-faces-class-action-lawsuit-over-fire-risk-in-eqb/",
+      "title": "EU Parliament to permit new combustion engine vehicles post-2035",
+      "url": "https://www.electrive.com/2026/12/15/eu-parliament-to-permit-new-combustion-engine-vehicles-post-2035/",
       "source": "electrive.com",
-      "published_at": "2026-12-15T11:30:00+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "first_seen": "2026-12-16T07:48:55.906567+00:00",
       "score": 65,
-      "summary": "Mercedes-Benz faces a US class action lawsuit regarding potential fire risks in EQB high-voltage batteries caused by production defects in individual cells.",
-      "angle": "Highlights increasing regulatory and legal scrutiny regarding lithium-ion battery safety and consumer disclosure requirements in electric mobility.",
+      "summary": "The European Parliament voted to soften CO2 emission standards for new vehicles, potentially allowing combustion engine and hybrid registrations to continue beyond 2035.",
+      "angle": "Regulatory shifts favouring continued combustion engine use may impact the long-term adoption rates of alternative micromobility solutions.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "8c56c2c3c863fd4f",
+      "company": "Molinare",
+      "industry": "TV and film post-production",
+      "title": "Inside the Storm: Creating the Soundscape for Never Stop Chasing Doc",
+      "url": "https://postperspective.com/inside-the-storm-creating-soundscape-for-never-stop-chasing/",
+      "source": "postperspective.com",
+      "published_at": "2026-12-14T16:25:49+00:00",
+      "first_seen": "2026-12-16T07:48:55.906567+00:00",
+      "score": 75,
+      "summary": "The sound team for the documentary Never Stop Chasing utilized advanced mixing techniques and AI-driven restoration tools to create an immersive, cinematic experience from raw, non-standard field recordings.",
+      "angle": "Highlights evolving workflows for managing complex, multi-source documentary audio and the strategic use of AI restoration tools.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "49c5d4b3fc04fb56",
+      "company": "Molinare",
+      "industry": "TV and film post-production",
+      "title": "Creating the Sound of Suspense for Curry Barker’s Obsession",
+      "url": "https://postperspective.com/creating-the-sound-of-suspense-for-curry-barkers-obsession/",
+      "source": "postperspective.com",
+      "published_at": "2026-12-11T20:54:05+00:00",
+      "first_seen": "2026-12-16T07:48:55.906567+00:00",
+      "score": 65,
+      "summary": "Supervising sound editor David Kitchens details the accelerated post-production workflow and technical sound design strategies used for the horror film Obsession to meet tight festival deadlines.",
+      "angle": "Highlights current industry workflows for low-budget genre films, emphasising intensive sound design and rapid post-production turnaround times.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -671,20 +699,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "03b3d33c46021772",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Gift Guide: Dell Precision Workstations: Editing, 3D and Visual Work",
-      "url": "https://postperspective.com/gift-guide-dells-precision-workstations/",
-      "source": "postperspective.com",
-      "published_at": "2026-12-08T00:54:14+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 65,
-      "summary": "Dell has updated its Precision workstation lineup to include the latest Nvidia Blackwell GPUs to support growing industry demand for local AI and GPU-accelerated workflows.",
-      "angle": "Highlights the increasing industry reliance on high-performance hardware to facilitate AI-assisted post-production and rendering tasks.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "bc8c3b8a6361a880",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -713,6 +727,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "822fff8485807f99",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Packaging in 2027 | Adam Herriott",
+      "url": "https://www.packagingnews.co.uk/news/packaging-in-2027-adam-herriott-16-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-16T00:29:36+00:00",
+      "first_seen": "2026-12-16T07:48:55.906567+00:00",
+      "score": 85,
+      "summary": "WRAP specialist Adam Herriott highlights that EPR modulation and the upcoming October launch of the Deposit Return Scheme will significantly influence packaging decisions and costs throughout 2027.",
+      "angle": "Regulatory shifts in EPR and DRS necessitate strategic alignment on recyclability and collection infrastructure for packaging manufacturers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "dd8e390e080b1909",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -724,20 +752,6 @@
       "score": 85,
       "summary": "In 2027, the UK will advance circular economy reforms, including the second year of Extended Producer Responsibility funding and the launch of the Deposit Return Scheme.",
       "angle": "Regulatory shifts in recycling infrastructure and packaging design standards directly impact PET manufacturing and circularity requirements.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "f1772f0a24fd8e02",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "London Packaging Week 2026 | Record visitors keep show growing",
-      "url": "https://www.packagingnews.co.uk/news/events/london-packaging-week-2026/london-packaging-week-2026-15-12-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-12-15T10:08:33+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
-      "score": 85,
-      "summary": "London Packaging Week 2026 attracted record attendance, featuring critical industry discussions on Extended Producer Responsibility, Deposit Return Schemes, and sustainable material development for the beverage sector.",
-      "angle": "Provides essential regulatory and sustainability insights directly impacting the UK beverage packaging market and future design requirements.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1021,6 +1035,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "18fc647ddda2a256",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "LG receives UL 3115 safety certification for robot AI software",
+      "url": "https://roboticsandautomationnews.com/2026/12/15/lg-receives-ul-3115-safety-certification-for-robot-ai-software/108740/",
+      "source": "roboticsandautomationnews.com",
+      "published_at": "2026-12-15T18:11:51+00:00",
+      "first_seen": "2026-12-16T07:48:55.906567+00:00",
+      "score": 85,
+      "summary": "LG Electronics has secured UL 3115 certification for its vision-language-action AI software, marking the first time this safety standard has been applied to industrial robot software.",
+      "angle": "Establishes a critical safety and governance benchmark for AI-driven autonomous systems in industrial and infrastructure inspection environments.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "ef0a1bab3bebc010",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
@@ -1061,20 +1089,6 @@
       "summary": "A Wells Fargo report highlights that industrial inspection robots currently offer strong commercial returns by performing hazardous tasks in structured environments with measurable economic benefits.",
       "angle": "Validates the commercial viability of purpose-built inspection robotics over speculative humanoid alternatives in industrial settings.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "7a0b690f3bb7dfaf",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Interview with Amazon Robotics engineer: ‘A robot is a physical system first’",
-      "url": "https://roboticsandautomationnews.com/2026/12/10/interview-with-amazon-robotics-engineer-a-robot-is-a-physical-system-first/108453/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-10T22:31:51+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 85,
-      "summary": "An Amazon Robotics engineer highlights that physical hardware constraints, such as inertia and mechanical wear, remain the primary bottleneck for industrial AI systems operating in variable real-world environments.",
-      "angle": "Emphasises that robust mechanical design and deterministic control are essential prerequisites for successful AI-driven industrial inspection robotics.",
-      "discovered_via": "Sector RSS"
     }
   ],
   "run_summary": {
@@ -1083,14 +1097,14 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 84,
-    "queued_candidates": 140,
-    "llm_requests_attempted": 96,
-    "llm_requests_succeeded": 96,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 18,
+    "providers_succeeded": 83,
+    "queued_candidates": 126,
+    "llm_requests_attempted": 81,
+    "llm_requests_succeeded": 81,
+    "dropped_no_valid_date": 24,
+    "dropped_thin_page": 21,
     "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 1,
+    "skipped_recently_evaluated": 0,
     "carried_forward": 7
   }
 }
