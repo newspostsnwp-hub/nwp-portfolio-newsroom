@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T07:48:55.906567+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on six sector-related updates, with no specific news to report from Future Maintenance Technologies, Molinare, Petainer, or Swytch.",
+  "generated_at": "2026-12-16T15:07:54.259163+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on seven sector-related updates, as there is no specific news to report from Fertility Associates, Future Maintenance Technologies, Molinare, Petainer, or Swytch.",
   "archive_story_count": 24,
   "last_digest_sent_at": "2026-12-16T07:48:55.906567+00:00",
   "companies": [
@@ -615,6 +615,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "d8bd5642571880e1",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "China installs over 100 GWh of EV batteries for the first time",
+      "url": "https://www.electrive.com/2026/12/16/china-installs-over-100-gwh-of-ev-batteries-for-the-first-time/",
+      "source": "electrive.com",
+      "published_at": "2026-12-16T11:45:00+00:00",
+      "first_seen": "2026-12-16T15:07:54.259163+00:00",
+      "score": 65,
+      "summary": "China's monthly EV battery installations exceeded 100 GWh for the first time in November, driven by a significant 88.2 per cent market share for LFP battery chemistry.",
+      "angle": "Highlights global supply chain trends and the increasing dominance of cost-effective LFP battery technology in the micromobility sector.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "217660ca8e79e68d",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -626,20 +640,6 @@
       "score": 65,
       "summary": "The UK government is considering reducing the 2030 zero-emission vehicle sales mandate for manufacturers from 80 per cent to approximately 53 per cent.",
       "angle": "Shifting automotive policy and EV adoption targets influence broader consumer sentiment and infrastructure investment in the UK micromobility sector.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "abc6103994189336",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "EU Parliament to permit new combustion engine vehicles post-2035",
-      "url": "https://www.electrive.com/2026/12/15/eu-parliament-to-permit-new-combustion-engine-vehicles-post-2035/",
-      "source": "electrive.com",
-      "published_at": "2026-12-15T15:30:00+00:00",
-      "first_seen": "2026-12-16T07:48:55.906567+00:00",
-      "score": 65,
-      "summary": "The European Parliament voted to soften CO2 emission standards for new vehicles, potentially allowing combustion engine and hybrid registrations to continue beyond 2035.",
-      "angle": "Regulatory shifts favouring continued combustion engine use may impact the long-term adoption rates of alternative micromobility solutions.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -937,6 +937,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "471b09d873bd8d69",
+      "company": "Fertility Associates",
+      "industry": "Fertility and IVF services",
+      "title": "Double Duty: When fertility treatment becomes a second job",
+      "url": "https://www.progress.org.uk/double-duty-when-fertility-treatment-becomes-a-second-job/",
+      "source": "bionews.org.uk",
+      "published_at": "2026-12-14T16:53:15+00:00",
+      "first_seen": "2026-12-16T15:07:54.259163+00:00",
+      "score": 85,
+      "summary": "Fertility Europe's 'Double Duty' report highlights that employees undergoing fertility treatment face significant workplace challenges, including lack of flexibility and the need for dedicated fertility-specific leave policies.",
+      "angle": "Highlights growing demand for workplace fertility support policies, impacting patient retention and the broader fertility care ecosystem.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "2c74d00bf6a88d04",
       "company": "Fertility Associates",
       "industry": "Fertility and IVF services",
@@ -962,20 +976,6 @@
       "score": 85,
       "summary": "Danish women are suing the state to challenge anonymous sperm donation, citing human rights concerns and the impact of commercial DNA testing on donor anonymity.",
       "angle": "Global regulatory trends are shifting towards ending donor anonymity, impacting clinic operations and patient rights in fertility services.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "c3d2b90311c9fbbb",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "Advanced sperm selection approaches may have no clear clinical benefit",
-      "url": "https://www.progress.org.uk/advanced-sperm-selection-approaches-may-have-no-clear-clinical-benefit/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-12-14T15:02:18+00:00",
-      "first_seen": "2026-12-14T15:07:53.584940+00:00",
-      "score": 85,
-      "summary": "A narrative review in Frontiers in Urology suggests that advanced sperm selection techniques for addressing DNA fragmentation lack clear clinical evidence to support their routine use in IVF.",
-      "angle": "Informs clinical protocols and evidence-based practice regarding the adoption of costly, non-essential sperm selection technologies.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1097,11 +1097,11 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 83,
-    "queued_candidates": 126,
-    "llm_requests_attempted": 81,
-    "llm_requests_succeeded": 81,
-    "dropped_no_valid_date": 24,
+    "providers_succeeded": 78,
+    "queued_candidates": 113,
+    "llm_requests_attempted": 66,
+    "llm_requests_succeeded": 66,
+    "dropped_no_valid_date": 26,
     "dropped_thin_page": 21,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 0,
