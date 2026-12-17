@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T15:07:54.259163+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on seven sector-related updates, as there is no specific news to report from Fertility Associates, Future Maintenance Technologies, Molinare, Petainer, or Swytch.",
+  "generated_at": "2026-12-17T07:48:55.247541+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses on three sector-specific updates, with no new developments from The Delivery Group or Whitespace to report.",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-16T07:48:55.906567+00:00",
+  "last_digest_sent_at": "2026-12-17T07:48:55.247541+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -489,6 +489,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "91060b4c3174f5fb",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "Investigation into fraud at Evri",
+      "url": "https://postandparcel.info/163569/news/e-commerce/investigation-into-fraud-at-evri/",
+      "source": "postandparcel.info",
+      "published_at": "2026-12-16T15:41:15+00:00",
+      "first_seen": "2026-12-17T07:48:55.247541+00:00",
+      "score": 85,
+      "summary": "The Serious Fraud Office is investigating Evri for allegedly mis-categorising parcel weights to inflate revenue and underpay couriers, marking the first probe under the Economic Crime and Corporate Transparency Act.",
+      "angle": "Highlights increased regulatory scrutiny on corporate fraud prevention procedures and operational compliance within the UK parcel delivery sector.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "e642438a3bcd2a07",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -503,31 +517,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "0ea6ddceea1224d9",
+      "id": "1d781276d484acc6",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
-      "title": "Paxon: Here we see the real impact of AI",
-      "url": "https://postandparcel.info/163558/news/e-commerce/paxon-here-we-see-the-real-impact-of-ai/",
+      "title": "Tesco: Customers are looking for convenience in many different ways",
+      "url": "https://postandparcel.info/163572/news/e-commerce/tesco-customers-are-looking-for-convenience-in-many-different-ways/",
       "source": "postandparcel.info",
-      "published_at": "2026-12-15T14:14:52+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
+      "published_at": "2026-12-16T05:42:46+00:00",
+      "first_seen": "2026-12-17T07:48:55.247541+00:00",
       "score": 75,
-      "summary": "Logistics firm Paxon is expanding its fleet of AI-powered picking robots to ten units across Europe, including the UK, to optimise e-commerce fulfilment operations.",
-      "angle": "Demonstrates the increasing adoption of physical AI and robotics to improve warehouse efficiency and order accuracy in e-commerce.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "3293a903dc7998a0",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "Austrian Post strengthens its European cross-border e-commerce network with major acquisition",
-      "url": "https://postandparcel.info/163526/news/e-commerce/austrian-post-strengthens-its-european-cross-border-e-commerce-network-with-major-acquisition/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-10T17:26:26+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 75,
-      "summary": "Austrian Post has agreed to acquire a 90% stake in Seven Senders, a technology-based cross-border shipping platform, for approximately 100 million euros.",
-      "angle": "Highlights consolidation trends and the increasing importance of technology-led cross-border delivery networks in the European e-commerce market.",
+      "summary": "Tesco is partnering with Wing to trial drone delivery for small, urgent grocery orders in Chorley, focusing on operational performance and customer demand for rapid convenience.",
+      "angle": "Highlights emerging last-mile delivery technology and potential shifts in consumer expectations for rapid, small-parcel logistics.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -755,6 +755,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "81e3d7598bcc3f4c",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "Hitachi and Sakana AI form strategic alliance in cybersecurity and sovereign AI to advance the safe deployment of Physical AI - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNenlDM0VnOTBicE5oUFRhMDJ5Xzl2RFhycXJPOGhrcmZhN2Rla0R6WHIybjRwVHliQU91Rjg4cXZwZld0OExyTWxEQ19wN05Jb1JKRlFCaG55U1o0SGc1cWYwNVJUT1BmUGVoc1BtaVo0Sng3NkdHTWdidE1IWWRteEU1OFJ5SU9zZnJRUXZkOTN5N0J4ZV9EaVByM0x1dVpGRU53WnhJTFJFVm92Ui1aeFdPSTI5MWNwd1lNUWg0Z3BEQUd2RmNZR1lSUWdXX2FzQkJpMUtaQkRFMk5BNXEyTS0wcFFMQmVmTjQ0blQ0a05KY1RoTEtrOFpheGIyZkVYR0RaZVRfT3NtQUdPbEUtdzdaLXVJTHFNR1ZKRERISmRrQW9RSEgweg?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-16T21:55:35+00:00",
+      "first_seen": "2026-12-17T07:48:55.247541+00:00",
+      "score": 85,
+      "summary": "Hitachi and Sakana AI have established a strategic alliance focused on cybersecurity and sovereign AI to support the safe deployment of Physical AI.",
+      "angle": "Highlights growing industrial demand for secure, sovereign AI frameworks and the integration of AI into physical infrastructure.",
+      "discovered_via": "Google News RSS"
+    },
+    {
       "id": "c9eabf228cd092da",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -795,20 +809,6 @@
       "summary": "London-based startup Assuric has raised £2m to expand its agentic compliance platform, which automates evidence-gathering and record-keeping for healthcare software and AI medical devices.",
       "angle": "Demonstrates growing demand for automated, agentic compliance solutions to manage regulatory safety cases in high-stakes AI environments.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "efde570577d9bf61",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "du expands sovereign AI infrastructure with new data centre brand and strategic partnerships at GITEX Global 2026 - Gulf Business",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNjhnVWRBU29JUEkweFJXOW9uU0hBYS1aTFpXcnc5a3Y2VEhJVWc4TjcxX2ZQQ3BETm9MY09SdW45aE9QWFFUTUZnd1lrNkM5RzFpUGUzb1VwZzBRTWJSRHZzd0p5Z1htZGRNYVM5d1FzN0ViYnFMT0pCMy1IOUxnQ2diTzFPOHhhYTR0ZGNVQ0ZfNmthQ1o0T1NnaXdDbjFtMF8wbGdyajVrWXRrTzhtRWZVSU1PVERjdnRPSnJFRDkyZFFKRXFHWUJrVVZ3VEpQQ0N0TkxkYlpwbVcyYWlaUEF0RlhNLUl2NU1MalR1RQ?oc=5",
-      "source": "Gulf Business",
-      "published_at": "2026-12-14T13:06:13+00:00",
-      "first_seen": "2026-12-14T15:07:53.584940+00:00",
-      "score": 75,
-      "summary": "Telecommunications provider du has launched a new data centre brand and formed strategic partnerships to expand sovereign AI infrastructure at GITEX Global 2026.",
-      "angle": "Highlights regional investment trends and infrastructure scaling strategies within the growing sovereign AI market.",
-      "discovered_via": "Google News RSS"
     },
     {
       "id": "6b1b9c63a137c7c6",
@@ -1098,11 +1098,11 @@
     "companies_with_sector_news": 11,
     "sector_topups": 0,
     "providers_succeeded": 78,
-    "queued_candidates": 113,
+    "queued_candidates": 117,
     "llm_requests_attempted": 66,
     "llm_requests_succeeded": 66,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 21,
+    "dropped_no_valid_date": 24,
+    "dropped_thin_page": 27,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 0,
     "carried_forward": 7
