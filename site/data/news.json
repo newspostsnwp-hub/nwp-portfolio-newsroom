@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T07:48:55.247541+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses on three sector-specific updates, with no new developments from The Delivery Group or Whitespace to report.",
+  "generated_at": "2026-12-17T15:07:52.779107+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on eight sector-related updates, as there is no specific news to report from our portfolio companies.",
   "archive_story_count": 24,
   "last_digest_sent_at": "2026-12-17T07:48:55.247541+00:00",
   "companies": [
@@ -615,31 +615,31 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "d8bd5642571880e1",
+      "id": "be813e95baf1d09a",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
-      "title": "China installs over 100 GWh of EV batteries for the first time",
-      "url": "https://www.electrive.com/2026/12/16/china-installs-over-100-gwh-of-ev-batteries-for-the-first-time/",
+      "title": "CATL advances solid-state battery development with seven patent applications",
+      "url": "https://www.electrive.com/2026/12/17/catl-advances-solid-state-battery-development-with-seven-patent-applications/",
       "source": "electrive.com",
-      "published_at": "2026-12-16T11:45:00+00:00",
-      "first_seen": "2026-12-16T15:07:54.259163+00:00",
+      "published_at": "2026-12-17T14:30:00+00:00",
+      "first_seen": "2026-12-17T15:07:52.779107+00:00",
       "score": 65,
-      "summary": "China's monthly EV battery installations exceeded 100 GWh for the first time in November, driven by a significant 88.2 per cent market share for LFP battery chemistry.",
-      "angle": "Highlights global supply chain trends and the increasing dominance of cost-effective LFP battery technology in the micromobility sector.",
+      "summary": "CATL has filed seven patent applications for solid-state battery technology, targeting small-scale production by 2027 with a focus on improved energy density and mechanical stability.",
+      "angle": "Advancements in solid-state battery energy density and safety could eventually transform the power-to-weight ratios of future e-bike systems.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "217660ca8e79e68d",
+      "id": "7dff7e261fc0c32c",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
-      "title": "UK government could reduce 2030 EV sales target by 30 per cent",
-      "url": "https://www.electrive.com/2026/12/15/uk-government-could-reduce-2030-ev-sales-target-by-30-per-cent/",
+      "title": "EU and India sign free trade agreement",
+      "url": "https://www.electrive.com/2026/12/17/eu-and-india-sign-free-trade-agreement/",
       "source": "electrive.com",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "first_seen": "2026-12-16T07:48:55.906567+00:00",
+      "published_at": "2026-12-17T13:30:00+00:00",
+      "first_seen": "2026-12-17T15:07:52.779107+00:00",
       "score": 65,
-      "summary": "The UK government is considering reducing the 2030 zero-emission vehicle sales mandate for manufacturers from 80 per cent to approximately 53 per cent.",
-      "angle": "Shifting automotive policy and EV adoption targets influence broader consumer sentiment and infrastructure investment in the UK micromobility sector.",
+      "summary": "The EU and India have signed a free trade agreement that will eliminate tariffs on machinery, electrical equipment, and CKD kits over the next five to ten years.",
+      "angle": "Reduced tariffs on electrical components and kits could lower supply chain costs for European micromobility manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -811,17 +811,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "6b1b9c63a137c7c6",
+      "id": "aface8825e18f710",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
-      "title": "Post Office to take parcels from Chinese retail shopping site",
-      "url": "https://www.talkingretail.com/news/industry-news/post-office-to-take-parcels-from-chinese-retail-shopping-site-07-12-2026/",
+      "title": "Timely reminder on ‘generational’ smoking ban as start date nears",
+      "url": "https://www.talkingretail.com/news/industry-news/timely-reminder-on-generational-smoking-ban-as-start-date-nears-17-12-2026/",
       "source": "talkingretail.com",
-      "published_at": "2026-12-07T08:45:28+00:00",
-      "first_seen": "2026-12-08T07:49:18.934219+00:00",
-      "score": 90,
-      "summary": "The Post Office has partnered with Chinese retail platform Joybuy to offer parcel collection and drop-off services at 1,200 branches, aiming to increase high street footfall.",
-      "angle": "Strategic shift towards e-commerce partnerships to drive branch footfall and diversify revenue streams for independent postmasters.",
+      "published_at": "2026-12-17T13:12:49+00:00",
+      "first_seen": "2026-12-17T15:07:52.779107+00:00",
+      "score": 85,
+      "summary": "New legislation effective 1 January 2027 prohibits tobacco sales to anyone born on or after 1 January 2009, requiring retailers to update age-verification systems and signage.",
+      "angle": "Regulatory compliance update for retailers selling tobacco products, necessitating staff training and point-of-sale system adjustments.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -881,6 +881,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "441da4c3fcfe220c",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "Evaluating Workforce Pell’s First Months",
+      "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-17T15:07:52.779107+00:00",
+      "score": 85,
+      "summary": "The U.S. Department of Education has begun approving short-term, high-quality workforce training programs for federal Pell Grant funding, aiming to increase access to in-demand skills.",
+      "angle": "Represents a significant shift in federal funding policy for short-term, skills-based education and credentialing programmes.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "dc7e53cd1f380396",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -906,20 +920,6 @@
       "score": 85,
       "summary": "A report on the California State University system reveals that faculty and students hold varying definitions of AI literacy, impacting how institutions implement and support generative AI tools.",
       "angle": "Highlights the evolving pedagogical challenges and institutional demand for AI-integrated learning resources in higher education.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "cf5072ddc456c4e8",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "The Student Success Outlook for 2027",
-      "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/15/student-success-outlook-2027",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
-      "score": 85,
-      "summary": "Higher education administrators report significant gaps in using student success data to inform decisions, despite high institutional prioritization of student outcomes and increasing interest in AI integration.",
-      "angle": "Highlights institutional demand for data-driven tools and AI-enabled efficiency to support student retention and career readiness.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -993,6 +993,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "268ddfff85a93291",
+      "company": "Roof-Maker",
+      "industry": "UK construction products and glazing",
+      "title": "The Commercial Payments Bill: could no more retentions mean more disputes?",
+      "url": "https://www.constructionnews.co.uk/sections/long-reads/the-commercial-payments-bill-could-no-more-retentions-mean-more-disputes-17-12-2026/",
+      "source": "constructionnews.co.uk",
+      "published_at": "2026-12-17T12:51:17+00:00",
+      "first_seen": "2026-12-17T15:07:52.779107+00:00",
+      "score": 85,
+      "summary": "The proposed Commercial Payments Bill, expected in 2027, aims to abolish construction retentions, potentially shifting payment structures toward milestone-based models and alternative security requirements like performance bonds.",
+      "angle": "Changes to payment practices and contract security will impact cash flow management and project delivery terms for manufacturers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "36d5cad3611efe9b",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
@@ -1018,20 +1032,6 @@
       "score": 85,
       "summary": "Geopolitical tensions and high borrowing costs have delayed the UK construction sector's recovery to 2028, with tender price inflation forecast at 5.1 per cent for 2026.",
       "angle": "Highlights sustained supply chain volatility, rising material costs, and project delays impacting the broader construction and glazing market.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "e66164effaa13e9c",
-      "company": "Roof-Maker",
-      "industry": "UK construction products and glazing",
-      "title": "CBAM 2027: who is accounting for the risks and rewards?",
-      "url": "https://www.constructionnews.co.uk/sections/long-reads/opinion/cbam-2027-who-is-accounting-for-the-risks-and-rewards-07-12-2026/",
-      "source": "constructionnews.co.uk",
-      "published_at": "2026-12-07T11:58:36+00:00",
-      "first_seen": "2026-12-08T07:49:18.934219+00:00",
-      "score": 85,
-      "summary": "The UK’s Carbon Border Adjustment Mechanism (CBAM) is set to come into force in January 2027, introducing new costs for businesses with high import volumes.",
-      "angle": "Regulatory shift impacting supply chain costs and procurement strategies for UK construction product manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1097,12 +1097,12 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 78,
-    "queued_candidates": 117,
-    "llm_requests_attempted": 66,
-    "llm_requests_succeeded": 66,
-    "dropped_no_valid_date": 24,
-    "dropped_thin_page": 27,
+    "providers_succeeded": 90,
+    "queued_candidates": 142,
+    "llm_requests_attempted": 98,
+    "llm_requests_succeeded": 98,
+    "dropped_no_valid_date": 25,
+    "dropped_thin_page": 19,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 0,
     "carried_forward": 7
