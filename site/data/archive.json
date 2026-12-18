@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:48:54.750645+00:00",
+  "generated_at": "2026-12-18T15:07:57.640940+00:00",
   "stories": [
     {
       "id": "5430cad38a053fe9",
@@ -765,6 +765,68 @@
       },
       "status": "ready",
       "discovered_via": "GDELT"
+    },
+    {
+      "id": "3ef91f7ee7888ecd",
+      "company": "McGraw Hill",
+      "company_domain": "mheducation.com",
+      "industry": "Education publishing and edtech",
+      "title": "McGraw Hill targets 5% to 8% annual revenue growth through 2030 and pitches an agentic AI strategy at its investor day - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVmRoWE4ybEs2bmd1UGxMQWZncU1NaVVtNk01eDhCT3pVallFc3RCTzZTalVoYnloUFZ5NWNSWTBWSHlzcnFjZjFpSHRBOVROYmdrMGFWT05mb1hFM1I5akN1ZW1wTldOLTlkckhlY1N1QlUxT1NLUGcteDZHcDZoMmQ4OEpPb1BHVkNLTkJIVGZyRGJyRFpOQkVYYk9Cc1RGYzVaRF9WZG9Fb0RDLTk4bmszUjIwQTY2aXBqX3hFN1Vpd2pmdXN5RzB5X1M0eTR5YVk4?oc=5",
+      "source": "MLQ.ai",
+      "published_at": "2026-11-18T12:53:03+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-11-18T15:07:53.539530+00:00",
+      "score": 85,
+      "tier": "lead",
+      "recency": "fresh",
+      "story_type": "Update",
+      "summary": "McGraw Hill has announced a strategic growth plan targeting 5% to 8% annual revenue growth through 2030, underpinned by a new focus on agentic AI integration.",
+      "why_it_matters": "The announcement provides a clear long-term financial outlook and signals a significant shift in the company's product strategy toward AI-driven learning solutions, which is critical for stakeholders assessing the firm's competitive positioning in the edtech sector.",
+      "verified_facts": [
+        "McGraw Hill targets 5% to 8% annual revenue growth through 2030.",
+        "The company is implementing an agentic AI strategy."
+      ],
+      "warnings": [],
+      "drafts": {
+        "concise": "McGraw Hill has unveiled its strategic roadmap through 2030, setting a target of 5% to 8% annual revenue growth. Central to this growth strategy is the integration of agentic AI, marking a significant evolution in the company's approach to learning technology. This long-term outlook underscores the firm's commitment to scaling its digital offerings and maintaining its position as a leader in the global education publishing sector. We look forward to seeing how these technological advancements shape the future of learning. #EdTech #McGrawHill #Innovation",
+        "investor": "At its recent investor day, McGraw Hill outlined a clear financial trajectory, projecting 5% to 8% annual revenue growth through 2030. The company’s strategic pivot toward an agentic AI-driven model is designed to enhance its learning technology portfolio and drive sustainable long-term value. By focusing on scalable AI solutions, McGraw Hill is positioning itself to capture further market share in the evolving education landscape. This roadmap provides a transparent view of the company's growth levers and its commitment to operational excellence in the coming years. #Investment #GrowthStrategy #Education",
+        "people": "It is encouraging to see the team at McGraw Hill set such a clear and ambitious vision for the future. By targeting 5% to 8% annual revenue growth through 2030 and embracing agentic AI, the company is demonstrating a proactive approach to the changing needs of educators and students globally. This strategy reflects the hard work and forward-thinking mindset of the entire organisation as they continue to innovate within the edtech space. We are pleased to support their ongoing progress. #Leadership #EdTech #FutureOfLearning"
+      },
+      "status": "ready",
+      "discovered_via": "Google News RSS"
+    },
+    {
+      "id": "b93c38790f38a608",
+      "company": "McGraw Hill",
+      "company_domain": "mheducation.com",
+      "industry": "Education publishing and edtech",
+      "title": "McGraw Hill, Inc. to Outline Vision for Education, Long-Term Strategy and Multi-Year Financial Framework at Its Investor Day on November 18, 2026 - 01net",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQemF6eUNpMUxXR1g4V3M3b3FadFN2UzQ1TmR3a1BGSHhFV3M5dGx1UzVNUWxqZmRMMjEwbWZ0WUplNGlQbnJCTnJjOEVkR3VIWTVXNHhPeXZxYzhFeXNGajRqVXp3Vzg2UTlxaGlFQ2VGbGxGajJOSzlGbWRFQURhajJkU0lDZC1RZk1ZZ3JyVDVBRzV4RVZIdE1tcUVkeVV5RklSbkUtSXdYd0RHUEpPWkQ0MWJHcVRwdWtRMlBaNkgxbnNkS2pUbVpJTTRVREdWa0Nwb3pIUXRNTTc5QlJRN1QzSjZZZ1JXVnZhdXlyZExWOU5mS2c?oc=5",
+      "source": "01net",
+      "published_at": "2026-11-18T15:14:00+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-11-19T07:48:50.545841+00:00",
+      "score": 65,
+      "tier": "reported",
+      "recency": "fresh",
+      "story_type": "Update",
+      "summary": "McGraw Hill hosted an Investor Day on November 18, 2026, to present its long-term strategic vision and multi-year financial framework.",
+      "why_it_matters": "The event provides transparency into the company's future growth trajectory and operational priorities, which is critical for stakeholders assessing the firm's long-term value proposition in the edtech sector.",
+      "verified_facts": [
+        "McGraw Hill held an Investor Day on November 18, 2026.",
+        "The event focused on the company's vision for education, long-term strategy, and multi-year financial framework."
+      ],
+      "warnings": [
+        "The source material is a brief announcement of an event that has already occurred; the specific details of the strategy and financial framework were not provided in the text."
+      ],
+      "drafts": {
+        "concise": "McGraw Hill held its Investor Day yesterday, November 18, 2026. The session provided an opportunity for the leadership team to outline the company's long-term strategic vision and its multi-year financial framework for the education and edtech market. As the sector continues to evolve, these insights into the firm's operational roadmap are essential for understanding its future direction. We look forward to seeing how these strategic priorities are implemented in the coming years. #McGrawHill #EdTech #InvestorRelations",
+        "investor": "Yesterday’s Investor Day for McGraw Hill marked a significant milestone in communicating the company's long-term growth strategy. By detailing a multi-year financial framework, the leadership team has provided greater clarity on their vision for the education publishing and learning technology landscape. This strategic focus is vital for sustaining competitive advantage and driving value in an increasingly digital-first education market. We remain focused on supporting the team as they execute these long-term objectives. #Education #Investment #Strategy",
+        "people": "It was a productive day for the McGraw Hill team as they presented their long-term vision and financial framework at their 2026 Investor Day. This event highlighted the dedication and strategic planning of the leadership team as they continue to navigate the complexities of the global education sector. We are pleased to see the team articulate such a clear path forward, reflecting their commitment to innovation and excellence in learning technology. #Leadership #Education #Growth"
+      },
+      "status": "needs_review",
+      "discovered_via": "Google News RSS"
     }
   ]
 }

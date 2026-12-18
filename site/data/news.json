@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T07:48:54.750645+00:00",
-  "digest_intro": "Good morning. Today's briefing includes one update regarding The Delivery Group's international untracked services.",
-  "archive_story_count": 24,
+  "generated_at": "2026-12-18T15:07:57.640940+00:00",
+  "digest_intro": "Good morning. Today's briefing includes one update on The Delivery Group regarding international untracked services, alongside one additional sector item.",
+  "archive_story_count": 26,
   "last_digest_sent_at": "2026-12-18T07:48:54.750645+00:00",
   "companies": [
     {
@@ -162,7 +162,7 @@
       "description": "Global education publishing and learning technology company.",
       "website": "https://www.mheducation.com/",
       "newsroom_url": "https://www.mheducation.com/news-media.html",
-      "story_count": 4,
+      "story_count": 3,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22McGraw+Hill+Education%22+OR+%22McGraw-Hill%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,7 +251,7 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 8,
+  "story_count": 7,
   "todays_story_count": 1,
   "stories": [
     {
@@ -316,36 +316,6 @@
       },
       "status": "ready",
       "discovered_via": "Trade RSS"
-    },
-    {
-      "id": "3ef91f7ee7888ecd",
-      "company": "McGraw Hill",
-      "company_domain": "mheducation.com",
-      "industry": "Education publishing and edtech",
-      "title": "McGraw Hill targets 5% to 8% annual revenue growth through 2030 and pitches an agentic AI strategy at its investor day - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVmRoWE4ybEs2bmd1UGxMQWZncU1NaVVtNk01eDhCT3pVallFc3RCTzZTalVoYnloUFZ5NWNSWTBWSHlzcnFjZjFpSHRBOVROYmdrMGFWT05mb1hFM1I5akN1ZW1wTldOLTlkckhlY1N1QlUxT1NLUGcteDZHcDZoMmQ4OEpPb1BHVkNLTkJIVGZyRGJyRFpOQkVYYk9Cc1RGYzVaRF9WZG9Fb0RDLTk4bmszUjIwQTY2aXBqX3hFN1Vpd2pmdXN5RzB5X1M0eTR5YVk4?oc=5",
-      "source": "MLQ.ai",
-      "published_at": "2026-11-18T12:53:03+00:00",
-      "date_estimated": false,
-      "first_seen": "2026-11-18T15:07:53.539530+00:00",
-      "score": 85,
-      "tier": "lead",
-      "recency": "fresh",
-      "story_type": "Update",
-      "summary": "McGraw Hill has announced a strategic growth plan targeting 5% to 8% annual revenue growth through 2030, underpinned by a new focus on agentic AI integration.",
-      "why_it_matters": "The announcement provides a clear long-term financial outlook and signals a significant shift in the company's product strategy toward AI-driven learning solutions, which is critical for stakeholders assessing the firm's competitive positioning in the edtech sector.",
-      "verified_facts": [
-        "McGraw Hill targets 5% to 8% annual revenue growth through 2030.",
-        "The company is implementing an agentic AI strategy."
-      ],
-      "warnings": [],
-      "drafts": {
-        "concise": "McGraw Hill has unveiled its strategic roadmap through 2030, setting a target of 5% to 8% annual revenue growth. Central to this growth strategy is the integration of agentic AI, marking a significant evolution in the company's approach to learning technology. This long-term outlook underscores the firm's commitment to scaling its digital offerings and maintaining its position as a leader in the global education publishing sector. We look forward to seeing how these technological advancements shape the future of learning. #EdTech #McGrawHill #Innovation",
-        "investor": "At its recent investor day, McGraw Hill outlined a clear financial trajectory, projecting 5% to 8% annual revenue growth through 2030. The company’s strategic pivot toward an agentic AI-driven model is designed to enhance its learning technology portfolio and drive sustainable long-term value. By focusing on scalable AI solutions, McGraw Hill is positioning itself to capture further market share in the evolving education landscape. This roadmap provides a transparent view of the company's growth levers and its commitment to operational excellence in the coming years. #Investment #GrowthStrategy #Education",
-        "people": "It is encouraging to see the team at McGraw Hill set such a clear and ambitious vision for the future. By targeting 5% to 8% annual revenue growth through 2030 and embracing agentic AI, the company is demonstrating a proactive approach to the changing needs of educators and students globally. This strategy reflects the hard work and forward-thinking mindset of the entire organisation as they continue to innovate within the edtech space. We are pleased to support their ongoing progress. #Leadership #EdTech #FutureOfLearning"
-      },
-      "status": "ready",
-      "discovered_via": "Google News RSS"
     },
     {
       "id": "1861f1507e74fd1e",
@@ -509,20 +479,6 @@
   ],
   "sector_stories": [
     {
-      "id": "12d4da813d945768",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "Ofcom: Royal Mail is at a critical juncture in trying to turn things around",
-      "url": "https://postandparcel.info/163500/news/e-commerce/ofcom-royal-mail-is-at-a-critical-juncture-in-trying-to-turn-things-around/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-08T11:43:57+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 90,
-      "summary": "Ofcom has launched a formal review into parcel delivery consumer protections, citing ongoing concerns regarding complaints handling and the treatment of disabled customers.",
-      "angle": "Regulatory scrutiny on service standards and complaints handling may necessitate operational adjustments for UK parcel operators.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "91060b4c3174f5fb",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -551,6 +507,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "7ebc379cc5efea93",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "CILT: Transport planning must consider the movement of goods as well as people.",
+      "url": "https://postandparcel.info/163583/news/e-commerce/cilt-transport-planning-must-consider-the-movement-of-goods-as-well-as-people/",
+      "source": "postandparcel.info",
+      "published_at": "2026-12-18T03:28:19+00:00",
+      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "score": 75,
+      "summary": "The Chartered Institute of Logistics and Transport (CILT) is advocating for freight and logistics to be explicitly integrated into national and local transport planning and infrastructure strategies.",
+      "angle": "Highlights potential policy shifts towards better prioritisation of freight movement within regional and national transport infrastructure development.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "1d781276d484acc6",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -562,6 +532,20 @@
       "score": 75,
       "summary": "Tesco is partnering with Wing to trial drone delivery for small, urgent grocery orders in Chorley, focusing on operational performance and customer demand for rapid convenience.",
       "angle": "Highlights emerging last-mile delivery technology and potential shifts in consumer expectations for rapid, small-parcel logistics.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "17794642410cd724",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "SIA encourages Martyn’s Law preparation",
+      "url": "https://securityjournaluk.com/sia-encourages-martyns-law-preparation/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-18T07:53:44+00:00",
+      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "score": 95,
+      "summary": "The Security Industry Authority has published new guidance and a step-by-step toolkit to help premises prepare for the Terrorism (Protection of Premises) Act 2025, effective Spring 2027.",
+      "angle": "New regulatory requirements for public premises will drive increased demand for professional security assessments and protective measures.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -607,20 +591,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "3e70e7cb8595be8f",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "Security Minister issues cybersecurity call to action",
-      "url": "https://securityjournaluk.com/minister-issues-cybersecurity-call-to-action/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-12-09T07:28:28+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 85,
-      "summary": "The UK government has launched a National Cyber Action Plan, introducing over 40 measures including a ransomware payment ban and reforms to the Computer Misuse Act.",
-      "angle": "Increased regulatory focus on cybersecurity standards and infrastructure protection directly impacts physical security providers managing digital site monitoring systems.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "4560929c4d43a0e2",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -635,17 +605,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "79d07ecff5aad6fe",
+      "id": "ae555425111bf0f3",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
-      "title": "EU research project to explore LMFP battery technology",
-      "url": "https://www.electrive.com/2026/12/08/eu-research-project-to-explore-lmfp-battery-technology/",
+      "title": "Dürr and UniverCell test dry coating for battery cells",
+      "url": "https://www.electrive.com/2026/12/18/durr-and-univercell-test-dry-coating-for-battery-cells/",
       "source": "electrive.com",
-      "published_at": "2026-12-08T13:32:48+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 75,
-      "summary": "The EU-funded SUCCESSOR project is developing LMFP battery cells targeting 220 Wh/kg energy density to combine the cost benefits of LFP with improved performance and longer service life.",
-      "angle": "LMFP technology offers potential weight and performance improvements for micromobility battery packs, enhancing range and cold-weather efficiency.",
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "score": 65,
+      "summary": "Dürr and UniverCell have partnered to test dry electrode coating technology, which aims to reduce energy consumption and plant space requirements compared to traditional wet coating processes.",
+      "angle": "Advancements in dry battery coating could lower production costs and improve sustainability for future e-bike battery supply chains.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -747,6 +717,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "e893ac14fd4420b2",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Comment | The great packaging pantomime",
+      "url": "https://www.packagingnews.co.uk/features/comment/comment-the-great-packaging-pantomime-18-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-18T10:54:49+00:00",
+      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "score": 85,
+      "summary": "The Packaging Federation is lobbying the UK government to simplify complex packaging regulations and align environmental policy with industrial growth strategies for 2027.",
+      "angle": "Highlights critical regulatory uncertainty and potential policy shifts regarding EPR and recycling standards affecting UK packaging manufacturers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "822fff8485807f99",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -772,20 +756,6 @@
       "score": 85,
       "summary": "In 2027, the UK will advance circular economy reforms, including the second year of Extended Producer Responsibility funding and the launch of the Deposit Return Scheme.",
       "angle": "Regulatory shifts in recycling infrastructure and packaging design standards directly impact PET manufacturing and circularity requirements.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "667df71460da2ca3",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "Packaging Innovations | Defra and packaging bodies to take the stage",
-      "url": "https://www.packagingnews.co.uk/news/events/packaging-innovations-2027/packaging-innovations-defra-and-packaging-bodies-to-take-the-stage-17-12-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-12-17T11:38:30+00:00",
-      "first_seen": "2026-12-18T07:48:54.750645+00:00",
-      "score": 75,
-      "summary": "Packaging Innovations & Empack 2027 will feature regulatory updates on Extended Producer Responsibility, the EU Packaging and Packaging Waste Regulation, and the UK Deposit Return Scheme.",
-      "angle": "Provides critical regulatory updates and technical guidance on upcoming packaging legislation directly impacting the PET and beverage sector.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -845,6 +815,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "ae7617b0046b5060",
+      "company": "UOE",
+      "industry": "UK stationery and Post Office retail",
+      "title": "Make sure you know how to check ID, retailers are urged",
+      "url": "https://www.talkingretail.com/news/industry-news/make-sure-you-know-how-to-check-id-retailers-are-urged-18-12-2026/",
+      "source": "talkingretail.com",
+      "published_at": "2026-12-18T12:03:40+00:00",
+      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "score": 85,
+      "summary": "New regulations effective 1 January require retailers in England and Wales to verify age using specific physical or government-certified digital identity documents for tobacco sales.",
+      "angle": "Essential operational compliance update for retail staff managing age-restricted sales and identity verification processes.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "aface8825e18f710",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
@@ -887,20 +871,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "ca45289e3ec01adb",
-      "company": "UOE",
-      "industry": "UK stationery and Post Office retail",
-      "title": "Post Office expands Post Office Plus with new locations opening before Christmas",
-      "url": "https://www.talkingretail.com/featured/post-office-expands-post-office-plus-with-new-locations-opening-before-christmas-10-12-2026/",
-      "source": "talkingretail.com",
-      "published_at": "2026-12-10T13:11:14+00:00",
-      "first_seen": "2026-12-12T07:49:09.660689+00:00",
-      "score": 85,
-      "summary": "The Post Office is expanding its 'Post Office Plus' community hub model to seven additional UK locations, offering in-person services like digital training and estate planning.",
-      "angle": "Highlights a strategic shift toward multi-service community hubs to drive high street footfall and diversify branch revenue streams.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "979d9db769e15e11",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -915,6 +885,34 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "f0459025e2b97bd1",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "Graduate Student Borrowing Drops After Loan Caps Take Effect",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/how-loan-limits-are-affecting-graduate-student-borrowing",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "score": 85,
+      "summary": "Federal student loan borrowing for graduate and undergraduate students declined by 13 percent between July and September 2026 following the implementation of new loan caps.",
+      "angle": "Reduced student borrowing capacity may impact institutional budgets and student spending on educational materials and learning technology.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "5118b6163ee92f74",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "Don’t Shoot the Messenger",
+      "url": "https://www.insidehighered.com/opinion/views/2026/12/18/walz-essay-makes-ai-cheating-harder-ignore-opinion",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "score": 85,
+      "summary": "An essay detailing how a student used AI agents to complete an entire online degree highlights systemic vulnerabilities in current academic assessment and credentialing methods.",
+      "angle": "AI-driven academic dishonesty threatens the perceived value of online credentials, necessitating urgent innovation in assessment and verification technologies.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "441da4c3fcfe220c",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -926,34 +924,6 @@
       "score": 85,
       "summary": "The U.S. Department of Education has begun approving short-term, high-quality workforce training programs for federal Pell Grant funding, aiming to increase access to in-demand skills.",
       "angle": "Represents a significant shift in federal funding policy for short-term, skills-based education and credentialing programmes.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "92363bbad22e7537",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "College Transparency Act Passes the Senate",
-      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "first_seen": "2026-12-18T07:48:54.750645+00:00",
-      "score": 85,
-      "summary": "The U.S. Senate passed the College Transparency Act, which would overturn a federal ban on student-level databases and mandate increased disclosure of college costs and student outcomes.",
-      "angle": "Increased federal data transparency requirements will significantly impact institutional reporting standards and student decision-making metrics in higher education.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "1cacf6b67b5f75a9",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "7 Student Success Predictions for 2027",
-      "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/17/7-student-success-predictions-2027",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "first_seen": "2026-12-18T07:48:54.750645+00:00",
-      "score": 85,
-      "summary": "Higher education institutions are increasingly integrating career readiness into core curricula and re-evaluating student success metrics beyond traditional economic outcomes amidst the growing influence of artificial intelligence.",
-      "angle": "Highlights shifting institutional demand for integrated career-readiness tools and AI-driven learning support within higher education curricula.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1131,14 +1101,14 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 86,
-    "queued_candidates": 152,
-    "llm_requests_attempted": 102,
-    "llm_requests_succeeded": 102,
-    "dropped_no_valid_date": 25,
-    "dropped_thin_page": 25,
+    "providers_succeeded": 92,
+    "queued_candidates": 150,
+    "llm_requests_attempted": 96,
+    "llm_requests_succeeded": 96,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 28,
     "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 0,
+    "skipped_recently_evaluated": 3,
     "carried_forward": 7
   }
 }
