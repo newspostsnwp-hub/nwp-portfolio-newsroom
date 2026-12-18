@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T15:07:52.779107+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on eight sector-related updates, as there is no specific news to report from our portfolio companies.",
+  "generated_at": "2026-12-18T07:48:54.750645+00:00",
+  "digest_intro": "Good morning. Today's briefing includes one update regarding The Delivery Group's international untracked services.",
   "archive_story_count": 24,
-  "last_digest_sent_at": "2026-12-17T07:48:55.247541+00:00",
+  "last_digest_sent_at": "2026-12-18T07:48:54.750645+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -10,7 +10,7 @@
       "description": "UK mail, parcel and e-commerce delivery group (brands include Secured Mail, CMS Network and OnePost).",
       "website": "https://thedeliverygroup.co.uk/",
       "newsroom_url": "https://thedeliverygroup.co.uk/news/",
-      "story_count": 1,
+      "story_count": 2,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22The+Delivery+Group%22+OR+%22Secured+Mail%22+OR+%22CMS+Network%22+OR+%22OnePost%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,8 +251,8 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 7,
-  "todays_story_count": 0,
+  "story_count": 8,
+  "todays_story_count": 1,
   "stories": [
     {
       "id": "c0e7055f454d7fdd",
@@ -346,6 +346,40 @@
       },
       "status": "ready",
       "discovered_via": "Google News RSS"
+    },
+    {
+      "id": "1861f1507e74fd1e",
+      "company": "The Delivery Group",
+      "company_domain": "thedeliverygroup.co.uk",
+      "industry": "UK parcel and mail delivery",
+      "title": "International UnTracked Updates",
+      "url": "https://thedeliverygroup.co.uk/news/latest-international-delivery-updates/",
+      "source": "thedeliverygroup.co.uk",
+      "published_at": "2026-12-17T13:40:00+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-12-18T07:48:54.750645+00:00",
+      "score": 65,
+      "tier": "reported",
+      "recency": "fresh",
+      "story_type": "Update",
+      "summary": "The Delivery Group has issued an operational update regarding international delivery disruptions affecting multiple regions, including the Middle East, Indonesia, and various locations impacted by adverse weather and civil unrest.",
+      "why_it_matters": "Maintaining transparency regarding global supply chain disruptions is critical for logistics providers to manage client expectations and demonstrate operational resilience in a complex international environment.",
+      "verified_facts": [
+        "The Delivery Group is currently experiencing international delivery delays due to regional situations in the Middle East.",
+        "Operational adjustments have been implemented for postal services in the Papua region of Indonesia due to civil unrest.",
+        "Adverse weather conditions are impacting postal operations in Peru and Sicily."
+      ],
+      "warnings": [
+        "The source material is a rolling operational update page rather than a single news event; while relevant to the company's service status, it is a continuous advisory notice.",
+        "The information provided is highly fluid and subject to change at short notice."
+      ],
+      "drafts": {
+        "concise": "The Delivery Group continues to provide transparent updates on international delivery services as global conditions evolve. The company has issued a latest advisory regarding operational impacts across several regions, including the Middle East, Indonesia, and areas affected by recent adverse weather. By maintaining close communication with destination partners and suppliers, The Delivery Group is working to manage transit times and provide clarity for customers navigating these complex logistics challenges. We encourage clients to monitor the official portal for the most current information regarding specific international routes and service availability. #TheDeliveryGroup #Logistics #SupplyChain",
+        "investor": "Operational resilience remains a key focus for The Delivery Group as it navigates ongoing global logistics complexities. The firm has proactively updated its international delivery status, addressing service disruptions caused by regional instability, civil unrest, and environmental factors. This commitment to transparent communication with stakeholders and clients is essential for maintaining service standards and operational continuity in a volatile global market. By actively managing these network challenges, The Delivery Group demonstrates its capability to adapt to external pressures while supporting its international e-commerce and mail delivery infrastructure. #TheDeliveryGroup #GlobalLogistics #OperationalResilience",
+        "people": "At The Delivery Group, our teams are working diligently to support customers through ongoing international delivery challenges. From managing the impact of regional unrest in Indonesia to navigating adverse weather conditions in Peru and Sicily, our network partners are focused on maintaining service integrity wherever possible. We understand the importance of clear, timely communication during these periods of disruption and are committed to keeping our clients informed as the situation on the ground changes. Thank you to our dedicated teams and partners for their continued efforts in navigating these complex global logistics requirements. #TheDeliveryGroup #TeamWork #Logistics"
+      },
+      "status": "needs_review",
+      "discovered_via": "Official RSS"
     },
     {
       "id": "639eb258648d524d",
@@ -713,20 +747,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "98f834127d0ce1da",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "PackUK acknowledges ‘A functioning scheme – but not a finished one’",
-      "url": "https://www.packagingnews.co.uk/news/environment/legislation/packuk-acknowledges-a-functioning-scheme-but-not-a-finished-one-07-12-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-12-07T23:59:02+00:00",
-      "first_seen": "2026-12-09T15:08:09.900277+00:00",
-      "score": 90,
-      "summary": "PackUK’s first year of EPR implementation focused on administrative systems, with future phases prioritising recyclability, local authority performance, and the environmental outcomes of producer investment.",
-      "angle": "EPR fee modulation and recyclability assessments directly impact packaging design, compliance costs, and long-term material strategy.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "822fff8485807f99",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -752,6 +772,20 @@
       "score": 85,
       "summary": "In 2027, the UK will advance circular economy reforms, including the second year of Extended Producer Responsibility funding and the launch of the Deposit Return Scheme.",
       "angle": "Regulatory shifts in recycling infrastructure and packaging design standards directly impact PET manufacturing and circularity requirements.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "667df71460da2ca3",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Packaging Innovations | Defra and packaging bodies to take the stage",
+      "url": "https://www.packagingnews.co.uk/news/events/packaging-innovations-2027/packaging-innovations-defra-and-packaging-bodies-to-take-the-stage-17-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-17T11:38:30+00:00",
+      "first_seen": "2026-12-18T07:48:54.750645+00:00",
+      "score": 75,
+      "summary": "Packaging Innovations & Empack 2027 will feature regulatory updates on Extended Producer Responsibility, the EU Packaging and Packaging Waste Regulation, and the UK Deposit Return Scheme.",
+      "angle": "Provides critical regulatory updates and technical guidance on upcoming packaging legislation directly impacting the PET and beverage sector.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -783,20 +817,6 @@
       "discovered_via": "GDELT"
     },
     {
-      "id": "5f39c6e6a77dfa61",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "2027 Enterprise AI Economics: Why Cost Per Query, Sovereign AI Mandates, and Storage-as-a-Service Will Redefine IT Budgets - CXOToday.com",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdkJjMnYyN3JaX3FDMHpkYjRNS1RuMzNTRUI0dW1kd1oxWE9qd2Via25EN05VTm1xbU1BYnhKZlZBS3dmR3NjeFRNNHgtLVZOaFNSTjVyY194YmRqYkcyMmUtOHpsQ20yNmJaTDNza1NSOU8zWXNPdGoxOVdsUU0yQUh1a3c4ckwzOTd0VUdrUWJRSTFWSWFJQTJmQ0N1azR2cW1kV1FBczhwcnVEMTU2bFE2eVN5djJYcTNkSndBSWl6RGRrRjMyczg0UFpaZzNpLTFfb0NwRjh5blM0UXN3S2N6Y1RrQy1xYzF1VQ?oc=5",
-      "source": "CXOToday.com",
-      "published_at": "2026-12-08T05:50:58+00:00",
-      "first_seen": "2026-12-08T07:49:18.934219+00:00",
-      "score": 85,
-      "summary": "The article discusses how 2027 enterprise AI economics will be reshaped by cost-per-query metrics, sovereign AI mandates, and storage-as-a-service models.",
-      "angle": "Highlights shifting enterprise budget priorities and regulatory mandates directly impacting the sovereign AI market landscape.",
-      "discovered_via": "Google News RSS"
-    },
-    {
       "id": "f9d86ba24d7cf2c9",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -808,6 +828,20 @@
       "score": 75,
       "summary": "London-based startup Assuric has raised £2m to expand its agentic compliance platform, which automates evidence-gathering and record-keeping for healthcare software and AI medical devices.",
       "angle": "Demonstrates growing demand for automated, agentic compliance solutions to manage regulatory safety cases in high-stakes AI environments.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "feab248b6f78cdd7",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "AI is the biggest driver of rising cybersecurity complexity, research finds",
+      "url": "https://www.uktech.news/cybersecurity/ai-is-the-biggest-driver-of-rising-cybersecurity-complexity-research-finds-20261210",
+      "source": "uktech.news",
+      "published_at": "2026-12-10T16:00:30+00:00",
+      "first_seen": "2026-12-18T07:48:54.750645+00:00",
+      "score": 75,
+      "summary": "Research from HLB International indicates that 63% of IT professionals identify AI adoption as the primary driver of increasing cybersecurity complexity for businesses.",
+      "angle": "Highlights the critical demand for secure, AI-governed infrastructure as enterprises struggle with AI-driven threat landscapes.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -895,45 +929,31 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "dc7e53cd1f380396",
+      "id": "92363bbad22e7537",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
-      "title": "Purdue Global to Pay $680M to End Contract With Kaplan",
-      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/15/purdue-global-pay-680m-end-kaplan-contract",
+      "title": "College Transparency Act Passes the Senate",
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
       "source": "insidehighered.com",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-18T07:48:54.750645+00:00",
       "score": 85,
-      "summary": "Purdue Global will pay Kaplan $680 million to terminate their long-term online program management contract early, potentially signalling a shift in the OPM business model.",
-      "angle": "Highlights structural shifts in the online program management market and the sustainability of revenue-share models in higher education.",
+      "summary": "The U.S. Senate passed the College Transparency Act, which would overturn a federal ban on student-level databases and mandate increased disclosure of college costs and student outcomes.",
+      "angle": "Increased federal data transparency requirements will significantly impact institutional reporting standards and student decision-making metrics in higher education.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "e2f0f365a50be5f7",
+      "id": "1cacf6b67b5f75a9",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
-      "title": "What Does AI Literacy Mean?",
-      "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean",
+      "title": "7 Student Success Predictions for 2027",
+      "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/17/7-student-success-predictions-2027",
       "source": "insidehighered.com",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-18T07:48:54.750645+00:00",
       "score": 85,
-      "summary": "A report on the California State University system reveals that faculty and students hold varying definitions of AI literacy, impacting how institutions implement and support generative AI tools.",
-      "angle": "Highlights the evolving pedagogical challenges and institutional demand for AI-integrated learning resources in higher education.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "b94752c0e9d86cfd",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "Monash IVF patient data accessed in cyber-attack",
-      "url": "https://www.progress.org.uk/monash-ivf-patient-data-accessed-in-cyber-attack/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-12-07T17:26:38+00:00",
-      "first_seen": "2026-12-08T07:49:18.934219+00:00",
-      "score": 90,
-      "summary": "Australian fertility provider Monash IVF suffered a cyber-attack resulting in the theft of sensitive patient health, treatment, and personal data.",
-      "angle": "Highlights escalating cybersecurity risks and regulatory scrutiny for fertility clinics managing sensitive patient data in the Asia-Pacific region.",
+      "summary": "Higher education institutions are increasingly integrating career readiness into core curricula and re-evaluating student success metrics beyond traditional economic outcomes amidst the growing influence of artificial intelligence.",
+      "angle": "Highlights shifting institutional demand for integrated career-readiness tools and AI-driven learning support within higher education curricula.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -976,6 +996,20 @@
       "score": 85,
       "summary": "Danish women are suing the state to challenge anonymous sperm donation, citing human rights concerns and the impact of commercial DNA testing on donor anonymity.",
       "angle": "Global regulatory trends are shifting towards ending donor anonymity, impacting clinic operations and patient rights in fertility services.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "92bbc2690f76c881",
+      "company": "Fertility Associates",
+      "industry": "Fertility and IVF services",
+      "title": "Georgian parliament passes law to ban surrogacy",
+      "url": "https://www.progress.org.uk/georgian-parliament-passes-law-to-ban-surrogacy/",
+      "source": "bionews.org.uk",
+      "published_at": "2026-12-14T16:32:42+00:00",
+      "first_seen": "2026-12-18T07:48:54.750645+00:00",
+      "score": 75,
+      "summary": "The Georgian parliament has passed a law banning all forms of commercial and non-commercial surrogacy, effective from June 2027, citing ethical concerns and human trafficking risks.",
+      "angle": "Represents a significant shift in global fertility regulation, potentially displacing demand to other international surrogacy markets.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1097,12 +1131,12 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 90,
-    "queued_candidates": 142,
-    "llm_requests_attempted": 98,
-    "llm_requests_succeeded": 98,
+    "providers_succeeded": 86,
+    "queued_candidates": 152,
+    "llm_requests_attempted": 102,
+    "llm_requests_succeeded": 102,
     "dropped_no_valid_date": 25,
-    "dropped_thin_page": 19,
+    "dropped_thin_page": 25,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 0,
     "carried_forward": 7
