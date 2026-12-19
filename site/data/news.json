@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T15:07:57.640940+00:00",
-  "digest_intro": "Good morning. Today's briefing includes one update on The Delivery Group regarding international untracked services, alongside one additional sector item.",
+  "generated_at": "2026-12-19T07:49:10.861031+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on three sector updates, with no specific news to report from Clearway Group, Roof-Maker, or UOE.",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-18T07:48:54.750645+00:00",
+  "last_digest_sent_at": "2026-12-19T07:49:10.861031+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 1,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -162,7 +162,7 @@
       "description": "Global education publishing and learning technology company.",
       "website": "https://www.mheducation.com/",
       "newsroom_url": "https://www.mheducation.com/news-media.html",
-      "story_count": 3,
+      "story_count": 2,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22McGraw+Hill+Education%22+OR+%22McGraw-Hill%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,8 +251,8 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 7,
-  "todays_story_count": 1,
+  "story_count": 6,
+  "todays_story_count": 0,
   "stories": [
     {
       "id": "c0e7055f454d7fdd",
@@ -443,38 +443,6 @@
       },
       "status": "needs_review",
       "discovered_via": "Google News RSS"
-    },
-    {
-      "id": "b93c38790f38a608",
-      "company": "McGraw Hill",
-      "company_domain": "mheducation.com",
-      "industry": "Education publishing and edtech",
-      "title": "McGraw Hill, Inc. to Outline Vision for Education, Long-Term Strategy and Multi-Year Financial Framework at Its Investor Day on November 18, 2026 - 01net",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQemF6eUNpMUxXR1g4V3M3b3FadFN2UzQ1TmR3a1BGSHhFV3M5dGx1UzVNUWxqZmRMMjEwbWZ0WUplNGlQbnJCTnJjOEVkR3VIWTVXNHhPeXZxYzhFeXNGajRqVXp3Vzg2UTlxaGlFQ2VGbGxGajJOSzlGbWRFQURhajJkU0lDZC1RZk1ZZ3JyVDVBRzV4RVZIdE1tcUVkeVV5RklSbkUtSXdYd0RHUEpPWkQ0MWJHcVRwdWtRMlBaNkgxbnNkS2pUbVpJTTRVREdWa0Nwb3pIUXRNTTc5QlJRN1QzSjZZZ1JXVnZhdXlyZExWOU5mS2c?oc=5",
-      "source": "01net",
-      "published_at": "2026-11-18T15:14:00+00:00",
-      "date_estimated": false,
-      "first_seen": "2026-11-19T07:48:50.545841+00:00",
-      "score": 65,
-      "tier": "reported",
-      "recency": "fresh",
-      "story_type": "Update",
-      "summary": "McGraw Hill hosted an Investor Day on November 18, 2026, to present its long-term strategic vision and multi-year financial framework.",
-      "why_it_matters": "The event provides transparency into the company's future growth trajectory and operational priorities, which is critical for stakeholders assessing the firm's long-term value proposition in the edtech sector.",
-      "verified_facts": [
-        "McGraw Hill held an Investor Day on November 18, 2026.",
-        "The event focused on the company's vision for education, long-term strategy, and multi-year financial framework."
-      ],
-      "warnings": [
-        "The source material is a brief announcement of an event that has already occurred; the specific details of the strategy and financial framework were not provided in the text."
-      ],
-      "drafts": {
-        "concise": "McGraw Hill held its Investor Day yesterday, November 18, 2026. The session provided an opportunity for the leadership team to outline the company's long-term strategic vision and its multi-year financial framework for the education and edtech market. As the sector continues to evolve, these insights into the firm's operational roadmap are essential for understanding its future direction. We look forward to seeing how these strategic priorities are implemented in the coming years. #McGrawHill #EdTech #InvestorRelations",
-        "investor": "Yesterday’s Investor Day for McGraw Hill marked a significant milestone in communicating the company's long-term growth strategy. By detailing a multi-year financial framework, the leadership team has provided greater clarity on their vision for the education publishing and learning technology landscape. This strategic focus is vital for sustaining competitive advantage and driving value in an increasingly digital-first education market. We remain focused on supporting the team as they execute these long-term objectives. #Education #Investment #Strategy",
-        "people": "It was a productive day for the McGraw Hill team as they presented their long-term vision and financial framework at their 2026 Investor Day. This event highlighted the dedication and strategic planning of the leadership team as they continue to navigate the complexities of the global education sector. We are pleased to see the team articulate such a clear path forward, reflecting their commitment to innovation and excellence in learning technology. #Leadership #Education #Growth"
-      },
-      "status": "needs_review",
-      "discovered_via": "Google News RSS"
     }
   ],
   "sector_stories": [
@@ -577,17 +545,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "dc0b347c5b44f128",
+      "id": "88c1429ea2613ed2",
       "company": "Clearway Group",
       "industry": "UK property and site security",
-      "title": "Global survey reveals AI video surveillance readiness gap",
-      "url": "https://securityjournaluk.com/survey-reveals-ai-video-surveillance-gap/",
+      "title": "Beyond the video wall and onto decision-intelligence hubs",
+      "url": "https://securityjournaluk.com/beyond-video-wall-onto-intelligence-hubs/",
       "source": "securityjournaluk.com",
-      "published_at": "2026-12-09T07:45:00+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 85,
-      "summary": "A global survey of 500 security leaders reveals that 95% are investing in AI video surveillance, shifting focus from traditional security toward data-driven operational intelligence and hybrid cloud models.",
-      "angle": "Highlights industry-wide demand for AI-driven operational analytics and the challenges of workforce readiness and legacy system integration.",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "first_seen": "2026-12-19T07:49:10.861031+00:00",
+      "score": 75,
+      "summary": "Control rooms are evolving from simple video monitoring hubs into decision-intelligence centres that integrate AI-powered analytics to prioritise critical data and improve operational resilience.",
+      "angle": "Highlights the shift toward AI-driven, software-defined security monitoring and the increasing importance of operational resilience in control room design.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -686,20 +654,6 @@
       "score": 65,
       "summary": "Sugar Studios CEO Jijo Reed discusses navigating industry contraction, the integration of AI in post-production workflows, and the shift toward remote and hybrid operational models.",
       "angle": "Provides insights into operational strategies and technological adoption trends within the competitive independent post-production market.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "122be2663d6ea877",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Tripo AI’s H3.5 3D Generation Model: 3D Printing, High-Poly Game Assets",
-      "url": "https://postperspective.com/tripo-ais-h3-5-3d-generation-model-3d-printing-high-poly-game-assets/",
-      "source": "postperspective.com",
-      "published_at": "2026-12-08T17:52:32+00:00",
-      "first_seen": "2026-12-12T07:49:09.660689+00:00",
-      "score": 65,
-      "summary": "Tripo AI has released H3.5, a 3D-native foundation model that generates high-polygon 3D assets and textures from reference images for digital content creation and 3D printing workflows.",
-      "angle": "Advancements in generative AI for 3D asset creation could accelerate post-production workflows and reduce manual modelling requirements.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -815,6 +769,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "0b519047d5c4a2d5",
+      "company": "UOE",
+      "industry": "UK stationery and Post Office retail",
+      "title": "Smiths and Biffa join DRS logistics network",
+      "url": "https://www.talkingretail.com/news/industry-news/smiths-and-biffa-join-drs-logistics-network-18-12-2026/",
+      "source": "talkingretail.com",
+      "published_at": "2026-12-18T16:52:51+00:00",
+      "first_seen": "2026-12-19T07:49:10.861031+00:00",
+      "score": 85,
+      "summary": "Smiths News and Biffa have been appointed as logistics partners for the UK’s deposit return scheme, which launches on 1 October 2027.",
+      "angle": "Provides critical operational clarity for retailers managing manual container returns under the upcoming national deposit return scheme.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "ae7617b0046b5060",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
@@ -854,20 +822,6 @@
       "score": 85,
       "summary": "The government has launched a pilot scheme across 17 police forces, backed by £2.5m in funding, to target prolific shoplifters through restrictions and GPS monitoring.",
       "angle": "Provides potential operational relief for retail chains facing high levels of repeat shoplifting and inventory loss.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "ca7d860485bee9ec",
-      "company": "UOE",
-      "industry": "UK stationery and Post Office retail",
-      "title": "Retailers’ card costs climb sharply as credit card use rebounds",
-      "url": "https://www.talkingretail.com/featured/retailers-card-costs-climb-sharply-as-credit-rebounds-11-12-2026/",
-      "source": "talkingretail.com",
-      "published_at": "2026-12-11T09:46:41+00:00",
-      "first_seen": "2026-12-12T07:49:09.660689+00:00",
-      "score": 85,
-      "summary": "UK retailers paid a record £1.71bn in card processing fees in 2025, a 16% increase driven by higher credit card usage and rising operational costs.",
-      "angle": "Rising payment processing fees directly impact operational margins for physical retail chains relying on card transactions.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1025,17 +979,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "f46c826d58af9818",
+      "id": "bd467e22161af2ce",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
-      "title": "Middle East conflict holding back UK construction recovery until 2028",
-      "url": "https://www.constructionnews.co.uk/sections/data/middle-east-conflict-holding-back-uk-construction-recovery-until-2028-09-12-2026/",
+      "title": "CMA provisionally finds 13 firms rigged bids ‘on a massive scale’",
+      "url": "https://www.constructionnews.co.uk/legal/cma-provisionally-finds-13-firms-rigged-bids-on-a-massive-scale-18-12-2026/",
       "source": "constructionnews.co.uk",
-      "published_at": "2026-12-09T00:01:02+00:00",
-      "first_seen": "2026-12-09T07:49:16.668848+00:00",
-      "score": 85,
-      "summary": "Geopolitical tensions and high borrowing costs have delayed the UK construction sector's recovery to 2028, with tender price inflation forecast at 5.1 per cent for 2026.",
-      "angle": "Highlights sustained supply chain volatility, rising material costs, and project delays impacting the broader construction and glazing market.",
+      "published_at": "2026-12-18T12:49:34+00:00",
+      "first_seen": "2026-12-19T07:49:10.861031+00:00",
+      "score": 75,
+      "summary": "The CMA has provisionally found 13 construction and roofing firms guilty of operating an illegal bid-rigging cartel affecting over 1,100 public sector tenders between 2019 and 2024.",
+      "angle": "Heightened regulatory scrutiny and enforcement regarding procurement practices and competitive behaviour within the UK roofing and construction sector.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1101,14 +1055,14 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 92,
-    "queued_candidates": 150,
-    "llm_requests_attempted": 96,
-    "llm_requests_succeeded": 96,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 28,
-    "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 3,
-    "carried_forward": 7
+    "providers_succeeded": 93,
+    "queued_candidates": 149,
+    "llm_requests_attempted": 93,
+    "llm_requests_succeeded": 93,
+    "dropped_no_valid_date": 24,
+    "dropped_thin_page": 22,
+    "dropped_not_about_company": 10,
+    "skipped_recently_evaluated": 0,
+    "carried_forward": 6
   }
 }
