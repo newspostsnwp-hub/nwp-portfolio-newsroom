@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T07:49:10.861031+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on three sector updates, with no specific news to report from Clearway Group, Roof-Maker, or UOE.",
+  "generated_at": "2026-12-19T15:07:54.443494+00:00",
+  "digest_intro": "Good morning, today's briefing focuses exclusively on five sector updates, with no specific news to report from Clearway Group, Petainer, Roof-Maker, or UOE.",
   "archive_story_count": 26,
   "last_digest_sent_at": "2026-12-19T07:49:10.861031+00:00",
   "companies": [
@@ -531,20 +531,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "f3500d1d952b7e1a",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "‘2027 State of Physical Security’ report published by Genetec",
-      "url": "https://securityjournaluk.com/genetec-27-state-of-physical-security-report/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-12-09T13:31:00+00:00",
-      "first_seen": "2026-12-09T15:08:09.900277+00:00",
-      "score": 85,
-      "summary": "The 2027 State of Physical Security report indicates that organisations are prioritising the modernisation of existing systems over new deployments and increasing their adoption of AI technologies.",
-      "angle": "Highlights shifting client demand toward measurable outcomes, hybrid-cloud integration, and the necessity of AI-readiness in security services.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "88c1429ea2613ed2",
       "company": "Clearway Group",
       "industry": "UK property and site security",
@@ -556,6 +542,20 @@
       "score": 75,
       "summary": "Control rooms are evolving from simple video monitoring hubs into decision-intelligence centres that integrate AI-powered analytics to prioritise critical data and improve operational resilience.",
       "angle": "Highlights the shift toward AI-driven, software-defined security monitoring and the increasing importance of operational resilience in control room design.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "1f20e47db64fe42e",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "Get more from access control systems you already own",
+      "url": "https://securityjournaluk.com/get-more-from-your-access-control-systems/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-17T14:30:00+00:00",
+      "first_seen": "2026-12-19T15:07:54.443494+00:00",
+      "score": 75,
+      "summary": "The UK Cyber Security and Resilience Bill is increasing regulatory pressure on organisations to secure access control systems as part of their critical network infrastructure.",
+      "angle": "Highlights growing regulatory and cybersecurity compliance requirements for physical security systems within the UK property sector.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -657,20 +657,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "bc8c3b8a6361a880",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "Government seeks evidence on increasing adoption of reusable packaging",
-      "url": "https://www.packagingnews.co.uk/news/environment/legislation/government-seeks-evidence-increasing-adoption-of-reusable-packaging-09-12-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-12-09T11:26:30+00:00",
-      "first_seen": "2026-12-09T15:08:09.900277+00:00",
-      "score": 90,
-      "summary": "Defra and devolved administrations have launched a call for evidence to inform future policy on scaling reusable packaging systems across the UK.",
-      "angle": "Regulatory shifts towards reuse models directly impact the long-term strategic viability of PET and beverage packaging formats.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "e893ac14fd4420b2",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -710,6 +696,20 @@
       "score": 85,
       "summary": "In 2027, the UK will advance circular economy reforms, including the second year of Extended Producer Responsibility funding and the launch of the Deposit Return Scheme.",
       "angle": "Regulatory shifts in recycling infrastructure and packaging design standards directly impact PET manufacturing and circularity requirements.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "e09e530a43c98a72",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Packaging Federation welcomes 10-year plan but warns of foreign competition",
+      "url": "https://www.packagingnews.co.uk/news/environment/legislation/packaging-federation-has-welcomes-10-year-plan-18-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-18T11:21:16+00:00",
+      "first_seen": "2026-12-19T15:07:54.443494+00:00",
+      "score": 75,
+      "summary": "The Packaging Federation has urged the government to ensure its ten-year industrial plan prioritises domestic manufacturing, regulatory reform, and consistent circular economy policies to drive economic growth.",
+      "angle": "Highlights regulatory pressure and policy advocacy regarding UK manufacturing competitiveness and local authority recycling accountability.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1055,14 +1055,14 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 93,
-    "queued_candidates": 149,
-    "llm_requests_attempted": 93,
-    "llm_requests_succeeded": 93,
-    "dropped_no_valid_date": 24,
-    "dropped_thin_page": 22,
-    "dropped_not_about_company": 10,
-    "skipped_recently_evaluated": 0,
+    "providers_succeeded": 89,
+    "queued_candidates": 144,
+    "llm_requests_attempted": 89,
+    "llm_requests_succeeded": 89,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 29,
+    "dropped_not_about_company": 0,
+    "skipped_recently_evaluated": 3,
     "carried_forward": 6
   }
 }
