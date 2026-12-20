@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T07:48:54.526085+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on two sector updates, with no specific news to report from Future Maintenance Technologies or Whitespace.",
+  "generated_at": "2026-12-20T15:07:58.882891+00:00",
+  "digest_intro": "Good morning. We have three sector-focused updates for your review today, though there is no specific news from Clearway Group, Future Maintenance Technologies, or Whitespace to report.",
   "archive_story_count": 26,
   "last_digest_sent_at": "2026-12-20T07:48:54.526085+00:00",
   "companies": [
@@ -517,20 +517,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "f9317d4328a132a5",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "Police perceptions of private security",
-      "url": "https://securityjournaluk.com/police-perception-of-private-security/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-12-10T09:01:00+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 85,
-      "summary": "A Security Research Initiative report indicates growing police recognition that private security can assist with anti-social behaviour, CCTV monitoring, and intelligence sharing, provided standards and governance are improved.",
-      "angle": "Highlights potential for increased public-private collaboration and new service opportunities for security firms through formalised police partnerships.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "88c1429ea2613ed2",
       "company": "Clearway Group",
       "industry": "UK property and site security",
@@ -556,6 +542,20 @@
       "score": 75,
       "summary": "The UK Cyber Security and Resilience Bill is increasing regulatory pressure on organisations to secure access control systems as part of their critical network infrastructure.",
       "angle": "Highlights growing regulatory and cybersecurity compliance requirements for physical security systems within the UK property sector.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "8b17294639084424",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "24/7 access without on-site staff",
+      "url": "https://securityjournaluk.com/24-7-access-without-on-site-staff/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-17T07:30:00+00:00",
+      "first_seen": "2026-12-20T15:07:58.882891+00:00",
+      "score": 75,
+      "summary": "Pocket Storage has launched unmanned self-storage sites in London using app-integrated electronic access control, remotely monitored CCTV, and alarm systems to eliminate the need for on-site staff.",
+      "angle": "Highlights the growing demand for integrated, automated security solutions in unmanned, high-frequency access property sectors.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1041,13 +1041,13 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 84,
-    "queued_candidates": 136,
-    "llm_requests_attempted": 79,
-    "llm_requests_succeeded": 79,
+    "providers_succeeded": 76,
+    "queued_candidates": 106,
+    "llm_requests_attempted": 54,
+    "llm_requests_succeeded": 54,
     "dropped_no_valid_date": 26,
-    "dropped_thin_page": 27,
-    "dropped_not_about_company": 4,
+    "dropped_thin_page": 26,
+    "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 3,
     "carried_forward": 6
   }
