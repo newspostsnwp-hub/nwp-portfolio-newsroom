@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:07:54.443494+00:00",
-  "digest_intro": "Good morning, today's briefing focuses exclusively on five sector updates, with no specific news to report from Clearway Group, Petainer, Roof-Maker, or UOE.",
+  "generated_at": "2026-12-20T07:48:54.526085+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on two sector updates, with no specific news to report from Future Maintenance Technologies or Whitespace.",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-19T07:49:10.861031+00:00",
+  "last_digest_sent_at": "2026-12-20T07:48:54.526085+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 1,
-      "sector_count": 3,
+      "sector_count": 2,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -643,20 +643,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "b50ef13c4d9c49e6",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Behind the Title: Sugar Studios Founder and CEO Jijo Reed",
-      "url": "https://postperspective.com/behind-the-title-sugar-studios-founder-ceo-jijo-reed/",
-      "source": "postperspective.com",
-      "published_at": "2026-12-09T16:45:09+00:00",
-      "first_seen": "2026-12-11T15:08:09.470587+00:00",
-      "score": 65,
-      "summary": "Sugar Studios CEO Jijo Reed discusses navigating industry contraction, the integration of AI in post-production workflows, and the shift toward remote and hybrid operational models.",
-      "angle": "Provides insights into operational strategies and technological adoption trends within the competitive independent post-production market.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "e893ac14fd4420b2",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -727,20 +713,6 @@
       "discovered_via": "Google News RSS"
     },
     {
-      "id": "c9eabf228cd092da",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "Dell says AI governance & costs will shape adoption",
-      "url": "https://itbrief.co.nz/story/dell-says-ai-governance-costs-will-shape-adoption",
-      "source": "itbrief.co.nz",
-      "published_at": "2026-12-09T23:45:00+00:00",
-      "first_seen": "2026-12-11T07:49:15.406131+00:00",
-      "score": 85,
-      "summary": "Dell reports that enterprise AI adoption is shifting from experimentation to a focus on operational costs, agentic governance, and the necessity of verifiable digital identities for autonomous systems.",
-      "angle": "Validates the growing market demand for sovereign, controllable, and cost-efficient AI infrastructure and governance frameworks.",
-      "discovered_via": "GDELT"
-    },
-    {
       "id": "f9d86ba24d7cf2c9",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -767,6 +739,20 @@
       "summary": "Research from HLB International indicates that 63% of IT professionals identify AI adoption as the primary driver of increasing cybersecurity complexity for businesses.",
       "angle": "Highlights the critical demand for secure, AI-governed infrastructure as enterprises struggle with AI-driven threat landscapes.",
       "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "5723cb43b31d5fdf",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "Datanix and Science & Technology Park, Pune Sign MoU for Sovereign AI Infrastructure Across Urban and Rural India - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbkdvb3dmQUhWeHdrcUJYa1g1NkxXazJyR0V3MFpEVWRUU3BqYmo2cUNXN3hKUlh2SXh3VktrOVVkUmlMcktTMW9Eb2JJUHVIWDZvUDdUM3RVSkxROFgzaWhGTGc5VWtHMVd0VVAyMFhnenN1dDNQbVBJZGdiRnpmV0hxeEtlT1BMdTBiOW9mclVVZGtPR2dqYlcyYVFVQ3V1UkxtRE1tQmZ1dEtKeTVNYW5zNmU5Ni1DdS1lV0lXNG9pQktSekV2ejBzaHFOZFN1V3NYcHExQ3pMbEtyZjlRWk5ydUVwdVdCVVlSNUMzYzZBS0h2bWIwSWVsY0R6LWNBbGdLMlZJYzF1VmJDNk1wU29rTUhkUUNkTnc?oc=5",
+      "source": "Business Insider",
+      "published_at": "2026-12-19T12:34:00+00:00",
+      "first_seen": "2026-12-20T07:48:54.526085+00:00",
+      "score": 65,
+      "summary": "Datanix and the Science & Technology Park, Pune have signed a Memorandum of Understanding to develop sovereign AI infrastructure across urban and rural India.",
+      "angle": "Highlights growing international momentum and government-backed partnerships in the deployment of sovereign AI infrastructure.",
+      "discovered_via": "Google News RSS"
     },
     {
       "id": "0b519047d5c4a2d5",
@@ -993,6 +979,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "ae352f69fe474291",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "Tasq CEO identifies five trends in robot training and physical AI for 2027",
+      "url": "https://roboticsandautomationnews.com/2026/12/19/tasq-ceo-identifies-five-trends-in-robot-training-and-physical-ai-for-2027/109072/",
+      "source": "roboticsandautomationnews.com",
+      "published_at": "2026-12-19T22:52:31+00:00",
+      "first_seen": "2026-12-20T07:48:54.526085+00:00",
+      "score": 85,
+      "summary": "Tasq CEO Yoav Ziv identifies five trends for 2027, including the shift toward high-quality operational data, sensory integration, and expert-led training for physical AI systems in commercial environments.",
+      "angle": "Highlights critical shifts in training methodologies and data requirements for deploying autonomous robots in complex, real-world industrial settings.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "18fc647ddda2a256",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
@@ -1033,20 +1033,6 @@
       "summary": "Industry experts predict that real-world deployment data and site-specific integration will become the primary drivers for scaling physical AI in industrial environments throughout 2027.",
       "angle": "Highlights the shift from lab-based demos to prioritizing real-world operational data and system-wide performance metrics in industrial robotics.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "5e17b5a6388376a3",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Interview with Wells Fargo’s John Huber: ‘We need to distinguish between technological progress and commercial readiness’",
-      "url": "https://roboticsandautomationnews.com/2026/12/11/interview-with-wells-fargos-john-huber-we-need-to-distinguish-between-technological-progress-and-commercial-readiness/108589/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-11T22:24:27+00:00",
-      "first_seen": "2026-12-12T07:49:09.660689+00:00",
-      "score": 85,
-      "summary": "A Wells Fargo report highlights that industrial inspection robots currently offer strong commercial returns by performing hazardous tasks in structured environments with measurable economic benefits.",
-      "angle": "Validates the commercial viability of purpose-built inspection robotics over speculative humanoid alternatives in industrial settings.",
-      "discovered_via": "Sector RSS"
     }
   ],
   "run_summary": {
@@ -1055,13 +1041,13 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 89,
-    "queued_candidates": 144,
-    "llm_requests_attempted": 89,
-    "llm_requests_succeeded": 89,
+    "providers_succeeded": 84,
+    "queued_candidates": 136,
+    "llm_requests_attempted": 79,
+    "llm_requests_succeeded": 79,
     "dropped_no_valid_date": 26,
-    "dropped_thin_page": 29,
-    "dropped_not_about_company": 0,
+    "dropped_thin_page": 27,
+    "dropped_not_about_company": 4,
     "skipped_recently_evaluated": 3,
     "carried_forward": 6
   }
