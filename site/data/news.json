@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T07:48:53.673731+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on three sector-wide updates, as there is no specific news to report from Clearway Group, Future Maintenance Technologies, or Whitespace.",
+  "generated_at": "2026-12-21T15:07:53.735026+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on five sector developments, as there are no updates from the portfolio companies this morning.",
   "archive_story_count": 26,
   "last_digest_sent_at": "2026-12-21T07:48:53.673731+00:00",
   "companies": [
@@ -573,6 +573,34 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "bc7416e568695de7",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "EU states postpone decision on reversing combustion engine ban until 2027",
+      "url": "https://www.electrive.com/2026/12/21/eu-states-postpone-decision-on-reversing-combustion-engine-ban-until-2027/",
+      "source": "electrive.com",
+      "published_at": "2026-12-21T13:31:55+00:00",
+      "first_seen": "2026-12-21T15:07:53.735026+00:00",
+      "score": 65,
+      "summary": "EU member states have postponed a vote on reversing the 2035 combustion engine ban and related CO2 reduction targets until 2027 due to a lack of qualified majority support.",
+      "angle": "Regulatory uncertainty regarding the future of internal combustion engines impacts the broader transition toward electrified personal transport solutions.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "90e84d9408512280",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "Social climate plan: Croatia and the Netherlands introduce eMobility funding",
+      "url": "https://www.electrive.com/2026/12/21/social-climate-plan-croatia-and-the-netherlands-introduce-emobility-funding/",
+      "source": "electrive.com",
+      "published_at": "2026-12-21T13:00:00+00:00",
+      "first_seen": "2026-12-21T15:07:53.735026+00:00",
+      "score": 65,
+      "summary": "The European Commission has approved social climate plans for Croatia and the Netherlands, allocating funds to support electric vehicle adoption and reduce transport poverty through 2032.",
+      "angle": "Increased EU-wide subsidies for electric mobility may stimulate broader consumer demand for affordable, sustainable transport alternatives.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "ae555425111bf0f3",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -584,34 +612,6 @@
       "score": 65,
       "summary": "Dürr and UniverCell have partnered to test dry electrode coating technology, which aims to reduce energy consumption and plant space requirements compared to traditional wet coating processes.",
       "angle": "Advancements in dry battery coating could lower production costs and improve sustainability for future e-bike battery supply chains.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "be813e95baf1d09a",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "CATL advances solid-state battery development with seven patent applications",
-      "url": "https://www.electrive.com/2026/12/17/catl-advances-solid-state-battery-development-with-seven-patent-applications/",
-      "source": "electrive.com",
-      "published_at": "2026-12-17T14:30:00+00:00",
-      "first_seen": "2026-12-17T15:07:52.779107+00:00",
-      "score": 65,
-      "summary": "CATL has filed seven patent applications for solid-state battery technology, targeting small-scale production by 2027 with a focus on improved energy density and mechanical stability.",
-      "angle": "Advancements in solid-state battery energy density and safety could eventually transform the power-to-weight ratios of future e-bike systems.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "7dff7e261fc0c32c",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "EU and India sign free trade agreement",
-      "url": "https://www.electrive.com/2026/12/17/eu-and-india-sign-free-trade-agreement/",
-      "source": "electrive.com",
-      "published_at": "2026-12-17T13:30:00+00:00",
-      "first_seen": "2026-12-17T15:07:52.779107+00:00",
-      "score": 65,
-      "summary": "The EU and India have signed a free trade agreement that will eliminate tariffs on machinery, electrical equipment, and CKD kits over the next five to ten years.",
-      "angle": "Reduced tariffs on electrical components and kits could lower supply chain costs for European micromobility manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1041,12 +1041,12 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 80,
-    "queued_candidates": 109,
-    "llm_requests_attempted": 56,
-    "llm_requests_succeeded": 56,
+    "providers_succeeded": 88,
+    "queued_candidates": 133,
+    "llm_requests_attempted": 34,
+    "llm_requests_succeeded": 24,
     "dropped_no_valid_date": 26,
-    "dropped_thin_page": 27,
+    "dropped_thin_page": 19,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 3,
     "carried_forward": 6
