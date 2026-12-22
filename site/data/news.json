@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T15:07:53.735026+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on five sector developments, as there are no updates from the portfolio companies this morning.",
+  "generated_at": "2026-12-22T07:48:37.290232+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on two sector-related updates, with no specific news to report from Clearway Group or The Delivery Group.",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-21T07:48:53.673731+00:00",
+  "last_digest_sent_at": "2026-12-22T07:48:37.290232+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 1,
-      "sector_count": 2,
+      "sector_count": 1,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -125,7 +125,7 @@
       "website": "https://www.white.space/",
       "newsroom_url": "https://www.white.space/insights",
       "story_count": 0,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Whitespace+sovereign+AI%22+OR+%22CollectiveOS%22+OR+%22Collective+by+Whitespace%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Whitespace+sovereign+AI%22+OR+%22CollectiveOS%22+OR+%22Collective+by+Whitespace%22&tbm=nws",
@@ -461,20 +461,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "e642438a3bcd2a07",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "Royal Mail: We’ve seen our busiest day ever",
-      "url": "https://postandparcel.info/163542/news/e-commerce/royal-mail-weve-seen-our-busiest-day-ever/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-11T16:25:18+00:00",
-      "first_seen": "2026-12-12T07:49:09.660689+00:00",
-      "score": 85,
-      "summary": "Royal Mail recorded its busiest day ever on 9 December, delivering 8.7 million parcels, more than double its average daily volume.",
-      "angle": "Provides critical market benchmarking for peak season capacity, operational scaling, and parcel volume trends in the UK.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "7ebc379cc5efea93",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -503,6 +489,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "0ea6ddceea1224d9",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "Paxon: Here we see the real impact of AI",
+      "url": "https://postandparcel.info/163558/news/e-commerce/paxon-here-we-see-the-real-impact-of-ai/",
+      "source": "postandparcel.info",
+      "published_at": "2026-12-15T14:14:52+00:00",
+      "first_seen": "2026-12-22T07:48:37.290232+00:00",
+      "score": 75,
+      "summary": "Logistics firm Paxon is expanding its fleet of AI-powered picking robots to ten units across Europe, including the UK, to optimise e-commerce fulfilment operations.",
+      "angle": "Demonstrates the practical application and scaling of AI-driven automation in warehouse fulfilment and order processing.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "17794642410cd724",
       "company": "Clearway Group",
       "industry": "UK property and site security",
@@ -514,6 +514,20 @@
       "score": 95,
       "summary": "The Security Industry Authority has published new guidance and a step-by-step toolkit to help premises prepare for the Terrorism (Protection of Premises) Act 2025, effective Spring 2027.",
       "angle": "New regulatory requirements for public premises will drive increased demand for professional security assessments and protective measures.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "26ab7b475a533166",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "21 free Martyn’s Law templates",
+      "url": "https://securityjournaluk.com/21-free-martyns-law-templates/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-22T07:30:00+00:00",
+      "first_seen": "2026-12-22T07:48:37.290232+00:00",
+      "score": 85,
+      "summary": "Imperial Security has released 21 free templates to assist UK venues and event organisers in preparing for the upcoming Martyn’s Law, expected in spring 2027.",
+      "angle": "Provides insight into market preparation and compliance requirements for the Terrorism (Protection of Premises) Act 2025.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -542,20 +556,6 @@
       "score": 75,
       "summary": "Control rooms are evolving from simple video monitoring hubs into decision-intelligence centres that integrate AI-powered analytics to prioritise critical data and improve operational resilience.",
       "angle": "Highlights the shift toward AI-driven, software-defined security monitoring and the increasing importance of operational resilience in control room design.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "1f20e47db64fe42e",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "Get more from access control systems you already own",
-      "url": "https://securityjournaluk.com/get-more-from-your-access-control-systems/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-12-17T14:30:00+00:00",
-      "first_seen": "2026-12-19T15:07:54.443494+00:00",
-      "score": 75,
-      "summary": "The UK Cyber Security and Resilience Bill is increasing regulatory pressure on organisations to secure access control systems as part of their critical network infrastructure.",
-      "angle": "Highlights growing regulatory and cybersecurity compliance requirements for physical security systems within the UK property sector.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -626,20 +626,6 @@
       "score": 75,
       "summary": "The sound team for the documentary Never Stop Chasing utilized advanced mixing techniques and AI-driven restoration tools to create an immersive, cinematic experience from raw, non-standard field recordings.",
       "angle": "Highlights evolving workflows for managing complex, multi-source documentary audio and the strategic use of AI restoration tools.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "49c5d4b3fc04fb56",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Creating the Sound of Suspense for Curry Barker’s Obsession",
-      "url": "https://postperspective.com/creating-the-sound-of-suspense-for-curry-barkers-obsession/",
-      "source": "postperspective.com",
-      "published_at": "2026-12-11T20:54:05+00:00",
-      "first_seen": "2026-12-16T07:48:55.906567+00:00",
-      "score": 65,
-      "summary": "Supervising sound editor David Kitchens details the accelerated post-production workflow and technical sound design strategies used for the horror film Obsession to meet tight festival deadlines.",
-      "angle": "Highlights current industry workflows for low-budget genre films, emphasising intensive sound design and rapid post-production turnaround times.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -739,20 +725,6 @@
       "summary": "Datanix and the Science & Technology Park, Pune have signed a Memorandum of Understanding to develop sovereign AI infrastructure across urban and rural India.",
       "angle": "Highlights growing international momentum and government-backed partnerships in the deployment of sovereign AI infrastructure.",
       "discovered_via": "Google News RSS"
-    },
-    {
-      "id": "4875d44ec8653435",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "C3 . ai vs . UiPath : Which Artificial Intelligence Stock Is a Better Buy for 2027 ?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published_at": "2026-12-12T01:30:00+00:00",
-      "first_seen": "2026-12-21T07:48:53.673731+00:00",
-      "score": 65,
-      "summary": "UiPath is expanding into sovereign AI automation through a partnership with S3NS, a joint venture between Thales and Google Cloud, while C3.ai faces significant revenue declines.",
-      "angle": "Highlights competitive moves by major automation players into the sovereign cloud and AI infrastructure market.",
-      "discovered_via": "GDELT"
     },
     {
       "id": "0b519047d5c4a2d5",
@@ -1041,12 +1013,12 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 88,
-    "queued_candidates": 133,
-    "llm_requests_attempted": 34,
-    "llm_requests_succeeded": 24,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 19,
+    "providers_succeeded": 83,
+    "queued_candidates": 118,
+    "llm_requests_attempted": 46,
+    "llm_requests_succeeded": 45,
+    "dropped_no_valid_date": 25,
+    "dropped_thin_page": 28,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 3,
     "carried_forward": 6
