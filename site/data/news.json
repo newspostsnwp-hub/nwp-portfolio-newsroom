@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T15:07:36.371535+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on 14 sector-related updates, as there is no specific news to report from our portfolio companies.",
+  "generated_at": "2026-12-23T07:48:30.197831+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on two sector updates, as there is no news to report from Petainer or Whitespace.",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-22T07:48:37.290232+00:00",
+  "last_digest_sent_at": "2026-12-23T07:48:30.197831+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -629,6 +629,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "025cdf41ee5e0868",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Exchange for Change appoints Smiths News and Biffa for DRS collections",
+      "url": "https://www.packagingnews.co.uk/news/retailers/retailers-brands/exchange-for-change-appoints-smiths-news-and-biffa-for-drs-collections-22-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-22T15:29:33+00:00",
+      "first_seen": "2026-12-23T07:48:30.197831+00:00",
+      "score": 90,
+      "summary": "Exchange for Change has appointed Smiths News and Biffa to manage logistics for the UK Deposit Return Scheme, launching on 1 October 2027.",
+      "angle": "Operational clarity on UK DRS collection logistics impacts packaging supply chain requirements and regulatory compliance for beverage containers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "1408acafae1af090",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -671,18 +685,18 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "e893ac14fd4420b2",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "Comment | The great packaging pantomime",
-      "url": "https://www.packagingnews.co.uk/features/comment/comment-the-great-packaging-pantomime-18-12-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-12-18T10:54:49+00:00",
-      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "id": "cd7f445e01039709",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "Citrini Bets on 2027 as the Year of Discernment: AI Infrastructure Retreat, Cheap Storage and Sovereign AI Take Over - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ra0FWd3UxV255WVVMQXg2SjBMYXJsM0NVbWFkdVU2ZUZ5VDJOaUhHY0RPWDRvOFZmT0QtR3ZSeDVoZWp1dDU3RkFPOUJkMkctNnlwSVF5dERNR0JRUVVJcG9Jcno0NmJvS3BWSUI5R2syV3B3cHc?oc=5",
+      "source": "BigGo Finance",
+      "published_at": "2026-12-22T13:58:58+00:00",
+      "first_seen": "2026-12-23T07:48:30.197831+00:00",
       "score": 85,
-      "summary": "The Packaging Federation is lobbying the UK government to simplify complex packaging regulations and align environmental policy with industrial growth strategies for 2027.",
-      "angle": "Highlights critical regulatory uncertainty and potential policy shifts regarding EPR and recycling standards affecting UK packaging manufacturers.",
-      "discovered_via": "Sector RSS"
+      "summary": "Market analyst Citrini predicts 2027 will be a year of discernment, marked by an AI infrastructure retreat, cheaper storage costs, and the rise of sovereign AI.",
+      "angle": "Highlights shifting market priorities towards sovereign AI and infrastructure efficiency, impacting long-term strategic planning for sovereign AI providers.",
+      "discovered_via": "Google News RSS"
     },
     {
       "id": "0bfa1e794d6c66af",
@@ -725,20 +739,6 @@
       "summary": "London-based startup Assuric has raised £2m to expand its agentic compliance platform, which automates evidence-gathering and record-keeping for healthcare software and AI medical devices.",
       "angle": "Demonstrates growing demand for automated, agentic compliance solutions to manage regulatory safety cases in high-stakes AI environments.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "5723cb43b31d5fdf",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "Datanix and Science & Technology Park, Pune Sign MoU for Sovereign AI Infrastructure Across Urban and Rural India - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbkdvb3dmQUhWeHdrcUJYa1g1NkxXazJyR0V3MFpEVWRUU3BqYmo2cUNXN3hKUlh2SXh3VktrOVVkUmlMcktTMW9Eb2JJUHVIWDZvUDdUM3RVSkxROFgzaWhGTGc5VWtHMVd0VVAyMFhnenN1dDNQbVBJZGdiRnpmV0hxeEtlT1BMdTBiOW9mclVVZGtPR2dqYlcyYVFVQ3V1UkxtRE1tQmZ1dEtKeTVNYW5zNmU5Ni1DdS1lV0lXNG9pQktSekV2ejBzaHFOZFN1V3NYcHExQ3pMbEtyZjlRWk5ydUVwdVdCVVlSNUMzYzZBS0h2bWIwSWVsY0R6LWNBbGdLMlZJYzF1VmJDNk1wU29rTUhkUUNkTnc?oc=5",
-      "source": "Business Insider",
-      "published_at": "2026-12-19T12:34:00+00:00",
-      "first_seen": "2026-12-20T07:48:54.526085+00:00",
-      "score": 65,
-      "summary": "Datanix and the Science & Technology Park, Pune have signed a Memorandum of Understanding to develop sovereign AI infrastructure across urban and rural India.",
-      "angle": "Highlights growing international momentum and government-backed partnerships in the deployment of sovereign AI infrastructure.",
-      "discovered_via": "Google News RSS"
     },
     {
       "id": "91f6dd54f994b3b7",
@@ -1027,12 +1027,12 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 91,
-    "queued_candidates": 139,
-    "llm_requests_attempted": 89,
-    "llm_requests_succeeded": 88,
+    "providers_succeeded": 87,
+    "queued_candidates": 135,
+    "llm_requests_attempted": 71,
+    "llm_requests_succeeded": 71,
     "dropped_no_valid_date": 26,
-    "dropped_thin_page": 24,
+    "dropped_thin_page": 28,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 3,
     "carried_forward": 6
