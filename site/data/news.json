@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T07:48:30.197831+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on two sector updates, as there is no news to report from Petainer or Whitespace.",
+  "generated_at": "2026-12-24T07:49:19.834633+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on four sector updates, as there is no specific news to report from Future Maintenance Technologies, Petainer, Swytch, or UOE.",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-23T07:48:30.197831+00:00",
+  "last_digest_sent_at": "2026-12-24T07:49:19.834633+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -573,6 +573,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "b9b5f17e44b0a647",
+      "company": "Swytch",
+      "industry": "E-bikes and micromobility",
+      "title": "New Tesla Model Y and Model 3 in Europe are now V2L-capable",
+      "url": "https://www.electrive.com/2026/12/23/new-tesla-model-y-and-model-3-are-now-v2l-capable/",
+      "source": "electrive.com",
+      "published_at": "2026-12-23T13:19:15+00:00",
+      "first_seen": "2026-12-24T07:49:19.834633+00:00",
+      "score": 65,
+      "summary": "Tesla is introducing V2L bidirectional charging for new Model 3 and Model Y vehicles in Europe, allowing owners to power external devices like e-bikes using the car battery.",
+      "angle": "Increased V2L capability in mass-market EVs creates new charging infrastructure and convenience opportunities for e-bike users.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "bc7416e568695de7",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -601,20 +615,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "ae555425111bf0f3",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "Dürr and UniverCell test dry coating for battery cells",
-      "url": "https://www.electrive.com/2026/12/18/durr-and-univercell-test-dry-coating-for-battery-cells/",
-      "source": "electrive.com",
-      "published_at": "2026-12-18T14:00:00+00:00",
-      "first_seen": "2026-12-18T15:07:57.640940+00:00",
-      "score": 65,
-      "summary": "Dürr and UniverCell have partnered to test dry electrode coating technology, which aims to reduce energy consumption and plant space requirements compared to traditional wet coating processes.",
-      "angle": "Advancements in dry battery coating could lower production costs and improve sustainability for future e-bike battery supply chains.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "8c56c2c3c863fd4f",
       "company": "Molinare",
       "industry": "TV and film post-production",
@@ -629,17 +629,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "025cdf41ee5e0868",
+      "id": "b686671ed5d3b770",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
       "title": "Exchange for Change appoints Smiths News and Biffa for DRS collections",
-      "url": "https://www.packagingnews.co.uk/news/retailers/retailers-brands/exchange-for-change-appoints-smiths-news-and-biffa-for-drs-collections-22-12-2026",
+      "url": "https://www.packagingnews.co.uk/news/retailers/retailers-brands/exchange-for-change-appoints-smiths-news-and-biffa-for-drs-collections-23-12-2026",
       "source": "packagingnews.co.uk",
-      "published_at": "2026-12-22T15:29:33+00:00",
-      "first_seen": "2026-12-23T07:48:30.197831+00:00",
+      "published_at": "2026-12-23T08:29:33+00:00",
+      "first_seen": "2026-12-24T07:49:19.834633+00:00",
       "score": 90,
-      "summary": "Exchange for Change has appointed Smiths News and Biffa to manage logistics for the UK Deposit Return Scheme, launching on 1 October 2027.",
-      "angle": "Operational clarity on UK DRS collection logistics impacts packaging supply chain requirements and regulatory compliance for beverage containers.",
+      "summary": "Exchange for Change has appointed Smiths News and Biffa to manage logistics and collections for the UK Deposit Return Scheme, launching on 1 October 2027.",
+      "angle": "Operational infrastructure for the UK's upcoming DRS is being finalised, impacting packaging recovery and circular economy requirements.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -741,6 +741,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "89152a25c9b39ffb",
+      "company": "UOE",
+      "industry": "UK stationery and Post Office retail",
+      "title": "Fed calls for greater engagement with small shops in letter to DRS operator",
+      "url": "https://www.talkingretail.com/featured/fed-calls-for-greater-engagement-with-small-shops-in-letter-to-drs-operator-23-12-2026/",
+      "source": "talkingretail.com",
+      "published_at": "2026-12-23T11:54:06+00:00",
+      "first_seen": "2026-12-24T07:49:19.834633+00:00",
+      "score": 85,
+      "summary": "The Federation of Independent Retailers has expressed concerns regarding the Deposit Return Scheme's rollout, citing widespread uncertainty and low registration rates among small retailers ahead of the October launch.",
+      "angle": "Highlights operational risks and regulatory uncertainty for independent retailers preparing for the upcoming Deposit Return Scheme implementation.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "91f6dd54f994b3b7",
       "company": "UOE",
       "industry": "UK stationery and Post Office retail",
@@ -780,20 +794,6 @@
       "score": 85,
       "summary": "New regulations effective 1 January require retailers in England and Wales to verify age using specific physical or government-certified digital identity documents for tobacco sales.",
       "angle": "Essential operational compliance update for retail staff managing age-restricted sales and identity verification processes.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "aface8825e18f710",
-      "company": "UOE",
-      "industry": "UK stationery and Post Office retail",
-      "title": "Timely reminder on ‘generational’ smoking ban as start date nears",
-      "url": "https://www.talkingretail.com/news/industry-news/timely-reminder-on-generational-smoking-ban-as-start-date-nears-17-12-2026/",
-      "source": "talkingretail.com",
-      "published_at": "2026-12-17T13:12:49+00:00",
-      "first_seen": "2026-12-17T15:07:52.779107+00:00",
-      "score": 85,
-      "summary": "New legislation effective 1 January 2027 prohibits tobacco sales to anyone born on or after 1 January 2009, requiring retailers to update age-verification systems and signage.",
-      "angle": "Regulatory compliance update for retailers selling tobacco products, necessitating staff training and point-of-sale system adjustments.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -965,6 +965,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "ec3e3b07d9cde5c7",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations",
+      "url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
+      "source": "roboticsandautomationnews.com",
+      "published_at": "2026-12-23T15:51:04+00:00",
+      "first_seen": "2026-12-24T07:49:19.834633+00:00",
+      "score": 90,
+      "summary": "The European Commission has adopted 800 harmonized machinery standards to support compliance with the new Machinery Regulation (EU) 2023/1230, effective from January 20, 2027.",
+      "angle": "New regulatory standards for AI-powered safety functions and cybersecurity directly impact autonomous inspection robot development and market compliance.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "63f16761a81be917",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
@@ -1005,20 +1019,6 @@
       "summary": "Australian industrial robotics firm Nexxis raised A$10.5 million to expand its international presence and develop robots capable of performing maintenance tasks alongside data collection.",
       "angle": "Highlights increasing market competition and the industry-wide shift from pure inspection to autonomous maintenance and repair capabilities.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "ae352f69fe474291",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Tasq CEO identifies five trends in robot training and physical AI for 2027",
-      "url": "https://roboticsandautomationnews.com/2026/12/19/tasq-ceo-identifies-five-trends-in-robot-training-and-physical-ai-for-2027/109072/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-19T22:52:31+00:00",
-      "first_seen": "2026-12-20T07:48:54.526085+00:00",
-      "score": 85,
-      "summary": "Tasq CEO Yoav Ziv identifies five trends for 2027, including the shift toward high-quality operational data, sensory integration, and expert-led training for physical AI systems in commercial environments.",
-      "angle": "Highlights critical shifts in training methodologies and data requirements for deploying autonomous robots in complex, real-world industrial settings.",
-      "discovered_via": "Sector RSS"
     }
   ],
   "run_summary": {
@@ -1027,13 +1027,13 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 11,
     "sector_topups": 0,
-    "providers_succeeded": 87,
-    "queued_candidates": 135,
-    "llm_requests_attempted": 71,
-    "llm_requests_succeeded": 71,
+    "providers_succeeded": 84,
+    "queued_candidates": 139,
+    "llm_requests_attempted": 78,
+    "llm_requests_succeeded": 77,
     "dropped_no_valid_date": 26,
-    "dropped_thin_page": 28,
-    "dropped_not_about_company": 0,
+    "dropped_thin_page": 29,
+    "dropped_not_about_company": 2,
     "skipped_recently_evaluated": 3,
     "carried_forward": 6
   }
