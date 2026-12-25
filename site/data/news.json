@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T07:49:19.834633+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on four sector updates, as there is no specific news to report from Future Maintenance Technologies, Petainer, Swytch, or UOE.",
+  "generated_at": "2026-12-25T15:08:17.782651+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on seven sector updates, as there is no news to report from the portfolio this morning.",
   "archive_story_count": 26,
   "last_digest_sent_at": "2026-12-24T07:49:19.834633+00:00",
   "companies": [
@@ -49,7 +49,7 @@
       "website": "https://www.swytchbike.com/",
       "newsroom_url": "https://www.swytchbike.com/blog/",
       "story_count": 0,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Swytch+Bike%22+OR+%22Swytch+e-bike%22+OR+%22Swytch+Technology%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Swytch+Bike%22+OR+%22Swytch+e-bike%22+OR+%22Swytch+Technology%22&tbm=nws",
@@ -68,7 +68,7 @@
       "website": "https://molinare.co.uk/",
       "newsroom_url": "https://molinare.co.uk/news/",
       "story_count": 1,
-      "sector_count": 1,
+      "sector_count": 0,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Molinare%22+OR+%22Molinare+TV+%26+Film%22+OR+%22Notorious+DIT%22&tbm=nws",
@@ -489,17 +489,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "0ea6ddceea1224d9",
+      "id": "b4ad8d7d14ec9506",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
-      "title": "Paxon: Here we see the real impact of AI",
-      "url": "https://postandparcel.info/163558/news/e-commerce/paxon-here-we-see-the-real-impact-of-ai/",
+      "title": "UPS adds reach and capacity with 20 Boeing 777 aircraft to accelerate customer growth",
+      "url": "https://postandparcel.info/163596/news/e-commerce/ups-adds-reach-and-capacity-with-20-boeing-777-aircraft-to-accelerate-customer-growth/",
       "source": "postandparcel.info",
-      "published_at": "2026-12-15T14:14:52+00:00",
-      "first_seen": "2026-12-22T07:48:37.290232+00:00",
-      "score": 75,
-      "summary": "Logistics firm Paxon is expanding its fleet of AI-powered picking robots to ten units across Europe, including the UK, to optimise e-commerce fulfilment operations.",
-      "angle": "Demonstrates the practical application and scaling of AI-driven automation in warehouse fulfilment and order processing.",
+      "published_at": "2026-12-18T02:10:33+00:00",
+      "first_seen": "2026-12-25T15:08:17.782651+00:00",
+      "score": 65,
+      "summary": "UPS is expanding its global air fleet by ordering 20 Boeing 777 freighters to increase long-range cargo capacity and support international trade growth.",
+      "angle": "Highlights major global competitors increasing long-haul capacity, potentially impacting international shipping rates and market supply chain dynamics.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -559,20 +559,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "4560929c4d43a0e2",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "EU Parliament: Committees refine ‘Made In Europe’ rules",
-      "url": "https://www.electrive.com/2026/12/15/eu-parliament-committees-refine-made-in-europe-rules/",
-      "source": "electrive.com",
-      "published_at": "2026-12-15T10:30:00+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
-      "score": 85,
-      "summary": "EU Parliament committees have voted to include the UK in the geographic scope for 'Made in Europe' automotive regulations, potentially granting UK companies access to EU subsidies and procurement.",
-      "angle": "Provides critical regulatory clarity for UK-based manufacturers regarding eligibility for EU state funding and public procurement programmes.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "b9b5f17e44b0a647",
       "company": "Swytch",
       "industry": "E-bikes and micromobility",
@@ -615,20 +601,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "8c56c2c3c863fd4f",
-      "company": "Molinare",
-      "industry": "TV and film post-production",
-      "title": "Inside the Storm: Creating the Soundscape for Never Stop Chasing Doc",
-      "url": "https://postperspective.com/inside-the-storm-creating-soundscape-for-never-stop-chasing/",
-      "source": "postperspective.com",
-      "published_at": "2026-12-14T16:25:49+00:00",
-      "first_seen": "2026-12-16T07:48:55.906567+00:00",
-      "score": 75,
-      "summary": "The sound team for the documentary Never Stop Chasing utilized advanced mixing techniques and AI-driven restoration tools to create an immersive, cinematic experience from raw, non-standard field recordings.",
-      "angle": "Highlights evolving workflows for managing complex, multi-source documentary audio and the strategic use of AI restoration tools.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "b686671ed5d3b770",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -657,31 +629,31 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "dfe2c1b34fc3b0f0",
+      "id": "8d46f3b8f71e6c62",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
-      "title": "FPA opposes acceleration of red-rated pEPR fee multipliers",
-      "url": "https://www.packagingnews.co.uk/news/markets/foodservice/fpa-opposes-acceleration-of-red-rated-pepr-fee-multipliers-21-12-2026",
+      "title": "Government confirms next phase of PRN and PERN reforms",
+      "url": "https://www.packagingnews.co.uk/news/government-confirms-next-phase-of-prn-and-pern-reforms-24-12-2026",
       "source": "packagingnews.co.uk",
-      "published_at": "2026-12-21T12:30:08+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
+      "published_at": "2026-12-24T11:25:20+00:00",
+      "first_seen": "2026-12-25T15:08:17.782651+00:00",
       "score": 85,
-      "summary": "The Foodservice Packaging Association is opposing PackUK’s proposal to accelerate fee modulation multipliers for red-rated packaging, citing insufficient lead times for necessary technical and production adjustments.",
-      "angle": "Regulatory changes to pEPR fee structures directly impact cost structures and material selection strategies for packaging manufacturers.",
+      "summary": "The UK government is reforming the PRN and PERN system to improve market transparency, increase regulatory oversight, and mandate registration for packaging waste brokers by 2028.",
+      "angle": "Regulatory changes to packaging waste compliance systems directly impact operational costs and reporting requirements for PET manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "85c4e169eaf2ce9d",
+      "id": "1f7437d6ce4cd8e2",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
-      "title": "Europe becomes net importer of plastics as production falls below demand",
-      "url": "https://www.packagingnews.co.uk/news/waste-management/europe-becomes-net-importer-of-plastics-as-production-falls-below-demand-21-12-2026",
+      "title": "European Commission mulls single-use plastic packaging restrictions",
+      "url": "https://www.packagingnews.co.uk/top-story/european-commission-mulls-single-use-plastic-packaging-restrictions-24-12-2026",
       "source": "packagingnews.co.uk",
-      "published_at": "2026-12-21T12:20:08+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
+      "published_at": "2026-12-24T10:04:49+00:00",
+      "first_seen": "2026-12-25T15:08:17.782651+00:00",
       "score": 85,
-      "summary": "Europe became a net importer of plastics in 2025 as production fell to 52.1 million tonnes, trailing consumption by 0.5 million tonnes due to high operating costs.",
-      "angle": "Highlights supply chain risks and the urgent need for recycled content to mitigate reliance on imported virgin plastics.",
+      "summary": "The European Commission has launched a call for evidence regarding potential restrictions on single-use plastic packaging under the Packaging and Packaging Waste Regulation.",
+      "angle": "Regulatory shifts regarding single-use plastics directly impact the operational landscape and compliance requirements for PET packaging manufacturers.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -727,18 +699,18 @@
       "discovered_via": "Google News RSS"
     },
     {
-      "id": "f9d86ba24d7cf2c9",
+      "id": "3f50956294b7fe6a",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
-      "title": "Healthtech compliance startup Assuric raises £2m seed round",
-      "url": "https://www.uktech.news/tech-hubs/london/healthtech-compliance-startup-assuric-raises-2m-seed-round-20261214",
-      "source": "uktech.news",
-      "published_at": "2026-12-14T18:27:27+00:00",
-      "first_seen": "2026-12-15T07:48:56.091484+00:00",
+      "title": "Tatung Group Makes Another AI Move: QunYao Digital Partners with APMIC to Enter County and City Government Sovereign AI Market - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4waGlhMzNPMDVoSy1CX1ZVNm53bGtTTmR3U3pZWUt3VHY5N3RheGVpQzBjSmxQNnNpNjVXc3ZKcTA3cF8tM0pWUEw3TEhNNC1yYm9RUDJaOHVRTmEzcDY4dW8wTGhvTTBTV2NZLThZcHA1VzdGTHc?oc=5",
+      "source": "BigGo Finance",
+      "published_at": "2026-12-24T09:05:00+00:00",
+      "first_seen": "2026-12-25T15:08:17.782651+00:00",
       "score": 75,
-      "summary": "London-based startup Assuric has raised £2m to expand its agentic compliance platform, which automates evidence-gathering and record-keeping for healthcare software and AI medical devices.",
-      "angle": "Demonstrates growing demand for automated, agentic compliance solutions to manage regulatory safety cases in high-stakes AI environments.",
-      "discovered_via": "Sector RSS"
+      "summary": "Tatung Group subsidiary QunYao Digital has partnered with APMIC to provide sovereign AI solutions for county and city government markets.",
+      "angle": "Demonstrates growing international demand for localised sovereign AI infrastructure within public sector government frameworks.",
+      "discovered_via": "Google News RSS"
     },
     {
       "id": "89152a25c9b39ffb",
@@ -797,20 +769,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "979d9db769e15e11",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "The Year of the Higher Ed Cyber Hack",
-      "url": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/12/14/2026-year-higher-ed-cyber-hack",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "first_seen": "2026-12-14T15:07:53.584940+00:00",
-      "score": 90,
-      "summary": "Ransomware attacks on higher education institutions surged 88 percent between the second and third quarters of 2026, with hackers increasingly targeting major education technology platforms.",
-      "angle": "Highlights systemic cybersecurity risks for edtech providers and the growing necessity for robust data protection and vendor audits.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "f0459025e2b97bd1",
       "company": "McGraw Hill",
       "industry": "Education publishing and edtech",
@@ -850,6 +808,20 @@
       "score": 85,
       "summary": "The U.S. Department of Education has begun approving short-term, high-quality workforce training programs for federal Pell Grant funding, aiming to increase access to in-demand skills.",
       "angle": "Represents a significant shift in federal funding policy for short-term, skills-based education and credentialing programmes.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "745ac849eb48e536",
+      "company": "McGraw Hill",
+      "industry": "Education publishing and edtech",
+      "title": "ED Restricts APA Accreditation Arm",
+      "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
+      "source": "insidehighered.com",
+      "published_at": "2026-12-23T22:00:00+00:00",
+      "first_seen": "2026-12-25T15:08:17.782651+00:00",
+      "score": 75,
+      "summary": "The Department of Education has restricted the American Psychological Association’s accreditation arm, citing failures to address antisemitism and requiring quarterly compliance reporting.",
+      "angle": "Signals increased federal scrutiny and regulatory pressure on programmatic accreditors, impacting higher education standards and institutional compliance requirements.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -909,17 +881,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "5fcfd4907709cf94",
+      "id": "1cdba137725d9df5",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
-      "title": "Project starts halve amid stalled housing market, says Glenigan",
-      "url": "https://www.constructionnews.co.uk/sections/data/project-starts-halve-amid-stalled-housing-market-says-glenigan-15-12-2026/",
+      "title": "News review 2026: Falling workloads and rising costs",
+      "url": "https://www.constructionnews.co.uk/sections/long-reads/news-review-2026-a-year-of-falling-workloads-and-rising-costs-24-12-2026/",
       "source": "constructionnews.co.uk",
-      "published_at": "2026-12-15T12:45:18+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
-      "score": 90,
-      "summary": "Construction project starts in the UK halved year-on-year in the three months to November, driven primarily by a significant downturn in the housebuilding sector.",
-      "angle": "Signals a sharp decline in demand for residential construction products and glazing solutions across the UK market.",
+      "published_at": "2026-12-24T09:00:51+00:00",
+      "first_seen": "2026-12-25T15:08:17.782651+00:00",
+      "score": 85,
+      "summary": "UK construction project starts declined by 13 per cent in 2026, with workloads contracting monthly as the industry faced high costs, insolvencies, and significant political and economic instability.",
+      "angle": "Highlights severe market contraction, rising insolvency risks, and regulatory cost pressures impacting the broader construction supply chain.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -951,17 +923,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "36d5cad3611efe9b",
+      "id": "91a78ed972056ecf",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
-      "title": "Arcadis cuts inflation forecasts with construction ‘left behind’",
-      "url": "https://www.constructionnews.co.uk/sections/data/arcadis-cuts-inflation-forecasts-with-construction-left-behind-15-12-2026/",
+      "title": "GMI profit jumps 128% as margin nearly doubles",
+      "url": "https://www.constructionnews.co.uk/financial/gmi-profit-jumps-128-as-margin-nearly-doubles-23-12-2026/",
       "source": "constructionnews.co.uk",
-      "published_at": "2026-12-15T12:45:00+00:00",
-      "first_seen": "2026-12-15T15:07:53.508396+00:00",
-      "score": 85,
-      "summary": "Arcadis has lowered its construction tender-price inflation forecasts for 2026 and 2027, citing a two-speed market where general construction output is falling while infrastructure remains strong.",
-      "angle": "Provides critical macroeconomic context on pricing pressures, market demand, and sector-specific divergence for UK construction planning.",
+      "published_at": "2026-12-23T10:01:22+00:00",
+      "first_seen": "2026-12-25T15:08:17.782651+00:00",
+      "score": 65,
+      "summary": "GMI Construction Holdings reported a 128 per cent increase in pre-tax profit, with margins rising from 1.2 per cent to 2.3 per cent.",
+      "angle": "Provides insight into the financial health and margin recovery trends among major UK construction contractors.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -1025,16 +997,16 @@
     "companies_checked": 13,
     "companies_enriched": [],
     "companies_with_stories": 4,
-    "companies_with_sector_news": 11,
+    "companies_with_sector_news": 10,
     "sector_topups": 0,
-    "providers_succeeded": 84,
-    "queued_candidates": 139,
-    "llm_requests_attempted": 78,
-    "llm_requests_succeeded": 77,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 29,
-    "dropped_not_about_company": 2,
-    "skipped_recently_evaluated": 3,
+    "providers_succeeded": 87,
+    "queued_candidates": 138,
+    "llm_requests_attempted": 81,
+    "llm_requests_succeeded": 81,
+    "dropped_no_valid_date": 25,
+    "dropped_thin_page": 31,
+    "dropped_not_about_company": 1,
+    "skipped_recently_evaluated": 0,
     "carried_forward": 6
   }
 }
