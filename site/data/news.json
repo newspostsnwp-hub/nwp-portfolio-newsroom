@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T15:08:17.782651+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on seven sector updates, as there is no news to report from the portfolio this morning.",
+  "generated_at": "2026-12-26T07:49:21.004831+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses on a single sector update, as there are no new developments from our portfolio companies to report.",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-24T07:49:19.834633+00:00",
+  "last_digest_sent_at": "2026-12-26T07:49:21.004831+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -11,7 +11,7 @@
       "website": "https://thedeliverygroup.co.uk/",
       "newsroom_url": "https://thedeliverygroup.co.uk/news/",
       "story_count": 2,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22The+Delivery+Group%22+OR+%22Secured+Mail%22+OR+%22CMS+Network%22+OR+%22OnePost%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22The+Delivery+Group%22+OR+%22Secured+Mail%22+OR+%22CMS+Network%22+OR+%22OnePost%22&tbm=nws",
@@ -475,20 +475,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "1d781276d484acc6",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "Tesco: Customers are looking for convenience in many different ways",
-      "url": "https://postandparcel.info/163572/news/e-commerce/tesco-customers-are-looking-for-convenience-in-many-different-ways/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-16T05:42:46+00:00",
-      "first_seen": "2026-12-17T07:48:55.247541+00:00",
-      "score": 75,
-      "summary": "Tesco is partnering with Wing to trial drone delivery for small, urgent grocery orders in Chorley, focusing on operational performance and customer demand for rapid convenience.",
-      "angle": "Highlights emerging last-mile delivery technology and potential shifts in consumer expectations for rapid, small-parcel logistics.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "b4ad8d7d14ec9506",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -895,6 +881,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "c649b68368f9e6ed",
+      "company": "Roof-Maker",
+      "industry": "UK construction products and glazing",
+      "title": "2027 Preview: can UK construction turn growth into delivery?",
+      "url": "https://www.constructionnews.co.uk/sections/long-reads/2027-preview-can-uk-construction-turn-growth-into-delivery-23-12-2026/",
+      "source": "constructionnews.co.uk",
+      "published_at": "2026-12-23T09:05:28+00:00",
+      "first_seen": "2026-12-26T07:49:21.004831+00:00",
+      "score": 85,
+      "summary": "The Construction Products Association forecasts 0.4% output growth for 2027, with recovery remaining selective due to ongoing viability challenges, rising costs, and persistent supply-chain and skills shortages.",
+      "angle": "Highlights market viability risks, supply-chain constraints, and specific growth sectors relevant to construction product demand.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "dcdb45e3a72972e5",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
@@ -920,20 +920,6 @@
       "score": 85,
       "summary": "The proposed Commercial Payments Bill, expected in 2027, aims to abolish construction retentions, potentially shifting payment structures toward milestone-based models and alternative security requirements like performance bonds.",
       "angle": "Changes to payment practices and contract security will impact cash flow management and project delivery terms for manufacturers.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "91a78ed972056ecf",
-      "company": "Roof-Maker",
-      "industry": "UK construction products and glazing",
-      "title": "GMI profit jumps 128% as margin nearly doubles",
-      "url": "https://www.constructionnews.co.uk/financial/gmi-profit-jumps-128-as-margin-nearly-doubles-23-12-2026/",
-      "source": "constructionnews.co.uk",
-      "published_at": "2026-12-23T10:01:22+00:00",
-      "first_seen": "2026-12-25T15:08:17.782651+00:00",
-      "score": 65,
-      "summary": "GMI Construction Holdings reported a 128 per cent increase in pre-tax profit, with margins rising from 1.2 per cent to 2.3 per cent.",
-      "angle": "Provides insight into the financial health and margin recovery trends among major UK construction contractors.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -999,14 +985,14 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 10,
     "sector_topups": 0,
-    "providers_succeeded": 87,
-    "queued_candidates": 138,
-    "llm_requests_attempted": 81,
-    "llm_requests_succeeded": 81,
-    "dropped_no_valid_date": 25,
+    "providers_succeeded": 85,
+    "queued_candidates": 129,
+    "llm_requests_attempted": 71,
+    "llm_requests_succeeded": 70,
+    "dropped_no_valid_date": 26,
     "dropped_thin_page": 31,
     "dropped_not_about_company": 1,
-    "skipped_recently_evaluated": 0,
+    "skipped_recently_evaluated": 3,
     "carried_forward": 6
   }
 }
