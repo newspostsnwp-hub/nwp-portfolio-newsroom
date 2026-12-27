@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T07:49:21.004831+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses on a single sector update, as there are no new developments from our portfolio companies to report.",
+  "generated_at": "2026-12-27T07:49:18.032279+00:00",
+  "digest_intro": "",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-26T07:49:21.004831+00:00",
+  "last_digest_sent_at": "2026-12-27T07:49:18.032279+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -11,7 +11,7 @@
       "website": "https://thedeliverygroup.co.uk/",
       "newsroom_url": "https://thedeliverygroup.co.uk/news/",
       "story_count": 2,
-      "sector_count": 3,
+      "sector_count": 2,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22The+Delivery+Group%22+OR+%22Secured+Mail%22+OR+%22CMS+Network%22+OR+%22OnePost%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22The+Delivery+Group%22+OR+%22Secured+Mail%22+OR+%22CMS+Network%22+OR+%22OnePost%22&tbm=nws",
@@ -125,7 +125,7 @@
       "website": "https://www.white.space/",
       "newsroom_url": "https://www.white.space/insights",
       "story_count": 0,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Whitespace+sovereign+AI%22+OR+%22CollectiveOS%22+OR+%22Collective+by+Whitespace%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Whitespace+sovereign+AI%22+OR+%22CollectiveOS%22+OR+%22Collective+by+Whitespace%22&tbm=nws",
@@ -447,20 +447,6 @@
   ],
   "sector_stories": [
     {
-      "id": "91060b4c3174f5fb",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "Investigation into fraud at Evri",
-      "url": "https://postandparcel.info/163569/news/e-commerce/investigation-into-fraud-at-evri/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-16T15:41:15+00:00",
-      "first_seen": "2026-12-17T07:48:55.247541+00:00",
-      "score": 85,
-      "summary": "The Serious Fraud Office is investigating Evri for allegedly mis-categorising parcel weights to inflate revenue and underpay couriers, marking the first probe under the Economic Crime and Corporate Transparency Act.",
-      "angle": "Highlights increased regulatory scrutiny on corporate fraud prevention procedures and operational compliance within the UK parcel delivery sector.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "7ebc379cc5efea93",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -669,20 +655,6 @@
       "summary": "The rise of interconnected agentic AI systems necessitates advanced continuous monitoring and comprehensive record-keeping to detect rogue behavior and ensure compliance with evolving safety standards.",
       "angle": "Highlights the critical need for robust, real-time monitoring infrastructure as sovereign and enterprise AI agents become increasingly interconnected.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "81e3d7598bcc3f4c",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "Hitachi and Sakana AI form strategic alliance in cybersecurity and sovereign AI to advance the safe deployment of Physical AI - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNenlDM0VnOTBicE5oUFRhMDJ5Xzl2RFhycXJPOGhrcmZhN2Rla0R6WHIybjRwVHliQU91Rjg4cXZwZld0OExyTWxEQ19wN05Jb1JKRlFCaG55U1o0SGc1cWYwNVJUT1BmUGVoc1BtaVo0Sng3NkdHTWdidE1IWWRteEU1OFJ5SU9zZnJRUXZkOTN5N0J4ZV9EaVByM0x1dVpGRU53WnhJTFJFVm92Ui1aeFdPSTI5MWNwd1lNUWg0Z3BEQUd2RmNZR1lSUWdXX2FzQkJpMUtaQkRFMk5BNXEyTS0wcFFMQmVmTjQ0blQ0a05KY1RoTEtrOFpheGIyZkVYR0RaZVRfT3NtQUdPbEUtdzdaLXVJTHFNR1ZKRERISmRrQW9RSEgweg?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-16T21:55:35+00:00",
-      "first_seen": "2026-12-17T07:48:55.247541+00:00",
-      "score": 85,
-      "summary": "Hitachi and Sakana AI have established a strategic alliance focused on cybersecurity and sovereign AI to support the safe deployment of Physical AI.",
-      "angle": "Highlights growing industrial demand for secure, sovereign AI frameworks and the integration of AI into physical infrastructure.",
-      "discovered_via": "Google News RSS"
     },
     {
       "id": "3f50956294b7fe6a",
@@ -986,12 +958,12 @@
     "companies_with_sector_news": 10,
     "sector_topups": 0,
     "providers_succeeded": 85,
-    "queued_candidates": 129,
-    "llm_requests_attempted": 71,
-    "llm_requests_succeeded": 70,
-    "dropped_no_valid_date": 26,
+    "queued_candidates": 126,
+    "llm_requests_attempted": 70,
+    "llm_requests_succeeded": 69,
+    "dropped_no_valid_date": 25,
     "dropped_thin_page": 31,
-    "dropped_not_about_company": 1,
+    "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 3,
     "carried_forward": 6
   }
