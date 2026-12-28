@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T15:08:16.423939+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on six sector-related updates, as there is no specific news to report from McGraw Hill, Roof-Maker, The Delivery Group, or Whitespace.",
+  "generated_at": "2026-12-28T07:48:50.983894+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on two sector-related items, with no specific updates from Clearway Group or The Delivery Group.",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-27T07:49:18.032279+00:00",
+  "last_digest_sent_at": "2026-12-28T07:48:50.983894+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -11,7 +11,7 @@
       "website": "https://thedeliverygroup.co.uk/",
       "newsroom_url": "https://thedeliverygroup.co.uk/news/",
       "story_count": 2,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22The+Delivery+Group%22+OR+%22Secured+Mail%22+OR+%22CMS+Network%22+OR+%22OnePost%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22The+Delivery+Group%22+OR+%22Secured+Mail%22+OR+%22CMS+Network%22+OR+%22OnePost%22&tbm=nws",
@@ -447,18 +447,18 @@
   ],
   "sector_stories": [
     {
-      "id": "7ebc379cc5efea93",
+      "id": "1d3a4e62b0623a37",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
-      "title": "CILT: Transport planning must consider the movement of goods as well as people.",
-      "url": "https://postandparcel.info/163583/news/e-commerce/cilt-transport-planning-must-consider-the-movement-of-goods-as-well-as-people/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-18T03:28:19+00:00",
-      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "title": "Union demands urgent government action to save Royal Mail",
+      "url": "https://www.witneygazette.co.uk/news/26833688.union-demands-urgent-government-action-save-royal-mail/",
+      "source": "witneygazette.co.uk",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "first_seen": "2026-12-28T07:48:50.983894+00:00",
       "score": 75,
-      "summary": "The Chartered Institute of Logistics and Transport (CILT) is advocating for freight and logistics to be explicitly integrated into national and local transport planning and infrastructure strategies.",
-      "angle": "Highlights potential policy shifts towards better prioritisation of freight movement within regional and national transport infrastructure development.",
-      "discovered_via": "Sector RSS"
+      "summary": "The Communication Workers Union is calling for urgent government intervention to address Royal Mail's long-term decline, citing poor working conditions and the need for a new strategic vision.",
+      "angle": "Highlights significant operational instability and potential regulatory or structural shifts within the UK's primary postal infrastructure.",
+      "discovered_via": "GDELT"
     },
     {
       "id": "d6cd0c95e2565666",
@@ -489,20 +489,6 @@
       "discovered_via": "GDELT"
     },
     {
-      "id": "b4ad8d7d14ec9506",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "UPS adds reach and capacity with 20 Boeing 777 aircraft to accelerate customer growth",
-      "url": "https://postandparcel.info/163596/news/e-commerce/ups-adds-reach-and-capacity-with-20-boeing-777-aircraft-to-accelerate-customer-growth/",
-      "source": "postandparcel.info",
-      "published_at": "2026-12-18T02:10:33+00:00",
-      "first_seen": "2026-12-25T15:08:17.782651+00:00",
-      "score": 65,
-      "summary": "UPS is expanding its global air fleet by ordering 20 Boeing 777 freighters to increase long-range cargo capacity and support international trade growth.",
-      "angle": "Highlights major global competitors increasing long-haul capacity, potentially impacting international shipping rates and market supply chain dynamics.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "17794642410cd724",
       "company": "Clearway Group",
       "industry": "UK property and site security",
@@ -510,10 +496,10 @@
       "url": "https://securityjournaluk.com/sia-encourages-martyns-law-preparation/",
       "source": "securityjournaluk.com",
       "published_at": "2026-12-18T07:53:44+00:00",
-      "first_seen": "2026-12-18T15:07:57.640940+00:00",
+      "first_seen": "2026-12-28T07:48:50.983894+00:00",
       "score": 95,
       "summary": "The Security Industry Authority has published new guidance and a step-by-step toolkit to help premises prepare for the Terrorism (Protection of Premises) Act 2025, effective Spring 2027.",
-      "angle": "New regulatory requirements for public premises will drive increased demand for professional security assessments and protective measures.",
+      "angle": "New regulatory requirements for public premises will drive increased demand for professional security assessments and compliance services.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -999,12 +985,12 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 10,
     "sector_topups": 0,
-    "providers_succeeded": 87,
-    "queued_candidates": 128,
-    "llm_requests_attempted": 75,
-    "llm_requests_succeeded": 75,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 27,
+    "providers_succeeded": 88,
+    "queued_candidates": 124,
+    "llm_requests_attempted": 24,
+    "llm_requests_succeeded": 23,
+    "dropped_no_valid_date": 25,
+    "dropped_thin_page": 15,
     "dropped_not_about_company": 0,
     "skipped_recently_evaluated": 3,
     "carried_forward": 6
