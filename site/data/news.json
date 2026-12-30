@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T15:07:51.195413+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on nine sector updates, as there is no specific news to report from our portfolio companies.",
+  "generated_at": "2026-12-30T07:49:22.579754+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on four sector updates, as there is no specific news to report from Clearway Group or The Delivery Group.",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-28T07:48:50.983894+00:00",
+  "last_digest_sent_at": "2026-12-30T07:49:22.579754+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -447,6 +447,20 @@
   ],
   "sector_stories": [
     {
+      "id": "d07f0ae3fc81b26f",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "MSP says Royal Mail staff cant keep carrying the burden of a struggling service",
+      "url": "https://www.dailyrecord.co.uk/ayrshire/msp-says-royal-mail-staff-38007655",
+      "source": "dailyrecord.co.uk",
+      "published_at": "2026-12-29T16:30:00+00:00",
+      "first_seen": "2026-12-30T07:49:22.579754+00:00",
+      "score": 75,
+      "summary": "Royal Mail staff are reporting significant pressure from staffing shortages, unmanageable workloads, and pay disparities, leading to concerns over service reliability and employee retention.",
+      "angle": "Highlights ongoing operational instability and labour market challenges within the dominant UK postal incumbent.",
+      "discovered_via": "GDELT"
+    },
+    {
       "id": "1d3a4e62b0623a37",
       "company": "The Delivery Group",
       "industry": "UK parcel and mail delivery",
@@ -458,6 +472,20 @@
       "score": 75,
       "summary": "The Communication Workers Union is calling for urgent government intervention to address Royal Mail's long-term decline, citing poor working conditions and the need for a new strategic vision.",
       "angle": "Highlights significant operational instability and potential regulatory or structural shifts within the UK's primary postal infrastructure.",
+      "discovered_via": "GDELT"
+    },
+    {
+      "id": "099e67f401730685",
+      "company": "The Delivery Group",
+      "industry": "UK parcel and mail delivery",
+      "title": "Jobsworth Labour council bans more than 2 , 500 drivers from using key connection to major road",
+      "url": "https://www.dailymail.com/news/article-16185323/Jobsworth-Labour-council-bans-drivers-using-key-connection.html",
+      "source": "dailymail.com",
+      "published_at": "2026-12-29T20:45:00+00:00",
+      "first_seen": "2026-12-30T07:49:22.579754+00:00",
+      "score": 65,
+      "summary": "Hammersmith and Fulham Council has restricted access to Weltje Road for non-residents, though Royal Mail vehicles remain exempt from the new fines.",
+      "angle": "Increasing local traffic restrictions and LTN schemes impact delivery route planning and operational efficiency for urban logistics.",
       "discovered_via": "GDELT"
     },
     {
@@ -475,32 +503,18 @@
       "discovered_via": "GDELT"
     },
     {
-      "id": "d6cd0c95e2565666",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "Why formal business letters still matter for SMEs",
-      "url": "https://bmmagazine.co.uk/business/formal-business-letter-small-business-admin/",
-      "source": "bmmagazine.co.uk",
-      "published_at": "2026-12-26T23:00:00+00:00",
-      "first_seen": "2026-12-27T15:08:16.423939+00:00",
-      "score": 65,
-      "summary": "The article highlights the enduring importance of physical mail for legal compliance, debt recovery, and contract notices, noting the rise of online print-and-post services for SMEs.",
-      "angle": "Validates demand for physical mail services in B2B contexts, highlighting a niche for digital-to-physical mail integration.",
-      "discovered_via": "GDELT"
-    },
-    {
-      "id": "e9579636b5bba909",
-      "company": "The Delivery Group",
-      "industry": "UK parcel and mail delivery",
-      "title": "Southampton councillors demand action over post delays",
-      "url": "https://www.dailyecho.co.uk/news/26836195.southampton-councillors-demand-action-post-delays/",
-      "source": "dailyecho.co.uk",
-      "published_at": "2026-12-22T06:30:00+00:00",
-      "first_seen": "2026-12-27T15:08:16.423939+00:00",
-      "score": 65,
-      "summary": "Southampton councillors have demanded urgent action from Royal Mail following reports of significant, weeks-long delays in postal deliveries across multiple local wards.",
-      "angle": "Highlights operational instability at the incumbent operator, potentially increasing demand for alternative private sector delivery solutions.",
-      "discovered_via": "GDELT"
+      "id": "6f245b242030848b",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "Operational readiness and security governance",
+      "url": "https://securityjournaluk.com/operational-readiness-security-governance/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-30T07:45:00+00:00",
+      "first_seen": "2026-12-30T07:49:22.579754+00:00",
+      "score": 85,
+      "summary": "The Terrorism (Protection of Premises) Act 2025, or Martyn’s Law, mandates that venue operators shift from passive compliance to active, auditable, and ongoing security risk management.",
+      "angle": "Highlights growing demand for long-term maintenance, lifecycle management, and auditable compliance services for physical security infrastructure.",
+      "discovered_via": "Sector RSS"
     },
     {
       "id": "77e072350b7994e6",
@@ -531,31 +545,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "fd510179e996d3da",
+      "id": "8c43a2b988fdbe90",
       "company": "Clearway Group",
       "industry": "UK property and site security",
-      "title": "Close the perimeter security gap",
-      "url": "https://securityjournaluk.com/close-the-perimeter-security-gap/",
+      "title": "Too much to listen to, too little time to think",
+      "url": "https://securityjournaluk.com/too-much-to-listen-to-little-time-to-think/",
       "source": "securityjournaluk.com",
-      "published_at": "2026-12-21T07:30:00+00:00",
-      "first_seen": "2026-12-21T07:48:53.673731+00:00",
+      "published_at": "2026-12-29T07:42:00+00:00",
+      "first_seen": "2026-12-30T07:49:22.579754+00:00",
       "score": 75,
-      "summary": "Industry experts highlight a 'Security Intent Gap' where perimeter security fails due to poor integration between design, procurement, and installation phases rather than product defects.",
-      "angle": "Highlights the growing demand for early-stage, independent perimeter assurance to prevent costly post-installation security failures.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "15075b69e35bfe15",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "What good HVM project delivery really looks like",
-      "url": "https://securityjournaluk.com/what-good-hvm-project-delivery-looks-like/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-12-28T12:05:00+00:00",
-      "first_seen": "2026-12-29T15:07:51.195413+00:00",
-      "score": 65,
-      "summary": "A senior project manager outlines the importance of comprehensive site surveys, engineering, and installation assurance over simple product procurement for effective hostile vehicle mitigation project delivery.",
-      "angle": "Highlights the shift towards integrated security project management and technical site assessment in the UK physical security sector.",
+      "summary": "Control room operators face increasing information overload, requiring a shift from passive monitoring to proactive decision-making, improved filtering of data, and robust logging of incident management processes.",
+      "angle": "Highlights the operational necessity for advanced control room management and improved incident logging in security service delivery.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -999,13 +999,13 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 10,
     "sector_topups": 0,
-    "providers_succeeded": 90,
-    "queued_candidates": 121,
-    "llm_requests_attempted": 46,
+    "providers_succeeded": 86,
+    "queued_candidates": 98,
+    "llm_requests_attempted": 45,
     "llm_requests_succeeded": 45,
     "dropped_no_valid_date": 26,
-    "dropped_thin_page": 23,
-    "dropped_not_about_company": 1,
+    "dropped_thin_page": 25,
+    "dropped_not_about_company": 2,
     "skipped_recently_evaluated": 3,
     "carried_forward": 6
   }
