@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T07:48:34.969195+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on seven sector updates, as there is no specific news to report from Future Maintenance Technologies, The Delivery Group, UOE, or Whitespace.",
+  "generated_at": "2026-12-31T15:07:57.293935+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on eight sector updates, as there is no specific news to report from our portfolio companies.",
   "archive_story_count": 26,
   "last_digest_sent_at": "2026-12-31T07:48:34.969195+00:00",
   "companies": [
@@ -49,7 +49,7 @@
       "website": "https://www.swytchbike.com/",
       "newsroom_url": "https://www.swytchbike.com/blog/",
       "story_count": 0,
-      "sector_count": 3,
+      "sector_count": 1,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Swytch+Bike%22+OR+%22Swytch+e-bike%22+OR+%22Swytch+Technology%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Swytch+Bike%22+OR+%22Swytch+e-bike%22+OR+%22Swytch+Technology%22&tbm=nws",
@@ -201,7 +201,7 @@
       "website": "https://roof-maker.co.uk/",
       "newsroom_url": "https://roof-maker.co.uk/blog/",
       "story_count": 0,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Roof-Maker+rooflights%22+OR+%22Roofmaker+rooflights%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Roof-Maker+rooflights%22+OR+%22Roofmaker+rooflights%22&tbm=nws",
@@ -573,34 +573,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "bc7416e568695de7",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "EU states postpone decision on reversing combustion engine ban until 2027",
-      "url": "https://www.electrive.com/2026/12/21/eu-states-postpone-decision-on-reversing-combustion-engine-ban-until-2027/",
-      "source": "electrive.com",
-      "published_at": "2026-12-21T13:31:55+00:00",
-      "first_seen": "2026-12-21T15:07:53.735026+00:00",
-      "score": 65,
-      "summary": "EU member states have postponed a vote on reversing the 2035 combustion engine ban and related CO2 reduction targets until 2027 due to a lack of qualified majority support.",
-      "angle": "Regulatory uncertainty regarding the future of internal combustion engines impacts the broader transition toward electrified personal transport solutions.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "90e84d9408512280",
-      "company": "Swytch",
-      "industry": "E-bikes and micromobility",
-      "title": "Social climate plan: Croatia and the Netherlands introduce eMobility funding",
-      "url": "https://www.electrive.com/2026/12/21/social-climate-plan-croatia-and-the-netherlands-introduce-emobility-funding/",
-      "source": "electrive.com",
-      "published_at": "2026-12-21T13:00:00+00:00",
-      "first_seen": "2026-12-21T15:07:53.735026+00:00",
-      "score": 65,
-      "summary": "The European Commission has approved social climate plans for Croatia and the Netherlands, allocating funds to support electric vehicle adoption and reduce transport poverty through 2032.",
-      "angle": "Increased EU-wide subsidies for electric mobility may stimulate broader consumer demand for affordable, sustainable transport alternatives.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "b686671ed5d3b770",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -909,20 +881,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "dcdb45e3a72972e5",
-      "company": "Roof-Maker",
-      "industry": "UK construction products and glazing",
-      "title": "Construction insolvencies rose 16% year on year in November",
-      "url": "https://www.constructionnews.co.uk/financial/administrations/construction-insolvencies-rose-16-year-on-year-in-november-21-12-2026/",
-      "source": "constructionnews.co.uk",
-      "published_at": "2026-12-21T12:45:49+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
-      "score": 85,
-      "summary": "Construction company insolvencies in England and Wales rose by 16 per cent year on year in November, reaching 355 total cases.",
-      "angle": "Indicates heightened financial instability and credit risk within the construction supply chain and broader industry ecosystem.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "91a78ed972056ecf",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
@@ -948,6 +906,20 @@
       "score": 90,
       "summary": "The European Commission has adopted 800 harmonized machinery standards to support compliance with the new Machinery Regulation (EU) 2023/1230, effective from January 20, 2027.",
       "angle": "New regulatory standards for AI-powered safety functions and cybersecurity directly impact autonomous inspection robot development and market compliance.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "963cfd625b444ff0",
+      "company": "Future Maintenance Technologies",
+      "industry": "AI robotics for rail and aviation asset inspection",
+      "title": "In review: 10 stories that encapsulated the global rail sector in 2026",
+      "url": "https://www.railwaygazette.com/news/2026/12/31/these-were-the-best-articles-of-2026-on-railway-gazette-international-according-to-our-editorial-team/",
+      "source": "railwaygazette.com",
+      "published_at": "2026-12-31T09:45:01+00:00",
+      "first_seen": "2026-12-31T15:07:57.293935+00:00",
+      "score": 85,
+      "summary": "Industry experts highlight that advances in condition monitoring data analysis are enabling more proactive management of railway infrastructure.",
+      "angle": "Validates the growing market demand for AI-driven inspection and predictive maintenance technologies in rail infrastructure management.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -977,20 +949,6 @@
       "summary": "Lidar manufacturer Hesai has expanded into 3D world data engines and robotic actuation modules to support the development of physical AI infrastructure.",
       "angle": "Advancements in high-fidelity 3D spatial data and compact, high-torque actuation are critical for autonomous industrial inspection robotics.",
       "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "f530f3d36b3412a9",
-      "company": "Future Maintenance Technologies",
-      "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "AI models still fall short of professional mechanical engineering standards, study finds",
-      "url": "https://roboticsandautomationnews.com/2026/12/21/ai-models-still-fall-short-of-professional-mechanical-engineering-standards-study-finds/109191/",
-      "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-21T20:58:46+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
-      "score": 85,
-      "summary": "A new benchmark study reveals that leading AI models currently lack the professional judgment and reliability required for autonomous industrial mechanical engineering tasks.",
-      "angle": "Highlights critical limitations in AI-driven design and simulation, necessitating human oversight for safety-critical infrastructure inspection technologies.",
-      "discovered_via": "Sector RSS"
     }
   ],
   "run_summary": {
@@ -999,14 +957,14 @@
     "companies_with_stories": 4,
     "companies_with_sector_news": 10,
     "sector_topups": 0,
-    "providers_succeeded": 89,
-    "queued_candidates": 117,
-    "llm_requests_attempted": 64,
-    "llm_requests_succeeded": 64,
-    "dropped_no_valid_date": 28,
-    "dropped_thin_page": 23,
-    "dropped_not_about_company": 2,
-    "skipped_recently_evaluated": 4,
+    "providers_succeeded": 85,
+    "queued_candidates": 100,
+    "llm_requests_attempted": 52,
+    "llm_requests_succeeded": 52,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 22,
+    "dropped_not_about_company": 0,
+    "skipped_recently_evaluated": 1,
     "carried_forward": 6
   }
 }
