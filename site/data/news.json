@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T07:48:33.438751+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on three sector updates, with no specific news to report from Clearway Group, Future Maintenance Technologies, or Whitespace.",
-  "archive_story_count": 26,
+  "generated_at": "2027-01-01T15:07:34.582857+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on seven sector updates, as there is no specific news to report from Clearway Group, Future Maintenance Technologies, Petainer, UOE, or Whitespace.",
+  "archive_story_count": 27,
   "last_digest_sent_at": "2027-01-01T07:48:33.438751+00:00",
   "companies": [
     {
@@ -105,7 +105,7 @@
       "description": "PET packaging manufacturer, known for petainerKeg one-way kegs.",
       "website": "https://www.petainer.com/",
       "newsroom_url": "https://www.petainer.com/insights",
-      "story_count": 1,
+      "story_count": 0,
       "sector_count": 4,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Petainer%22+OR+%22petainerKeg%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,40 +251,9 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 6,
+  "story_count": 5,
   "todays_story_count": 0,
   "stories": [
-    {
-      "id": "c0e7055f454d7fdd",
-      "company": "Petainer",
-      "company_domain": "petainer.com",
-      "industry": "PET and beverage packaging",
-      "title": "Petainer Earns A- CDP Climate Score for 2026",
-      "url": "https://www.petainer.com/insights/news/cdp-scores-2026",
-      "source": "petainer.com",
-      "published_at": "2026-12-02T12:00:00+00:00",
-      "date_estimated": false,
-      "first_seen": "2026-12-05T07:49:16.534940+00:00",
-      "score": 90,
-      "tier": "lead",
-      "recency": "fresh",
-      "story_type": "Update",
-      "summary": "Petainer has achieved an A- rating for Climate Change in the 2026 CDP assessment, marking a significant improvement from their previous B rating.",
-      "why_it_matters": "This improvement demonstrates Petainer's operational progress in decarbonisation and transparency, validating their commitment to science-based targets and sustainable manufacturing practices.",
-      "verified_facts": [
-        "Petainer achieved an A- CDP Climate Change score and a B- Water Security score in 2026.",
-        "Scope 1 and 2 emissions are down 98% against the 2018 baseline.",
-        "100% of energy used in European manufacturing is from renewable sources."
-      ],
-      "warnings": [],
-      "drafts": {
-        "concise": "Petainer has been awarded an A- rating for Climate Change in the 2026 CDP assessment, reflecting a significant year-on-year improvement. This recognition highlights the company's progress in operational transparency and its commitment to science-based targets. Notably, Petainer has reduced Scope 1 and 2 emissions by 98% against its 2018 baseline, supported by the use of 100% renewable energy across its European manufacturing sites. These results underscore the company's ongoing efforts to integrate sustainability into its core packaging operations and value chain. #Sustainability #Packaging #CircularEconomy",
-        "investor": "Petainer continues to demonstrate strong ESG performance, achieving an A- rating for Climate Change in the 2026 CDP assessment. This improvement is underpinned by rigorous data management and operational efficiency, including a 98% reduction in Scope 1 and 2 emissions compared to 2018. By aligning its production with EU regulatory requirements for reuse and increasing the use of recycled content—reaching 38% of resin purchased—Petainer is effectively positioning itself to meet the growing market demand for sustainable packaging solutions. This progress reflects a disciplined approach to long-term value creation and environmental responsibility. #ESG #Investment #SustainableGrowth",
-        "people": "Congratulations to the team at Petainer for their improved 2026 CDP scores, achieving an A- for Climate Change and a B- for Water Security. This milestone is a testament to the hard work of the entire organisation in refining internal reporting and advancing sustainability initiatives. As Sustainability and Development Director Michael Joyes noted, this progress is a vital step toward the company's 2028 goal of an A rating. It is encouraging to see the team's dedication to operational transparency and science-based targets delivering such tangible environmental results. #TeamSuccess #Sustainability #Leadership"
-      },
-      "status": "ready",
-      "discovered_via": "Company newsroom"
-    },
     {
       "id": "8431a49321aa8f18",
       "company": "Molinare",
@@ -587,20 +556,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "1408acafae1af090",
-      "company": "Petainer",
-      "industry": "PET and beverage packaging",
-      "title": "Government rejects watchdog’s call for PET import tariffs",
-      "url": "https://www.packagingnews.co.uk/news/government-rejects-watchdogs-call-for-pet-import-tariffs-22-12-2026",
-      "source": "packagingnews.co.uk",
-      "published_at": "2026-12-22T09:47:32+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
-      "score": 90,
-      "summary": "The UK government has rejected a Trade Remedies Authority recommendation to impose a 65% tariff on PET imports, citing potential cost increases for downstream packaging producers.",
-      "angle": "Maintains lower raw material costs for PET packaging manufacturers by rejecting proposed import duties on virgin PET.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "8d46f3b8f71e6c62",
       "company": "Petainer",
       "industry": "PET and beverage packaging",
@@ -629,6 +584,20 @@
       "discovered_via": "Sector RSS"
     },
     {
+      "id": "2f0a503edbedeb3b",
+      "company": "Petainer",
+      "industry": "PET and beverage packaging",
+      "title": "Government rejects watchdog’s call for PET import tariffs",
+      "url": "https://www.packagingnews.co.uk/news/government-rejects-watchdogs-call-for-pet-import-tariffs-23-12-2026",
+      "source": "packagingnews.co.uk",
+      "published_at": "2026-12-23T08:22:32+00:00",
+      "first_seen": "2027-01-01T15:07:34.582857+00:00",
+      "score": 85,
+      "summary": "The UK government rejected a Trade Remedies Authority recommendation to impose a 65% tariff on PET imports, citing potential cost increases for downstream packaging producers.",
+      "angle": "Maintains current PET raw material cost structures for UK packaging manufacturers by avoiding significant import duty surcharges.",
+      "discovered_via": "Sector RSS"
+    },
+    {
       "id": "3884f8402720bb2b",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -643,45 +612,45 @@
       "discovered_via": "GDELT"
     },
     {
-      "id": "0145c7da697e73bb",
+      "id": "6f2fe81523631ac4",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
-      "title": "Sovereign AI Rollout in the UAE: Abu Dhabi 50MW Data Centres, Governed Agents, and Real-Time CX Pilots + Video - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE00d1N5Vk5aVUV2RlN1N1hFNUR6aTFBc3lJbnhkQTBQYXF5WGZMTGVkR2RmN08tTmhMbjJz?oc=5",
-      "source": "Howl.Link",
-      "published_at": "2026-12-31T12:10:52+00:00",
-      "first_seen": "2027-01-01T07:48:33.438751+00:00",
+      "title": "Grateful for how far weve come , humbled by how much remains to be done : Gautam Adani",
+      "url": "https://www.prokerala.com/news/articles/a1856164.html",
+      "source": "prokerala.com",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "first_seen": "2027-01-01T15:07:34.582857+00:00",
       "score": 85,
-      "summary": "Abu Dhabi is expanding its sovereign AI infrastructure with 50MW data centres, governed agents, and real-time customer experience pilots.",
-      "angle": "Demonstrates global scaling of sovereign AI infrastructure and the integration of governed agents into public sector service delivery.",
-      "discovered_via": "Google News RSS"
-    },
-    {
-      "id": "2e9412ae6acb907b",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "From slop to agency : What 2026 AI buzzwords reveal about Taiwan",
-      "url": "https://www.taipeitimes.com/News/feat/archives/2026/12/31/2003870373",
-      "source": "taipeitimes.com",
-      "published_at": "2026-12-30T19:00:00+00:00",
-      "first_seen": "2026-12-31T07:48:34.969195+00:00",
-      "score": 85,
-      "summary": "Taiwan is expanding its sovereign AI training corpus to 6.5 billion tokens and planning a national AI Token Factory to provide businesses with locally hosted computing resources.",
-      "angle": "Provides a real-world model for sovereign AI infrastructure, data sovereignty, and state-backed support for local AI ecosystems.",
+      "summary": "The Adani Group has committed $100 billion to develop 5 GW of green-powered sovereign AI data centres by 2035, supported by partnerships with Google and Jabil.",
+      "angle": "Significant capital commitment to sovereign AI infrastructure highlights global scaling trends and the integration of energy and intelligence.",
       "discovered_via": "GDELT"
     },
     {
-      "id": "c0914a33715fd0a7",
+      "id": "2a047048376850e8",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
-      "title": "How a catastrophic AI cyberattack on the City might unfold",
-      "url": "https://www.cityam.com/how-a-catastrophic-ai-cyberattack-on-the-city-might-unfold/",
-      "source": "cityam.com",
-      "published_at": "2026-12-30T16:00:00+00:00",
-      "first_seen": "2026-12-31T07:48:34.969195+00:00",
+      "title": "Adani Group investment plans : ₹2 . 5 lakh crore nuclear power , $100 billion AI data centres",
+      "url": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece",
+      "source": "thehindubusinessline.com",
+      "published_at": "2027-01-01T10:45:00+00:00",
+      "first_seen": "2027-01-01T15:07:34.582857+00:00",
       "score": 85,
-      "summary": "Government officials and industry experts warn that AI-enabled cyberattacks on UK financial infrastructure pose a catastrophic risk, highlighting the country's critical dependence on foreign technology giants.",
-      "angle": "Validates the strategic necessity for domestic sovereign AI capabilities to mitigate national security and infrastructure vulnerabilities.",
+      "summary": "The Adani Group has announced a $100 billion investment to develop green-powered sovereign AI data centres and compute-as-a-service platforms in India by 2035.",
+      "angle": "Highlights the growing global strategic priority of sovereign AI infrastructure and the integration of dedicated energy supply.",
+      "discovered_via": "GDELT"
+    },
+    {
+      "id": "75f55780d0a2e65e",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "US chip bill targets China open - weight AI models , but can Washington curb their rise ?",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/us-chip-bill-targets-chinas-open-weight-ai-models-but-can-washington-curb-their-rise",
+      "source": "thestar.com.my",
+      "published_at": "2027-01-01T10:15:00+00:00",
+      "first_seen": "2027-01-01T15:07:34.582857+00:00",
+      "score": 85,
+      "summary": "The US Export Controls Modernisation Act of 2026 introduces the Blade Act, targeting unauthorised distillation of American AI models by Chinese firms to protect technological advantages.",
+      "angle": "Regulatory shifts in AI model extraction and export controls directly impact the competitive landscape for sovereign AI providers.",
       "discovered_via": "GDELT"
     },
     {
@@ -696,20 +665,6 @@
       "score": 85,
       "summary": "The Federation of Independent Retailers has expressed concerns regarding the Deposit Return Scheme's rollout, citing widespread uncertainty and low registration rates among small retailers ahead of the October launch.",
       "angle": "Highlights operational risks and regulatory uncertainty for independent retailers preparing for the upcoming Deposit Return Scheme implementation.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "91f6dd54f994b3b7",
-      "company": "UOE",
-      "industry": "UK stationery and Post Office retail",
-      "title": "78% of retail workers abused during Christmas shopping rush, research shows",
-      "url": "https://www.talkingretail.com/news/industry-news/78-of-retail-workers-abused-during-christmas-shopping-rush-research-shows-22-12-2026/",
-      "source": "talkingretail.com",
-      "published_at": "2026-12-22T09:29:02+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
-      "score": 85,
-      "summary": "Research by VoCoVo indicates that 78% of UK retail workers experienced customer abuse during the Christmas period, with 53% reporting an increase in shoplifting incidents.",
-      "angle": "Highlights critical operational challenges regarding staff safety, security, and the growing necessity for protective retail technology.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -738,6 +693,20 @@
       "score": 75,
       "summary": "UK Trading Standards and police are intensifying enforcement actions against retailers for selling illicit tobacco, vapes, and alcohol to minors, resulting in store closure orders.",
       "angle": "Heightened regulatory scrutiny and enforcement regarding age-restricted sales and illicit goods impact operational compliance requirements for independent retailers.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "0096b1278af58619",
+      "company": "UOE",
+      "industry": "UK stationery and Post Office retail",
+      "title": "Trading Standards team helps Northumberland stores prepare for new tobacco laws",
+      "url": "https://www.talkingretail.com/news/industry-news/trading-standards-team-helps-northumberland-stores-prepare-for-new-tobacco-laws-23-12-2026/",
+      "source": "talkingretail.com",
+      "published_at": "2026-12-23T10:53:08+00:00",
+      "first_seen": "2027-01-01T15:07:34.582857+00:00",
+      "score": 75,
+      "summary": "Northumberland Trading Standards is providing guidance to small retailers regarding the Tobacco and Vapes Act 2026, which restricts sales to individuals born on or after 1 January 2009.",
+      "angle": "Regulatory changes regarding age-restricted sales impact operational compliance and staff training requirements for independent retail chains.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -884,17 +853,17 @@
   "run_summary": {
     "companies_checked": 13,
     "companies_enriched": [],
-    "companies_with_stories": 4,
+    "companies_with_stories": 3,
     "companies_with_sector_news": 9,
     "sector_topups": 0,
-    "providers_succeeded": 83,
-    "queued_candidates": 88,
-    "llm_requests_attempted": 36,
-    "llm_requests_succeeded": 36,
-    "dropped_no_valid_date": 26,
-    "dropped_thin_page": 25,
+    "providers_succeeded": 95,
+    "queued_candidates": 102,
+    "llm_requests_attempted": 47,
+    "llm_requests_succeeded": 47,
+    "dropped_no_valid_date": 27,
+    "dropped_thin_page": 27,
     "dropped_not_about_company": 1,
-    "skipped_recently_evaluated": 4,
-    "carried_forward": 6
+    "skipped_recently_evaluated": 5,
+    "carried_forward": 5
   }
 }

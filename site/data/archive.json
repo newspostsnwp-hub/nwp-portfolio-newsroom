@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:48:33.438751+00:00",
+  "generated_at": "2027-01-01T15:07:34.582857+00:00",
   "stories": [
     {
       "id": "5430cad38a053fe9",
@@ -827,6 +827,37 @@
       },
       "status": "needs_review",
       "discovered_via": "Google News RSS"
+    },
+    {
+      "id": "c0e7055f454d7fdd",
+      "company": "Petainer",
+      "company_domain": "petainer.com",
+      "industry": "PET and beverage packaging",
+      "title": "Petainer Earns A- CDP Climate Score for 2026",
+      "url": "https://www.petainer.com/insights/news/cdp-scores-2026",
+      "source": "petainer.com",
+      "published_at": "2026-12-02T12:00:00+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-12-05T07:49:16.534940+00:00",
+      "score": 90,
+      "tier": "lead",
+      "recency": "fresh",
+      "story_type": "Update",
+      "summary": "Petainer has achieved an A- rating for Climate Change in the 2026 CDP assessment, marking a significant improvement from their previous B rating.",
+      "why_it_matters": "This improvement demonstrates Petainer's operational progress in decarbonisation and transparency, validating their commitment to science-based targets and sustainable manufacturing practices.",
+      "verified_facts": [
+        "Petainer achieved an A- CDP Climate Change score and a B- Water Security score in 2026.",
+        "Scope 1 and 2 emissions are down 98% against the 2018 baseline.",
+        "100% of energy used in European manufacturing is from renewable sources."
+      ],
+      "warnings": [],
+      "drafts": {
+        "concise": "Petainer has been awarded an A- rating for Climate Change in the 2026 CDP assessment, reflecting a significant year-on-year improvement. This recognition highlights the company's progress in operational transparency and its commitment to science-based targets. Notably, Petainer has reduced Scope 1 and 2 emissions by 98% against its 2018 baseline, supported by the use of 100% renewable energy across its European manufacturing sites. These results underscore the company's ongoing efforts to integrate sustainability into its core packaging operations and value chain. #Sustainability #Packaging #CircularEconomy",
+        "investor": "Petainer continues to demonstrate strong ESG performance, achieving an A- rating for Climate Change in the 2026 CDP assessment. This improvement is underpinned by rigorous data management and operational efficiency, including a 98% reduction in Scope 1 and 2 emissions compared to 2018. By aligning its production with EU regulatory requirements for reuse and increasing the use of recycled content—reaching 38% of resin purchased—Petainer is effectively positioning itself to meet the growing market demand for sustainable packaging solutions. This progress reflects a disciplined approach to long-term value creation and environmental responsibility. #ESG #Investment #SustainableGrowth",
+        "people": "Congratulations to the team at Petainer for their improved 2026 CDP scores, achieving an A- for Climate Change and a B- for Water Security. This milestone is a testament to the hard work of the entire organisation in refining internal reporting and advancing sustainability initiatives. As Sustainability and Development Director Michael Joyes noted, this progress is a vital step toward the company's 2028 goal of an A rating. It is encouraging to see the team's dedication to operational transparency and science-based targets delivering such tangible environmental results. #TeamSuccess #Sustainability #Leadership"
+      },
+      "status": "ready",
+      "discovered_via": "Company newsroom"
     }
   ]
 }
