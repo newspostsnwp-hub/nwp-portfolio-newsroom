@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T15:07:57.293935+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on eight sector updates, as there is no specific news to report from our portfolio companies.",
+  "generated_at": "2027-01-01T07:48:33.438751+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses exclusively on three sector updates, with no specific news to report from Clearway Group, Future Maintenance Technologies, or Whitespace.",
   "archive_story_count": 26,
-  "last_digest_sent_at": "2026-12-31T07:48:34.969195+00:00",
+  "last_digest_sent_at": "2027-01-01T07:48:33.438751+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -163,7 +163,7 @@
       "website": "https://www.mheducation.com/",
       "newsroom_url": "https://www.mheducation.com/news-media.html",
       "story_count": 2,
-      "sector_count": 4,
+      "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22McGraw+Hill+Education%22+OR+%22McGraw-Hill%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22McGraw+Hill+Education%22+OR+%22McGraw-Hill%22&tbm=nws",
@@ -182,7 +182,7 @@
       "website": "https://www.fertilityassociates.co.nz/",
       "newsroom_url": "https://www.fertilityassociates.co.nz/news",
       "story_count": 0,
-      "sector_count": 4,
+      "sector_count": 0,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22Fertility+Associates+New+Zealand%22+OR+%22Sunfert%22+OR+%22IVFkasih%22&hl=en-GB&gl=GB&ceid=GB:en",
         "google_web": "https://www.google.com/search?q=%22Fertility+Associates+New+Zealand%22+OR+%22Sunfert%22+OR+%22IVFkasih%22&tbm=nws",
@@ -531,20 +531,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "26ab7b475a533166",
-      "company": "Clearway Group",
-      "industry": "UK property and site security",
-      "title": "21 free Martyn’s Law templates",
-      "url": "https://securityjournaluk.com/21-free-martyns-law-templates/",
-      "source": "securityjournaluk.com",
-      "published_at": "2026-12-22T07:30:00+00:00",
-      "first_seen": "2026-12-22T07:48:37.290232+00:00",
-      "score": 85,
-      "summary": "Imperial Security has released 21 free templates to assist UK venues and event organisers in preparing for the upcoming Martyn’s Law, expected in spring 2027.",
-      "angle": "Provides insight into market preparation and compliance requirements for the Terrorism (Protection of Premises) Act 2025.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "8c43a2b988fdbe90",
       "company": "Clearway Group",
       "industry": "UK property and site security",
@@ -556,6 +542,20 @@
       "score": 75,
       "summary": "Control room operators face increasing information overload, requiring a shift from passive monitoring to proactive decision-making, improved filtering of data, and robust logging of incident management processes.",
       "angle": "Highlights the operational necessity for advanced control room management and improved incident logging in security service delivery.",
+      "discovered_via": "Sector RSS"
+    },
+    {
+      "id": "15075b69e35bfe15",
+      "company": "Clearway Group",
+      "industry": "UK property and site security",
+      "title": "What good HVM project delivery really looks like",
+      "url": "https://securityjournaluk.com/what-good-hvm-project-delivery-looks-like/",
+      "source": "securityjournaluk.com",
+      "published_at": "2026-12-28T12:05:00+00:00",
+      "first_seen": "2027-01-01T07:48:33.438751+00:00",
+      "score": 75,
+      "summary": "This article outlines the complexities of delivering hostile vehicle mitigation projects, emphasising that effective security requires site-specific engineering, utility assessment, and long-term maintenance beyond simple product compliance.",
+      "angle": "Highlights the shift from commodity-based procurement to value-added, integrated security project delivery in the UK property sector.",
       "discovered_via": "Sector RSS"
     },
     {
@@ -643,6 +643,20 @@
       "discovered_via": "GDELT"
     },
     {
+      "id": "0145c7da697e73bb",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "Sovereign AI Rollout in the UAE: Abu Dhabi 50MW Data Centres, Governed Agents, and Real-Time CX Pilots + Video - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE00d1N5Vk5aVUV2RlN1N1hFNUR6aTFBc3lJbnhkQTBQYXF5WGZMTGVkR2RmN08tTmhMbjJz?oc=5",
+      "source": "Howl.Link",
+      "published_at": "2026-12-31T12:10:52+00:00",
+      "first_seen": "2027-01-01T07:48:33.438751+00:00",
+      "score": 85,
+      "summary": "Abu Dhabi is expanding its sovereign AI infrastructure with 50MW data centres, governed agents, and real-time customer experience pilots.",
+      "angle": "Demonstrates global scaling of sovereign AI infrastructure and the integration of governed agents into public sector service delivery.",
+      "discovered_via": "Google News RSS"
+    },
+    {
       "id": "2e9412ae6acb907b",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -668,20 +682,6 @@
       "score": 85,
       "summary": "Government officials and industry experts warn that AI-enabled cyberattacks on UK financial infrastructure pose a catastrophic risk, highlighting the country's critical dependence on foreign technology giants.",
       "angle": "Validates the strategic necessity for domestic sovereign AI capabilities to mitigate national security and infrastructure vulnerabilities.",
-      "discovered_via": "GDELT"
-    },
-    {
-      "id": "921997cbdc1e8811",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "Ambitious , not delusional : Australia big AI gamble",
-      "url": "https://www.cootamundraherald.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble/",
-      "source": "cootamundraherald.com.au",
-      "published_at": "2026-12-29T22:30:00+00:00",
-      "first_seen": "2026-12-31T07:48:34.969195+00:00",
-      "score": 85,
-      "summary": "Australia is pursuing a national strategy to secure sovereign AI capabilities by leveraging data centre infrastructure and regulatory frameworks to reduce reliance on foreign-controlled frontier AI models.",
-      "angle": "Highlights the global policy shift towards sovereign AI infrastructure and the risks of dependency on foreign-controlled computing platforms.",
       "discovered_via": "GDELT"
     },
     {
@@ -783,76 +783,6 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "200b998025269130",
-      "company": "McGraw Hill",
-      "industry": "Education publishing and edtech",
-      "title": "USC Ordered to Pay $25M in Damages for Using Doctored Rankings",
-      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/21/usc-must-pay-25m-damages-using-doctored-rankings",
-      "source": "insidehighered.com",
-      "published_at": "2026-12-21T21:29:00+00:00",
-      "first_seen": "2026-12-27T15:08:16.423939+00:00",
-      "score": 75,
-      "summary": "A jury ordered the University of Southern California to pay $25 million in damages for defrauding students by using doctored rankings to market its Rossier School of Education programs.",
-      "angle": "Highlights legal and reputational risks regarding the use of third-party rankings in higher education marketing and recruitment.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "6b9c1bd90459b997",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "Hacked Monash patient data published online",
-      "url": "https://www.progress.org.uk/hacked-monash-patient-data-published-online/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-12-21T16:28:58+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
-      "score": 90,
-      "summary": "Cybercriminals have published sensitive patient data stolen from Australian fertility provider Monash IVF, despite a court injunction aimed at preventing the dissemination of the information.",
-      "angle": "Highlights escalating cybersecurity risks and the severe reputational and legal consequences of data breaches for fertility clinic operators.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "3e4e13562437812a",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "In Context: From Automation to AI",
-      "url": "https://www.progress.org.uk/in-context-from-automation-to-ai/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-12-21T16:44:58+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
-      "score": 85,
-      "summary": "The 2026 PET Annual Conference explored the integration of AI and automation in IVF, highlighting advancements in diagnostics, therapeutics, and safety protocols for clinical embryology.",
-      "angle": "Provides critical insight into the future of lab standardisation, operational efficiency, and the evolving role of embryologists.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "cdb0165cc1c113ef",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "In the Lab: From Genomes to Embryos",
-      "url": "https://www.progress.org.uk/in-the-lab-from-genomes-to-embryos/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-12-21T16:42:00+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
-      "score": 85,
-      "summary": "The 2026 PET Annual Conference explored how AI and automation can improve clinical embryology, diagnostic efficiency in genomics, and the predictive assessment of gynaecological health conditions.",
-      "angle": "Highlights emerging AI applications in IVF labs and diagnostics, emphasising data quality and the evolving role of embryologists.",
-      "discovered_via": "Sector RSS"
-    },
-    {
-      "id": "9f6c4722120e2bc8",
-      "company": "Fertility Associates",
-      "industry": "Fertility and IVF services",
-      "title": "Male infertility linked to poorer long-term health",
-      "url": "https://www.progress.org.uk/male-infertility-linked-to-poorer-long-term-health/",
-      "source": "bionews.org.uk",
-      "published_at": "2026-12-21T16:30:46+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
-      "score": 85,
-      "summary": "A retrospective review indicates that male infertility may serve as an early warning sign for long-term health risks, including cancer, cardiovascular, metabolic, and autoimmune conditions.",
-      "angle": "Highlights a clinical opportunity to expand male fertility services into broader preventative health screening and holistic patient care.",
-      "discovered_via": "Sector RSS"
-    },
-    {
       "id": "1cdba137725d9df5",
       "company": "Roof-Maker",
       "industry": "UK construction products and glazing",
@@ -937,17 +867,17 @@
       "discovered_via": "Sector RSS"
     },
     {
-      "id": "63f16761a81be917",
+      "id": "bd4629a0cdb6c6e9",
       "company": "Future Maintenance Technologies",
       "industry": "AI robotics for rail and aviation asset inspection",
-      "title": "Exclusive: World’s largest lidar maker Hesai on building the infrastructure for physical AI",
-      "url": "https://roboticsandautomationnews.com/2026/12/21/exclusive-worlds-largest-lidar-maker-hesai-on-building-the-infrastructure-for-physical-ai/109196/",
+      "title": "From Vibration Monitoring System Alerts to Clear Action",
+      "url": "https://roboticsandautomationnews.com/2026/12/30/from-vibration-monitoring-system-alerts-to-clear-action/109565/",
       "source": "roboticsandautomationnews.com",
-      "published_at": "2026-12-21T21:29:14+00:00",
-      "first_seen": "2026-12-22T15:07:36.371535+00:00",
-      "score": 85,
-      "summary": "Lidar manufacturer Hesai has expanded into 3D world data engines and robotic actuation modules to support the development of physical AI infrastructure.",
-      "angle": "Advancements in high-fidelity 3D spatial data and compact, high-torque actuation are critical for autonomous industrial inspection robotics.",
+      "published_at": "2026-12-30T13:55:57+00:00",
+      "first_seen": "2027-01-01T07:48:33.438751+00:00",
+      "score": 65,
+      "summary": "This article outlines best practices for integrating vibration monitoring systems with repeatable decision-making processes to improve maintenance efficiency and asset reliability.",
+      "angle": "Highlights the necessity of contextual data and clear operational procedures for effective automated condition monitoring in industrial assets.",
       "discovered_via": "Sector RSS"
     }
   ],
@@ -955,16 +885,16 @@
     "companies_checked": 13,
     "companies_enriched": [],
     "companies_with_stories": 4,
-    "companies_with_sector_news": 10,
+    "companies_with_sector_news": 9,
     "sector_topups": 0,
-    "providers_succeeded": 85,
-    "queued_candidates": 100,
-    "llm_requests_attempted": 52,
-    "llm_requests_succeeded": 52,
+    "providers_succeeded": 83,
+    "queued_candidates": 88,
+    "llm_requests_attempted": 36,
+    "llm_requests_succeeded": 36,
     "dropped_no_valid_date": 26,
-    "dropped_thin_page": 22,
-    "dropped_not_about_company": 0,
-    "skipped_recently_evaluated": 1,
+    "dropped_thin_page": 25,
+    "dropped_not_about_company": 1,
+    "skipped_recently_evaluated": 4,
     "carried_forward": 6
   }
 }
