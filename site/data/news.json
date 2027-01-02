@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T15:07:34.582857+00:00",
-  "digest_intro": "Good morning. Today's briefing focuses exclusively on seven sector updates, as there is no specific news to report from Clearway Group, Future Maintenance Technologies, Petainer, UOE, or Whitespace.",
-  "archive_story_count": 27,
-  "last_digest_sent_at": "2027-01-01T07:48:33.438751+00:00",
+  "generated_at": "2027-01-02T07:48:21.172787+00:00",
+  "digest_intro": "Good morning. Today's briefing focuses on a single sector update, with no specific news to report from our portfolio companies.",
+  "archive_story_count": 28,
+  "last_digest_sent_at": "2027-01-02T07:48:21.172787+00:00",
   "companies": [
     {
       "name": "The Delivery Group",
@@ -162,7 +162,7 @@
       "description": "Global education publishing and learning technology company.",
       "website": "https://www.mheducation.com/",
       "newsroom_url": "https://www.mheducation.com/news-media.html",
-      "story_count": 2,
+      "story_count": 1,
       "sector_count": 3,
       "company_links": {
         "google_news": "https://news.google.com/search?q=%22McGraw+Hill+Education%22+OR+%22McGraw-Hill%22&hl=en-GB&gl=GB&ceid=GB:en",
@@ -251,7 +251,7 @@
   "lookback_days": 30,
   "sector_lookback_days": 10,
   "archive_days": 30,
-  "story_count": 5,
+  "story_count": 4,
   "todays_story_count": 0,
   "stories": [
     {
@@ -382,36 +382,6 @@
       },
       "status": "needs_review",
       "discovered_via": "Official RSS"
-    },
-    {
-      "id": "6dc18c2c890b16e7",
-      "company": "McGraw Hill",
-      "company_domain": "mheducation.com",
-      "industry": "Education publishing and edtech",
-      "title": "Transcript : McGraw Hill, Inc. Presents at 30th Annual UBS Global Technology and AI Conference, Dec-02-2026 03 - www.marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNczVRV0xPaExZT3A0clNUVHFvV0tITE5Qbi1LWXAtSlh1UHJfTG9QSm0tamZ5UnhxNGlpaFFYY3N5dVYtdDd5Uk5wWVdoWkhJWVJXLXBBY21nWVdpLXdJQXU3MzFRUjdwTnlSZVdRb284LWtnd0pkdzdKNkpEVVVRX3U1Rm05N2hWSmoxOTdwVTBfbG5SVUN1NGtHNFNHX3JqZFBOc1dkUVBZVjhDd01nc000VVJ5NGVsS0RBRHBjYk90WHNaLXF6ZTlvSkREWjJGZWc1QU1uaE44Ylc5RWEtcQ?oc=5",
-      "source": "www.marketscreener.com",
-      "published_at": "2026-12-03T00:00:47+00:00",
-      "date_estimated": false,
-      "first_seen": "2026-12-03T07:49:17.895919+00:00",
-      "score": 65,
-      "tier": "reported",
-      "recency": "fresh",
-      "story_type": "Update",
-      "summary": "McGraw Hill participated in the 30th Annual UBS Global Technology and AI Conference on December 2, 2026.",
-      "why_it_matters": "Participation in major industry conferences provides a platform for the company to communicate its strategic focus on AI and educational technology to the investment community.",
-      "verified_facts": [
-        "McGraw Hill presented at the 30th Annual UBS Global Technology and AI Conference",
-        "The event took place on December 2, 2026"
-      ],
-      "warnings": [],
-      "drafts": {
-        "concise": "McGraw Hill recently participated in the 30th Annual UBS Global Technology and AI Conference, held on December 2, 2026. The event provided a platform for the company to discuss its ongoing integration of technology and AI within the global education publishing sector. As the industry continues to evolve, these engagements remain a key opportunity for McGraw Hill to share its strategic vision and operational progress with the broader technology and investment community. #McGrawHill #EdTech #AI",
-        "investor": "On December 2, 2026, McGraw Hill presented at the 30th Annual UBS Global Technology and AI Conference. This appearance highlights the company’s commitment to leveraging AI-driven solutions to enhance its position in the global education market. By engaging with the investment community at this forum, McGraw Hill continues to articulate its long-term strategy for growth and digital transformation. We look forward to seeing how these technological advancements continue to shape the company’s value proposition in the education sector. #McGrawHill #Investment #AI",
-        "people": "We are pleased to note McGraw Hill’s participation in the 30th Annual UBS Global Technology and AI Conference on December 2, 2026. This event serves as an important venue for the team to showcase their latest developments in learning technology and AI. Engaging with industry peers and investors at such a high-profile conference reflects the team's dedication to driving innovation in education. Congratulations to the McGraw Hill team on their contribution to the ongoing dialogue surrounding the future of technology in learning. #McGrawHill #Innovation #Education"
-      },
-      "status": "needs_review",
-      "discovered_via": "Google News RSS"
     }
   ],
   "sector_stories": [
@@ -612,6 +582,20 @@
       "discovered_via": "GDELT"
     },
     {
+      "id": "4d433c3b859e9de5",
+      "company": "Whitespace",
+      "industry": "Sovereign and enterprise AI",
+      "title": "《 TAIPEI TIMES 》 Lai pledges six priorities for New Year - 焦點",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690009",
+      "source": "news.ltn.com.tw",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "first_seen": "2027-01-02T07:48:21.172787+00:00",
+      "score": 85,
+      "summary": "Taiwanese President William Lai announced a $100 billion public-private investment plan over ten years to develop sovereign AI infrastructure and 2 gigawatts of advanced computing capacity.",
+      "angle": "Significant state-backed investment in sovereign AI infrastructure signals global momentum and potential competitive benchmarks for the sector.",
+      "discovered_via": "GDELT"
+    },
+    {
       "id": "6f2fe81523631ac4",
       "company": "Whitespace",
       "industry": "Sovereign and enterprise AI",
@@ -637,20 +621,6 @@
       "score": 85,
       "summary": "The Adani Group has announced a $100 billion investment to develop green-powered sovereign AI data centres and compute-as-a-service platforms in India by 2035.",
       "angle": "Highlights the growing global strategic priority of sovereign AI infrastructure and the integration of dedicated energy supply.",
-      "discovered_via": "GDELT"
-    },
-    {
-      "id": "75f55780d0a2e65e",
-      "company": "Whitespace",
-      "industry": "Sovereign and enterprise AI",
-      "title": "US chip bill targets China open - weight AI models , but can Washington curb their rise ?",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/us-chip-bill-targets-chinas-open-weight-ai-models-but-can-washington-curb-their-rise",
-      "source": "thestar.com.my",
-      "published_at": "2027-01-01T10:15:00+00:00",
-      "first_seen": "2027-01-01T15:07:34.582857+00:00",
-      "score": 85,
-      "summary": "The US Export Controls Modernisation Act of 2026 introduces the Blade Act, targeting unauthorised distillation of American AI models by Chinese firms to protect technological advantages.",
-      "angle": "Regulatory shifts in AI model extraction and export controls directly impact the competitive landscape for sovereign AI providers.",
       "discovered_via": "GDELT"
     },
     {
@@ -856,14 +826,14 @@
     "companies_with_stories": 3,
     "companies_with_sector_news": 9,
     "sector_topups": 0,
-    "providers_succeeded": 95,
-    "queued_candidates": 102,
-    "llm_requests_attempted": 47,
-    "llm_requests_succeeded": 47,
-    "dropped_no_valid_date": 27,
-    "dropped_thin_page": 27,
+    "providers_succeeded": 83,
+    "queued_candidates": 84,
+    "llm_requests_attempted": 32,
+    "llm_requests_succeeded": 32,
+    "dropped_no_valid_date": 26,
+    "dropped_thin_page": 25,
     "dropped_not_about_company": 1,
-    "skipped_recently_evaluated": 5,
-    "carried_forward": 5
+    "skipped_recently_evaluated": 3,
+    "carried_forward": 4
   }
 }

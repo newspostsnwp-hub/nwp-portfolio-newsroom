@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:07:34.582857+00:00",
+  "generated_at": "2027-01-02T07:48:21.172787+00:00",
   "stories": [
     {
       "id": "5430cad38a053fe9",
@@ -858,6 +858,36 @@
       },
       "status": "ready",
       "discovered_via": "Company newsroom"
+    },
+    {
+      "id": "6dc18c2c890b16e7",
+      "company": "McGraw Hill",
+      "company_domain": "mheducation.com",
+      "industry": "Education publishing and edtech",
+      "title": "Transcript : McGraw Hill, Inc. Presents at 30th Annual UBS Global Technology and AI Conference, Dec-02-2026 03 - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNczVRV0xPaExZT3A0clNUVHFvV0tITE5Qbi1LWXAtSlh1UHJfTG9QSm0tamZ5UnhxNGlpaFFYY3N5dVYtdDd5Uk5wWVdoWkhJWVJXLXBBY21nWVdpLXdJQXU3MzFRUjdwTnlSZVdRb284LWtnd0pkdzdKNkpEVVVRX3U1Rm05N2hWSmoxOTdwVTBfbG5SVUN1NGtHNFNHX3JqZFBOc1dkUVBZVjhDd01nc000VVJ5NGVsS0RBRHBjYk90WHNaLXF6ZTlvSkREWjJGZWc1QU1uaE44Ylc5RWEtcQ?oc=5",
+      "source": "www.marketscreener.com",
+      "published_at": "2026-12-03T00:00:47+00:00",
+      "date_estimated": false,
+      "first_seen": "2026-12-03T07:49:17.895919+00:00",
+      "score": 65,
+      "tier": "reported",
+      "recency": "fresh",
+      "story_type": "Update",
+      "summary": "McGraw Hill participated in the 30th Annual UBS Global Technology and AI Conference on December 2, 2026.",
+      "why_it_matters": "Participation in major industry conferences provides a platform for the company to communicate its strategic focus on AI and educational technology to the investment community.",
+      "verified_facts": [
+        "McGraw Hill presented at the 30th Annual UBS Global Technology and AI Conference",
+        "The event took place on December 2, 2026"
+      ],
+      "warnings": [],
+      "drafts": {
+        "concise": "McGraw Hill recently participated in the 30th Annual UBS Global Technology and AI Conference, held on December 2, 2026. The event provided a platform for the company to discuss its ongoing integration of technology and AI within the global education publishing sector. As the industry continues to evolve, these engagements remain a key opportunity for McGraw Hill to share its strategic vision and operational progress with the broader technology and investment community. #McGrawHill #EdTech #AI",
+        "investor": "On December 2, 2026, McGraw Hill presented at the 30th Annual UBS Global Technology and AI Conference. This appearance highlights the company’s commitment to leveraging AI-driven solutions to enhance its position in the global education market. By engaging with the investment community at this forum, McGraw Hill continues to articulate its long-term strategy for growth and digital transformation. We look forward to seeing how these technological advancements continue to shape the company’s value proposition in the education sector. #McGrawHill #Investment #AI",
+        "people": "We are pleased to note McGraw Hill’s participation in the 30th Annual UBS Global Technology and AI Conference on December 2, 2026. This event serves as an important venue for the team to showcase their latest developments in learning technology and AI. Engaging with industry peers and investors at such a high-profile conference reflects the team's dedication to driving innovation in education. Congratulations to the McGraw Hill team on their contribution to the ongoing dialogue surrounding the future of technology in learning. #McGrawHill #Innovation #Education"
+      },
+      "status": "needs_review",
+      "discovered_via": "Google News RSS"
     }
   ]
 }
